@@ -1,0 +1,95 @@
+"use client";
+
+import { MagnifyingGlass, ShieldCheck, Users } from "phosphor-react";
+
+export default function WhyChoose() {
+  return (
+    <section className="bg-[#F5F5F5] pt-36 pb-48">
+      <div className="max-w-[1100px] mx-auto px-6 text-center">
+        {/* SMALL TITLE */}
+        <p className="text-[#1EA64B] text-sm tracking-widest font-medium uppercase">
+          Why Choose ValueWise
+        </p>
+
+        {/* MAIN HEADING */}
+        <h2 className="heading mt-3 text-3xl md:text-4xl font-semibold text-[#1c1c1c]">
+          Built on Research. Driven by Discipline.
+        </h2>
+
+        {/* underline */}
+        <div className="w-12 h-[3px] bg-[#1EA64B] mx-auto mt-4 rounded"></div>
+
+        {/* CARDS */}
+        <div className="grid md:grid-cols-3 gap-6 mt-12">
+          {/* CARD 1 */}
+          <div className="bg-white rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
+            <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
+              <MagnifyingGlass
+                size={26}
+                weight="duotone"
+                className="text-[#1EA64B]"
+              />
+            </div>
+
+            <h3 className="heading  text-lg font-semibold text-[#1c1c1c]">
+              Research-Driven
+            </h3>
+
+            <p className="mt-3 text-sm text-gray-600 leading-relaxed">
+              Bottom-up stock selection driven by in-depth fundamental research
+              and disciplined valuation framework.
+            </p>
+            {/* 
+            <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1 group">
+              Learn More →
+            </button> */}
+          </div>
+
+          {/* CARD 2 */}
+          <div className="bg-white rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
+            <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
+              <ShieldCheck
+                size={26}
+                weight="duotone"
+                className="text-[#1EA64B]"
+              />
+            </div>
+
+            <h3 className="heading  text-lg font-semibold text-[#1c1c1c]">
+              Risk Management
+            </h3>
+
+            <p className="mt-3 text-sm text-gray-600 leading-relaxed">
+              Selective use of derivatives and hedging strategies to protect
+              capital during market volatility.
+            </p>
+            {/* 
+            <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1">
+              Learn More →
+            </button> */}
+          </div>
+
+          {/* CARD 3 */}
+          <div className="bg-white rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
+            <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
+              <Users size={26} weight="duotone" className="text-[#1EA64B]" />
+            </div>
+
+            <h3 className="heading text-lg font-semibold text-[#1c1c1c]">
+              Experienced Team
+            </h3>
+
+            <p className="body-text mt-3 text-sm text-gray-600 leading-relaxed">
+              Led by seasoned professionals with proven track record across
+              multiple market cycles.
+            </p>
+
+            {/* <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1">
+              Learn More →
+            </button> */}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
