@@ -18,7 +18,7 @@ export default function TeamStructure() {
 
           {/* SUBTEXT */}
           <p className="text-sm  text-gray-600 text-center mt-3 max-w-[600px] mx-auto">
-            Our dedicated team of 6 professionals ensures seamless operations and exceptional client service.
+            Our dedicated team of 7 professionals ensures seamless operations and exceptional client service.
           </p>
 
           {/* ITEMS */}

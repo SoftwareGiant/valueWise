@@ -51,7 +51,7 @@ export default function OpenPositions() {
               <li>• Support portfolio construction and risk management</li>
             </ul>
 
-            <button className="bg-[#1EA64B] text-white px-5 py-2.5 rounded-lg text-sm font-medium hover:opacity-90 transition">
+            <button className="bg-[#1EA64B] text-white px-5 py-2.5 rounded-lg text-sm font-medium hover:opacity-90 transition cursor-pointer">
               Apply Now
             </button>
 
@@ -95,7 +95,7 @@ export default function OpenPositions() {
               <li>• Coordinate with brokers, custodians, and auditors</li>
             </ul>
 
-            <button className="bg-[#1EA64B] text-white px-5 py-2.5 rounded-lg text-sm font-medium hover:opacity-90 transition">
+            <button className="bg-[#1EA64B] text-white px-5 py-2.5 rounded-lg text-sm font-medium hover:opacity-90 transition cursor-pointer">
               Apply Now
             </button>
 

@@ -32,11 +32,11 @@ export default function Hero() {
 
           {/* buttons */}
           <div className="mt-8 flex gap-4">
-            <button className="bg-[#1EA64B] px-6 py-3 rounded-xl font-medium">
+            <button className="bg-[#1EA64B] px-6 py-3 rounded-xl font-medium cursor-pointer">
               Learn More →
             </button>
 
-            <button className="border border-gray-400 px-6 py-3 rounded-xl">
+            <button className="border border-gray-400 px-6 py-3 rounded-xl cursor-pointer">
               Get in Touch
             </button>
           </div>

@@ -69,7 +69,7 @@ export default function Navbar() {
 
           {/* BUTTON */}
           <div className="hidden md:flex">
-            <button className="relative bg-[#1EA64B] px-6 py-2.5 rounded-lg text-sm font-medium overflow-hidden group">
+            <button className="relative cursor-pointer bg-[#1EA64B] px-6 py-2.5 rounded-lg text-sm font-medium overflow-hidden group">
               <span className="absolute inset-0 bg-[#1EA64B] blur-md opacity-40 group-hover:opacity-70 transition"></span>
               <span className="relative z-10">Invest Now →</span>
             </button>
@@ -78,7 +78,7 @@ export default function Navbar() {
           {/* MOBILE MENU ICON */}
           <button
             onClick={() => setOpen(true)}
-            className="md:hidden text-white text-2xl"
+            className="md:hidden text-white text-2xl cursor-pointer"
           >
             <List size={28} />
           </button>
@@ -112,7 +112,7 @@ export default function Navbar() {
                   Menu
                 </span>
 
-                <button onClick={() => setOpen(false)}>
+                <button onClick={() => setOpen(false)} className="cursor-pointer">
                   <X size={26} className="text-white" />
                 </button>
               </div>
@@ -138,7 +138,7 @@ export default function Navbar() {
               </div>
 
               {/* BUTTON */}
-              <button className="mt-10 bg-[#1EA64B] py-3 rounded-lg text-sm font-medium">
+              <button className="mt-10 bg-[#1EA64B] py-3 rounded-lg text-sm font-medium cursor-pointer">
                 Invest Now →
               </button>
             </motion.div>

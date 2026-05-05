@@ -73,7 +73,7 @@ export default function page() {
                   className="w-full bg-transparent border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#1EA64B]"
                 />
 
-                <button className="w-full bg-[#1EA64B] py-3 rounded-lg text-sm font-medium mt-2 hover:opacity-90 transition">
+                <button className="w-full bg-[#1EA64B] py-3 rounded-lg text-sm font-medium mt-2 hover:opacity-90 transition cursor-pointer">
                   Subscribe to Newsletter
                 </button>
               </div>
@@ -128,7 +128,7 @@ export default function page() {
                   >
                     <span className="text-gray-300 text-sm">{item}</span>
 
-                    <button className="text-[#1EA64B] text-sm hover:underline">
+                    <button className="text-[#1EA64B] text-sm hover:underline cursor-pointer">
                       Request via Email
                     </button>
                   </div>
