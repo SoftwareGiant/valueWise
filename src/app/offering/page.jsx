@@ -9,13 +9,14 @@ import React from "react";
 const page = () => {
   return (
     <div>
-          <Navbar />
-      <OfferingSection />
-      <TeamStructure/>
-
-      <PortfolioCharacteristics/>
-      <FundFeatures/>
-      <Footer/>
+      <Navbar />
+      <main id="main-content">
+        <OfferingSection />
+        <TeamStructure />
+        <PortfolioCharacteristics />
+        <FundFeatures />
+      </main>
+      <Footer />
     </div>
   );
 };

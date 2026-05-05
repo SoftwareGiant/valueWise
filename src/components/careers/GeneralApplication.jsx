@@ -2,95 +2,138 @@
 
 export default function GeneralApplication() {
   return (
-    <section className="bg-[#041A18] py-20 px-6 relative overflow-hidden">
+    <section
+      id="general-application"
+      className="relative overflow-hidden bg-[#041A18] px-6 py-20"
+    >
+      <div className="absolute left-1/2 top-0 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-[#1EA64B]/10 blur-[140px]"></div>
 
-      {/* 🔥 GLOBAL GLOW */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-[#1EA64B]/10 blur-[140px] rounded-full"></div>
-
-      <div className="relative z-10 max-w-[900px] mx-auto">
-
-        {/* 🔥 HEADING */}
-        <div className="text-center mb-12">
-          <h2 className="heading text-3xl md:text-4xl text-white">
+      <div className="relative z-10 mx-auto max-w-[900px]">
+        <div className="mb-12 text-center">
+          <h2 className="heading text-3xl text-white md:text-4xl">
             General <span className="text-[#1EA64B]">Application</span>
           </h2>
 
-          <p className="text-gray-300 text-sm mt-3">
-            Don't see the right position? Send us your resume and we'll keep you in mind for future opportunities.
+          <p className="mt-3 text-sm text-gray-300">
+            Don't see the right position? Send us your resume and we'll keep you
+            in mind for future opportunities.
           </p>
         </div>
 
-        {/* 🔥 FORM CARD */}
         <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-8 md:p-10">
-
-          <form className="space-y-6">
-
-            {/* NAME */}
-            <div className="grid md:grid-cols-2 gap-5">
-              <Input label="First Name *" />
-              <Input label="Last Name *" />
+          <form className="space-y-6" aria-label="General job application">
+            <div className="grid gap-5 md:grid-cols-2">
+              <Input
+                id="application-first-name"
+                name="firstName"
+                label="First Name *"
+                required
+                autoComplete="given-name"
+              />
+              <Input
+                id="application-last-name"
+                name="lastName"
+                label="Last Name *"
+                required
+                autoComplete="family-name"
+              />
             </div>
 
-            {/* EMAIL */}
-            <Input label="Email Address *" type="email" />
+            <Input
+              id="application-email"
+              name="email"
+              label="Email Address *"
+              type="email"
+              required
+              autoComplete="email"
+            />
 
-            {/* PHONE */}
-            <Input label="Phone Number *" />
+            <Input
+              id="application-phone"
+              name="phone"
+              label="Phone Number *"
+              type="tel"
+              required
+              autoComplete="tel"
+            />
 
-            {/* POSITION */}
-            <Input label="Position of Interest" placeholder="e.g. Equity Research Analyst" />
+            <Input
+              id="application-position"
+              name="position"
+              label="Position of Interest"
+              placeholder="e.g. Equity Research Analyst"
+              autoComplete="organization-title"
+            />
 
-            {/* MESSAGE */}
             <div>
-              <label className="block text-sm text-gray-300 mb-2">
+              <label
+                htmlFor="application-message"
+                className="mb-2 block text-sm text-gray-300"
+              >
                 Cover Letter / Message
               </label>
 
               <textarea
+                id="application-message"
+                name="message"
                 rows={5}
                 placeholder="Tell us about yourself and why you'd like to join ValueWise..."
-                className="w-full bg-transparent border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#1EA64B]"
+                className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-[#1EA64B] focus:outline-none"
               />
             </div>
 
-            {/* FILE */}
             <div>
-              <label className="block text-sm text-gray-300 mb-2">
+              <label
+                htmlFor="application-resume"
+                className="mb-2 block text-sm text-gray-300"
+              >
                 Resume / CV
               </label>
 
               <input
+                id="application-resume"
+                name="resume"
                 type="file"
-                className="w-full text-sm text-gray-300 file:bg-[#1EA64B] file:text-white file:border-0 file:px-4 file:py-2 file:rounded-lg file:mr-4 cursor-pointer"
+                className="w-full cursor-pointer text-sm text-gray-300 file:mr-4 file:rounded-lg file:border-0 file:bg-[#1EA64B] file:px-4 file:py-2 file:text-white"
               />
             </div>
 
-            {/* BUTTON */}
-            <button className="w-full bg-[#1EA64B] py-3 rounded-lg text-sm font-medium mt-4 hover:opacity-90 transition cursor-pointer ">
+            <button
+              type="submit"
+              className="mt-4 w-full rounded-lg bg-[#1EA64B] py-3 text-sm font-medium transition hover:opacity-90"
+            >
               Submit Application
             </button>
-
           </form>
         </div>
-
       </div>
     </section>
   );
 }
 
-
-/* 🔥 INPUT COMPONENT */
-function Input({ label, type = "text", placeholder = "" }) {
+function Input({
+  id,
+  name,
+  label,
+  type = "text",
+  placeholder = "",
+  required = false,
+  autoComplete,
+}) {
   return (
     <div>
-      <label className="block text-sm text-gray-300 mb-2">
+      <label htmlFor={id} className="mb-2 block text-sm text-gray-300">
         {label}
       </label>
 
       <input
+        id={id}
+        name={name}
         type={type}
         placeholder={placeholder}
-        className="w-full bg-transparent border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#1EA64B]"
+        required={required}
+        autoComplete={autoComplete}
+        className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-[#1EA64B] focus:outline-none"
       />
     </div>
   );

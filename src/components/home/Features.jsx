@@ -4,25 +4,25 @@ import { MagnifyingGlass, ShieldCheck, Users } from "phosphor-react";
 
 export default function WhyChoose() {
   return (
-    <section className="bg-[#F5F5F5] pt-36 pb-48">
-      <div className="max-w-[1100px] mx-auto px-6 text-center">
+    <section className="bg-[#F5F5F5] pt-56  px-6 sm:pt-36 pb-32 sm:pb-36">
+      <div className="max-w-[1100px] sm:mx-auto sm:text-center">
         {/* SMALL TITLE */}
         <p className="text-[#1EA64B] text-sm tracking-widest font-medium uppercase">
           Why Choose ValueWise
         </p>
 
         {/* MAIN HEADING */}
-        <h2 className="heading mt-3 text-3xl md:text-4xl font-semibold text-[#1c1c1c]">
+        <h2 className="text-left sm:text-center  heading mt-3 text-[42px] md:text-[56px] font-semibold text-[#1c1c1c]">
           Built on Research. Driven by Discipline.
         </h2>
 
         {/* underline */}
-        <div className="w-12 h-[3px] bg-[#1EA64B] mx-auto mt-4 rounded"></div>
+        <div className="w-12 h-[3px] bg-[#1EA64B] sm:mx-auto mt-4 rounded"></div>
 
         {/* CARDS */}
-        <div className="grid md:grid-cols-3 gap-6 mt-12">
+               <div className="grid md:grid-cols-3 gap-6 mt-12">
           {/* CARD 1 */}
-          <div className="bg-white rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
+          <div className="bg-white border hover:border-emerald-800 rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
               <MagnifyingGlass
                 size={26}
@@ -46,7 +46,7 @@ export default function WhyChoose() {
           </div>
 
           {/* CARD 2 */}
-          <div className="bg-white rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
+          <div className="bg-white border hover:border-emerald-800 rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
               <ShieldCheck
                 size={26}
@@ -70,7 +70,7 @@ export default function WhyChoose() {
           </div>
 
           {/* CARD 3 */}
-          <div className="bg-white rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
+          <div className="bg-white border hover:border-emerald-800 rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
               <Users size={26} weight="duotone" className="text-[#1EA64B]" />
             </div>

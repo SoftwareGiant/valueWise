@@ -1,7 +1,12 @@
 import Footer from "@/components/Footer";
+import AboutPreview from "@/components/home/AboutPreview";
+import CareersPreview from "@/components/home/CareersPreview";
+import ContactPreview from "@/components/home/ContactPreview";
 import CTA from "@/components/home/CTA";
 import WhyChoose from "@/components/home/Features";
 import Hero from "@/components/home/Hero";
+import NewsletterPreview from "@/components/home/NewsletterPreview";
+import OfferingPreview from "@/components/home/OfferingPreview";
 import Stats from "@/components/home/Stats";
 import Navbar from "@/components/Navbar";
 
@@ -9,13 +14,19 @@ export default function Home() {
   return (
     <div>
       <Navbar />
-    <Hero />
-    
-    <Stats/>
-    <WhyChoose/>
-    <CTA/>
-    <div className="pb-10"/>
-    <Footer/>
+      <main id="main-content">
+        <Hero />
+        <Stats />
+        <WhyChoose />
+        <AboutPreview/>
+        <OfferingPreview/>
+        <CareersPreview/>
+        <NewsletterPreview/>
+        <ContactPreview/>
+        <CTA />
+      </main>
+      <div className="pb-10" />
+      <Footer />
     </div>
   );
 }

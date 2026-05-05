@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
@@ -20,45 +20,56 @@ export default function Navbar() {
     { name: "Contact Us", href: "/contact" },
   ];
 
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
+
+  useEffect(() => {
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") {
+        setOpen(false);
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, []);
+
   return (
-    <header className="fixed top-0 left-0 w-full z-50">
-
-      {/* NAVBAR */}
-      <div className="backdrop-blur-xl bg-[#041A18]/60 border-b border-white/10">
-        
-        <div className="max-w-[1200px] mx-auto px-6 lg:px-10 flex items-center justify-between h-[86px]">
-
-          {/* LOGO */}
-          <Link href="/">
+    <header className="fixed left-0 top-0 z-50 w-full">
+      <div className="border-b border-white/10 bg-[#041A18]/60 backdrop-blur-xl">
+        <div className="mx-auto flex h-[86px] max-w-[1200px] items-center justify-between px-6 lg:px-10">
+          <Link href="/" aria-label="Go to the ValueWise home page">
             <Image
               src="/mainlogo.png"
-              alt="ValueWise"
+              alt="ValueWise Advisory LLP logo"
               width={140}
               height={40}
-              className="sm:h-full  w-[90%]  sm:w-full"
-              priority
+              className="w-[90%] sm:h-full sm:w-full"
+              preload
             />
           </Link>
 
-          {/* DESKTOP MENU */}
-          <nav className="hidden md:flex items-center gap-10 text-[15px] font-medium text-gray-300">
-            
-            {navLinks.map((item, i) => {
+          <nav
+            aria-label="Primary"
+            className="hidden items-center gap-7 text-[15px] font-medium text-gray-300 md:flex"
+          >
+            {navLinks.map((item) => {
               const isActive = pathname === item.href;
 
               return (
                 <Link
-                  key={i}
+                  key={item.href}
                   href={item.href}
-                  className={`relative group transition ${
+                  aria-current={isActive ? "page" : undefined}
+                  className={`group relative transition ${
                     isActive ? "text-white" : "hover:text-white"
                   }`}
                 >
                   {item.name}
-
-                  {/* underline */}
                   <span
-                    className={`absolute left-0 -bottom-2 h-[2px] bg-[#1EA64B] transition-all duration-300 ${
+                    aria-hidden="true"
+                    className={`absolute -bottom-2 left-0 h-[2px] bg-[#1EA64B] transition-all duration-300 ${
                       isActive ? "w-full" : "w-0 group-hover:w-full"
                     }`}
                   ></span>
@@ -67,66 +78,83 @@ export default function Navbar() {
             })}
           </nav>
 
-          {/* BUTTON */}
           <div className="hidden md:flex">
-            <button className="relative cursor-pointer bg-[#1EA64B] px-6 py-2.5 rounded-lg text-sm font-medium overflow-hidden group">
-              <span className="absolute inset-0 bg-[#1EA64B] blur-md opacity-40 group-hover:opacity-70 transition"></span>
-              <span className="relative z-10">Invest Now →</span>
-            </button>
+            <Link
+              href="/contact"
+              className="group relative overflow-hidden rounded-lg bg-[#1EA64B] px-6 py-2.5 text-sm font-medium"
+            >
+              <span
+                aria-hidden="true"
+                className="absolute inset-0 bg-[#1EA64B] opacity-40 blur-md transition group-hover:opacity-70"
+              ></span>
+              <span className="relative z-10">Invest Now</span>
+            </Link>
           </div>
 
-          {/* MOBILE MENU ICON */}
           <button
+            type="button"
             onClick={() => setOpen(true)}
-            className="md:hidden text-white text-2xl cursor-pointer"
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            aria-label="Open navigation menu"
+            className="text-2xl text-white md:hidden"
           >
-            <List size={28} />
+            <List size={28} aria-hidden="true" />
           </button>
         </div>
       </div>
 
-      {/* ================= MOBILE DRAWER ================= */}
       <AnimatePresence>
         {open && (
           <>
-            {/* BACKDROP */}
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 0.5 }}
               exit={{ opacity: 0 }}
               onClick={() => setOpen(false)}
-              className="fixed inset-0 bg-black z-40"
+              className="fixed inset-0 z-40 bg-black"
             />
 
-            {/* DRAWER */}
             <motion.div
+              id="mobile-menu"
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="mobile-menu-title"
               initial={{ x: "100%" }}
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ duration: 0.3 }}
-              className="fixed top-0 right-0 w-[80%] max-w-[320px] h-full bg-[#041A18] z-50 p-6 flex flex-col"
+              className="fixed right-0 top-0 z-50 flex h-full w-[80%] max-w-[320px] flex-col bg-[#041A18] p-6"
             >
-              {/* CLOSE */}
-              <div className="flex justify-between items-center mb-10">
-                <span className="text-white font-semibold text-lg">
+              <div className="mb-10 flex items-center justify-between">
+                <h2
+                  id="mobile-menu-title"
+                  className="text-lg font-semibold text-white"
+                >
                   Menu
-                </span>
+                </h2>
 
-                <button onClick={() => setOpen(false)} className="cursor-pointer">
-                  <X size={26} className="text-white" />
+                <button
+                  type="button"
+                  onClick={() => setOpen(false)}
+                  aria-label="Close navigation menu"
+                >
+                  <X size={26} className="text-white" aria-hidden="true" />
                 </button>
               </div>
 
-              {/* LINKS */}
-              <div className="flex flex-col gap-6 text-gray-300 text-[16px]">
-                {navLinks.map((item, i) => {
+              <nav
+                aria-label="Mobile"
+                className="flex flex-col gap-6 text-[16px] text-gray-300"
+              >
+                {navLinks.map((item) => {
                   const isActive = pathname === item.href;
 
                   return (
                     <Link
-                      key={i}
+                      key={item.href}
                       href={item.href}
-                      onClick={() => setOpen(false)}
+                      aria-current={isActive ? "page" : undefined}
                       className={`transition ${
                         isActive ? "text-white" : "hover:text-white"
                       }`}
@@ -135,12 +163,14 @@ export default function Navbar() {
                     </Link>
                   );
                 })}
-              </div>
+              </nav>
 
-              {/* BUTTON */}
-              <button className="mt-10 bg-[#1EA64B] py-3 rounded-lg text-sm font-medium cursor-pointer">
-                Invest Now →
-              </button>
+              <Link
+                href="/contact"
+                className="mt-10 rounded-lg bg-[#1EA64B] py-3 text-center text-sm font-medium"
+              >
+                Invest Now
+              </Link>
             </motion.div>
           </>
         )}

@@ -18,126 +18,163 @@ export default function page() {
   return (
     <div>
       <Navbar />
+      <main id="main-content">
+        <section className="relative overflow-hidden bg-[#041A18] px-6 pb-24 pt-28">
+          <div className="absolute left-1/2 top-0 h-[600px] w-[600px] -translate-x-1/2 rounded-full bg-[#1EA64B]/10 blur-[160px]"></div>
 
-      <section className="bg-[#041A18] pt-28 pb-24 px-6 relative overflow-hidden">
-        {/* 🔥 GLOBAL GLOW */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-[#1EA64B]/10 blur-[160px] rounded-full"></div>
+          <div className="relative z-10 mx-auto max-w-[1100px]">
+            <div className="mb-14 max-w-[800px]">
+              <h1 className="heading mb-4 text-4xl text-white md:text-5xl">
+                Newsletter & <span className="text-[#1EA64B]">Fact Sheet</span>
+              </h1>
 
-        <div className="relative z-10 max-w-[1100px] mx-auto">
-          {/* ================= HERO ================= */}
-          <div className="mb-14 max-w-[800px]">
-            <h1 className="heading text-4xl md:text-5xl text-white mb-4">
-              Newsletter & <span className="text-[#1EA64B]">Fact Sheet</span>
-            </h1>
-
-            <p className="text-gray-300 text-sm leading-relaxed">
-              Stay updated with our latest insights, market analysis, and fund
-              performance reports.
-            </p>
-          </div>
-
-          {/* ================= GRID ================= */}
-          <div className="grid md:grid-cols-2 gap-8">
-            {/* ================= LEFT (NEWSLETTER) ================= */}
-            <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-8">
-              {/* ICON + TITLE */}
-              <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 rounded-lg bg-[#1EA64B]/10 flex items-center justify-center">
-                  <EnvelopeSimple size={20} className="text-[#1EA64B]" />
-                </div>
-                <h2 className="text-white text-lg font-semibold">Newsletter</h2>
-              </div>
-
-              <p className="text-gray-300 text-sm mb-6">
-                Subscribe to our newsletter for regular updates on market
-                trends, investment insights, and fund performance.
+              <p className="text-sm leading-relaxed text-gray-300">
+                Stay updated with our latest insights, market analysis, and fund
+                performance reports.
               </p>
-
-              {/* FORM */}
-              <div className="space-y-4">
-                <input
-                  type="text"
-                  placeholder="Full Name"
-                  className="w-full bg-transparent border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#1EA64B]"
-                />
-
-                <input
-                  type="email"
-                  placeholder="Email Address"
-                  className="w-full bg-transparent border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#1EA64B]"
-                />
-
-                <input
-                  type="text"
-                  placeholder="Phone Number"
-                  className="w-full bg-transparent border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#1EA64B]"
-                />
-
-                <button className="w-full bg-[#1EA64B] py-3 rounded-lg text-sm font-medium mt-2 hover:opacity-90 transition cursor-pointer">
-                  Subscribe to Newsletter
-                </button>
-              </div>
-
-              {/* ARCHIVE */}
-              <div className="mt-10 border-t border-white/10 pt-6">
-                <h3 className="text-white text-sm font-medium mb-4">
-                  Newsletter Archive
-                </h3>
-
-                <div className="space-y-3 text-sm">
-                  {["May 2026", "April 2026"].map((item, i) => (
-                    <div
-                      key={i}
-                      className="flex justify-between text-gray-300 hover:text-white cursor-pointer"
-                    >
-                      <span>{item}</span>
-                      <span className="text-[#1EA64B]">View</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
             </div>
 
-            {/* ================= RIGHT (FACT SHEET) ================= */}
-            <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-8">
-              {/* ICON + TITLE */}
-              <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 rounded-lg bg-[#1EA64B]/10 flex items-center justify-center">
-                  <FileText size={20} className="text-[#1EA64B]" />
-                </div>
-                <h2 className="text-white text-lg font-semibold">Fact Sheet</h2>
-              </div>
-
-              <p className="text-gray-300 text-sm mb-6">
-                Access monthly fact sheets containing detailed fund performance,
-                portfolio composition, and key metrics.
-              </p>
-
-              {/* INFO BOX */}
-              <div className="bg-[#1EA64B]/10 border border-[#1EA64B]/20 rounded-lg p-4 text-sm text-gray-300 mb-6">
-                Click on any month below to request the fact sheet via email.
-                We'll send it to you promptly.
-              </div>
-
-              {/* LIST */}
-              <div className="space-y-3">
-                {months.map((item, i) => (
-                  <div
-                    key={i}
-                    className="flex justify-between items-center border border-white/10 rounded-lg px-4 py-3 hover:border-[#1EA64B]/30 transition"
-                  >
-                    <span className="text-gray-300 text-sm">{item}</span>
-
-                    <button className="text-[#1EA64B] text-sm hover:underline cursor-pointer">
-                      Request via Email
-                    </button>
+            <div className="grid gap-8 md:grid-cols-2">
+              <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-8">
+                <div className="mb-4 flex items-center gap-3">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#1EA64B]/10">
+                    <EnvelopeSimple
+                      size={20}
+                      className="text-[#1EA64B]"
+                      aria-hidden="true"
+                    />
                   </div>
-                ))}
+                  <h2 className="text-lg font-semibold text-white">Newsletter</h2>
+                </div>
+
+                <p className="mb-6 text-sm text-gray-300">
+                  Subscribe to our newsletter for regular updates on market
+                  trends, investment insights, and fund performance.
+                </p>
+
+                <form className="space-y-4" aria-label="Newsletter signup">
+                  <div>
+                    <label
+                      htmlFor="newsletter-name"
+                      className="mb-2 block text-sm text-gray-300"
+                    >
+                      Full Name
+                    </label>
+                    <input
+                      id="newsletter-name"
+                      name="name"
+                      type="text"
+                      autoComplete="name"
+                      className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none"
+                    />
+                  </div>
+
+                  <div>
+                    <label
+                      htmlFor="newsletter-email"
+                      className="mb-2 block text-sm text-gray-300"
+                    >
+                      Email Address
+                    </label>
+                    <input
+                      id="newsletter-email"
+                      name="email"
+                      type="email"
+                      required
+                      autoComplete="email"
+                      className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none"
+                    />
+                  </div>
+
+                  <div>
+                    <label
+                      htmlFor="newsletter-phone"
+                      className="mb-2 block text-sm text-gray-300"
+                    >
+                      Phone Number
+                    </label>
+                    <input
+                      id="newsletter-phone"
+                      name="phone"
+                      type="tel"
+                      autoComplete="tel"
+                      className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none"
+                    />
+                  </div>
+
+                  <button
+                    type="submit"
+                    className="mt-2 w-full rounded-lg bg-[#1EA64B] py-3 text-sm font-medium transition hover:opacity-90"
+                  >
+                    Subscribe to Newsletter
+                  </button>
+                </form>
+
+                <div className="mt-10 border-t border-white/10 pt-6">
+                  <h3 className="mb-4 text-sm font-medium text-white">
+                    Newsletter Archive
+                  </h3>
+
+                  <ul className="space-y-3 text-sm">
+                    {["May 2026", "April 2026"].map((item) => (
+                      <li key={item}>
+                        <a
+                          href="#"
+                          className="flex justify-between text-gray-300 transition hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1EA64B] focus-visible:ring-offset-2 focus-visible:ring-offset-[#041A18]"
+                        >
+                          <span>{item}</span>
+                          <span className="text-[#1EA64B]">View</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+
+              <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-8">
+                <div className="mb-4 flex items-center gap-3">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#1EA64B]/10">
+                    <FileText
+                      size={20}
+                      className="text-[#1EA64B]"
+                      aria-hidden="true"
+                    />
+                  </div>
+                  <h2 className="text-lg font-semibold text-white">Fact Sheet</h2>
+                </div>
+
+                <p className="mb-6 text-sm text-gray-300">
+                  Access monthly fact sheets containing detailed fund performance,
+                  portfolio composition, and key metrics.
+                </p>
+
+                <div className="mb-6 rounded-lg border border-[#1EA64B]/20 bg-[#1EA64B]/10 p-4 text-sm text-gray-300">
+                  Click on any month below to request the fact sheet via email.
+                  We'll send it to you promptly.
+                </div>
+
+                <ul className="space-y-3">
+                  {months.map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-center justify-between rounded-lg border border-white/10 px-4 py-3 transition hover:border-[#1EA64B]/30"
+                    >
+                      <span className="text-sm text-gray-300">{item}</span>
+
+                      <button
+                        type="button"
+                        className="text-sm text-[#1EA64B] hover:underline"
+                      >
+                        Request via Email
+                      </button>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+      </main>
       <Footer />
     </div>
   );

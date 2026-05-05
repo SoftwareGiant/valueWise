@@ -10,10 +10,12 @@ const page = () => {
   return (
     <div>
       <Navbar />
-      <AboutHero />
-      <OurTeam />
-      <OurApproach />
-      <OurPhilosophy/>
+      <main id="main-content">
+        <AboutHero />
+        <OurTeam />
+        <OurApproach />
+        <OurPhilosophy />
+      </main>
       <Footer />
     </div>
   );

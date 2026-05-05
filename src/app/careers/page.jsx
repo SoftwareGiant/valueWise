@@ -9,9 +9,11 @@ const page = () => {
   return (
     <div>
       <Navbar />
-      <Careershero />
-      <OpenPositions/>
-      <GeneralApplication/>
+      <main id="main-content">
+        <Careershero />
+        <OpenPositions />
+        <GeneralApplication />
+      </main>
       <Footer />
     </div>
   );

@@ -1,57 +1,55 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen pt-32 pb-40 bg-[#000103] text-white flex items-center overflow-hidden">
-     
-      {/* 🔥 CONTAINER */}
-      <div className="max-w-[1200px] mx-auto w-full px-6 lg:px-10 grid lg:grid-cols-2 gap-16 items-center relative z-10">
-        {/* LEFT SIDE */}
+    <section className="relative flex sm:min-h-screen items-center overflow-hidden  px-6 bg-[#000103] pb-40 pt-32 text-white">
+      <div className="relative z-10 mx-auto grid w-full max-w-[1100px] items-center gap-16 lg:grid-cols-2 ">
         <div className="max-w-[580px]">
-          {/* badge */}
           <div className="mb-6">
-            <span className="text-sm border border-[#1EA64B] text-[#1EA64B] px-4 py-1 rounded-full">
+            <span className="rounded-full border border-[#1EA64B] px-4 py-1 text-sm text-[#1EA64B]">
               SEBI Registered Category III AIF
             </span>
           </div>
 
-          {/* heading */}
-          <h1 className="heading text-[52px] lg:text-[64px] leading-[1.05]">
+          <h1 className="heading text-[52px] leading-[1.05] lg:text-[64px]">
             Discovering Value in <br />
-            <span className="text-[#1EA64B]">India’s Growth Story</span>
+            <span className="text-[#1EA64B]">India's Growth Story</span>
           </h1>
 
-          {/* desc */}
-          <p className="body-text text-gray-300 mt-6 text-[16px] leading-relaxed">
+          <p className="body-text mt-6 text-[16px] leading-relaxed text-gray-300">
             Value Wise Undiscovered Fund specializes in long-short equity
             strategies, identifying high-potential businesses through
             disciplined research and active management.
           </p>
 
-          {/* buttons */}
-          <div className="mt-8 flex gap-4">
-            <button className="bg-[#1EA64B] px-6 py-3 rounded-xl font-medium cursor-pointer">
-              Learn More →
-            </button>
+          <div className="mt-8 flex flex-wrap gap-4">
+            <Link
+              href="/offering"
+              className="rounded-xl bg-[#1EA64B] px-6 py-3 font-medium"
+            >
+              Learn More
+            </Link>
 
-            <button className="border border-gray-400 px-6 py-3 rounded-xl cursor-pointer">
+            <Link
+              href="/contact"
+              className="rounded-xl border border-gray-400 px-6 py-3"
+            >
               Get in Touch
-            </button>
+            </Link>
           </div>
         </div>
 
-        {/* RIGHT SIDE */}
-        <div className="relative  flex justify-center items-center">
-          {/* IMAGE */}
+        <div className="relative hidden sm:flex items-center justify-center">
           <Image
             src="/home/hero-bg.png"
-            alt="hero"
+            alt="Abstract investment-themed illustration for ValueWise"
             width={520}
             height={520}
-            className="relative z-10 object-contain scale-110"
-            priority
+            className="relative z-10 scale-110 object-contain"
+            preload
           />
         </div>
       </div>
