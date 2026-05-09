@@ -28,14 +28,14 @@ export default function Hero() {
           <div className="mt-8 flex flex-wrap gap-4">
             <Link
               href="/offering"
-              className="rounded-xl bg-[#1EA64B] px-6 py-3 font-medium"
+              className="rounded-xl bg-[#1EA64B] px-6 py-3 font-medium focus:outline-none focus:ring-2 focus:ring-[#1EA64B] focus:ring-offset-2 focus:ring-offset-[#000103]"
             >
               Learn More
             </Link>
 
             <Link
               href="/contact"
-              className="rounded-xl border border-gray-400 px-6 py-3"
+              className="rounded-xl border border-gray-400 px-6 py-3 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-[#000103]"
             >
               Get in Touch
             </Link>
@@ -49,7 +49,7 @@ export default function Hero() {
             width={520}
             height={520}
             className="relative z-10 scale-110 object-contain"
-            preload
+            priority
           />
         </div>
       </div>

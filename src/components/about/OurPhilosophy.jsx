@@ -20,12 +20,12 @@ export default function OurPhilosophy() {
           <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden">
 
             {/* Soft Glow */}
-            <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/10 blur-[100px] rounded-full"></div>
+            <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/10 blur-[100px] rounded-full" aria-hidden="true"></div>
 
             <div className="relative z-10">
 
               <div className="w-10 h-10 flex items-center justify-center rounded-lg bg-[#1EA64B]/10 mb-4">
-                <TrendUp size={20} className="text-[#1EA64B]" />
+                <TrendUp size={20} className="text-[#1EA64B]" aria-hidden="true" />
               </div>
 
               <h3 className="text-[#0f1f1c] font-semibold mb-3">
@@ -43,12 +43,12 @@ export default function OurPhilosophy() {
           {/* CARD 2 */}
           <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden">
 
-            <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/10 blur-[100px] rounded-full"></div>
+            <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/10 blur-[100px] rounded-full" aria-hidden="true"></div>
 
             <div className="relative z-10">
 
               <div className="w-10 h-10 flex items-center justify-center rounded-lg bg-[#1EA64B]/10 mb-4">
-                <Target size={20} className="text-[#1EA64B]" />
+                <Target size={20} className="text-[#1EA64B]" aria-hidden="true" />
               </div>
 
               <h3 className="text-[#0f1f1c] font-semibold mb-3">
@@ -66,12 +66,12 @@ export default function OurPhilosophy() {
           {/* CARD 3 */}
           <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden">
 
-            <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/10 blur-[100px] rounded-full"></div>
+            <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/10 blur-[100px] rounded-full" aria-hidden="true"></div>
 
             <div className="relative z-10">
 
               <div className="w-10 h-10 flex items-center justify-center rounded-lg bg-[#1EA64B]/10 mb-4">
-                <ShieldCheck size={20} className="text-[#1EA64B]" />
+                <ShieldCheck size={20} className="text-[#1EA64B]" aria-hidden="true" />
               </div>
 
               <h3 className="text-[#0f1f1c] font-semibold mb-3">

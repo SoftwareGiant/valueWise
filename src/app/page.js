@@ -12,7 +12,7 @@ import Navbar from "@/components/Navbar";
 
 export default function Home() {
   return (
-    <div>
+    <>
       <Navbar />
       <main id="main-content">
         <Hero />
@@ -25,8 +25,8 @@ export default function Home() {
         <ContactPreview/>
         <CTA />
       </main>
-      <div className="pb-10" />
+      <div className="pb-10" aria-hidden="true" />
       <Footer />
-    </div>
+    </>
   );
 }

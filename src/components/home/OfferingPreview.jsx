@@ -6,7 +6,7 @@ export default function OfferingPreview() {
   return (
     <section className="relative bg-[#041A18] py-28   px-6 overflow-hidden">
       {/* 🔥 BACKGROUND GLOW */}
-      <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#1EA64B]/10 blur-[160px] rounded-full"></div>
+      <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#1EA64B]/10 blur-[160px] rounded-full" aria-hidden="true"></div>
 
       <div className="relative z-10 max-w-[1100px]  mx-auto">
         {/* 🔥 HEADER */}
@@ -19,7 +19,7 @@ export default function OfferingPreview() {
             Investment Strategies Built for{" "}
             <span className="text-[#1EA64B]">Long-Term Alpha</span>
           </h2>
-   <div className="w-12 h-[3px] bg-[#1EA64B] my-4 rounded"></div>
+          <div className="w-12 h-[3px] bg-[#1EA64B] my-4 rounded" aria-hidden="true"></div>
 
           <p className="text-gray-300 text-[15px]">
             Our disciplined framework combines deep research, tactical
@@ -34,17 +34,17 @@ export default function OfferingPreview() {
             {
               title: "Fundamental Approach",
               desc: "Bottom-up stock selection driven by deep research and long-term value creation.",
-              icon: <TrendUp size={22} />,
+              icon: <TrendUp size={22} aria-hidden="true" />,
             },
             {
               title: "Tactical Approach",
               desc: "Flexible positioning to capture market inefficiencies and short-term opportunities.",
-              icon: <Target size={22} />,
+              icon: <Target size={22} aria-hidden="true" />,
             },
             {
               title: "Risk Management",
               desc: "Structured risk controls to protect capital and ensure stability across cycles.",
-              icon: <ShieldCheck size={22} />,
+              icon: <ShieldCheck size={22} aria-hidden="true" />,
             },
           ].map((item, i) => (
             <div
@@ -52,7 +52,7 @@ export default function OfferingPreview() {
               className="group relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-7 overflow-hidden hover:-translate-y-2 transition duration-500"
             >
               {/* glow */}
-              <div className="absolute -top-16 -right-16 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[120px] rounded-full opacity-0 group-hover:opacity-100 transition"></div>
+              <div className="absolute -top-16 -right-16 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[120px] rounded-full opacity-0 group-hover:opacity-100 transition" aria-hidden="true"></div>
 
               <div className="relative z-10">
                 {/* icon */}
@@ -76,10 +76,11 @@ export default function OfferingPreview() {
 
         {/* 🔥 CTA */}
         <div className="mt-12 flex items-center gap-4">
-          <Link href="/offering">
-            <button className="bg-[#1EA64B] cursor-pointer px-6 py-3 rounded-lg text-sm font-medium">
+          <Link 
+            href="/offering"
+            className="inline-block bg-[#1EA64B] cursor-pointer px-6 py-3 rounded-lg text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#1EA64B] focus:ring-offset-2 focus:ring-offset-[#041A18]"
+          >
               Explore Our Offering →
-            </button>
           </Link>
         </div>
       </div>

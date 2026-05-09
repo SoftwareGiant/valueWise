@@ -65,7 +65,7 @@ export default function page() {
                       name="name"
                       type="text"
                       autoComplete="name"
-                      className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none"
+                      className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
                     />
                   </div>
 
@@ -81,8 +81,9 @@ export default function page() {
                       name="email"
                       type="email"
                       required
+                      aria-required="true"
                       autoComplete="email"
-                      className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none"
+                      className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
                     />
                   </div>
 
@@ -98,13 +99,13 @@ export default function page() {
                       name="phone"
                       type="tel"
                       autoComplete="tel"
-                      className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none"
+                      className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="mt-2 w-full rounded-lg bg-[#1EA64B] py-3 text-sm font-medium transition hover:opacity-90"
+                    className="mt-2 cursor-pointer w-full rounded-lg bg-[#1EA64B] py-3 text-sm font-medium transition hover:opacity-90"
                   >
                     Subscribe to Newsletter
                   </button>
@@ -163,7 +164,7 @@ export default function page() {
 
                       <button
                         type="button"
-                        className="text-sm text-[#1EA64B] hover:underline"
+                        className="text-sm cursor-pointer text-[#1EA64B] hover:underline"
                       >
                         Request via Email
                       </button>

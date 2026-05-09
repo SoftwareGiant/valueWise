@@ -39,20 +39,24 @@ export default function Navbar() {
     <header className="fixed left-0 top-0 z-50 w-full">
       <div className="border-b border-white/10 bg-[#041A18]/60 backdrop-blur-xl">
         <div className="mx-auto flex h-[86px] max-w-[1200px] items-center justify-between px-6 lg:px-10">
-          <Link href="/" aria-label="Go to the ValueWise home page">
+          <Link
+            href="/"
+            aria-label="Go to the ValueWise home page"
+            className="focus:outline-none focus:ring-2 focus:ring-[#1EA64B] rounded-sm"
+          >
             <Image
               src="/mainlogo.png"
               alt="ValueWise Advisory LLP logo"
               width={140}
               height={40}
               className="w-[90%] sm:h-full sm:w-full"
-              preload
+              priority
             />
           </Link>
 
           <nav
             aria-label="Primary"
-            className="hidden items-center gap-7 text-[15px] font-medium text-gray-300 md:flex"
+            className="hidden items-center gap-6 text-[15px] font-medium text-gray-300 md:flex"
           >
             {navLinks.map((item) => {
               const isActive = pathname === item.href;
@@ -62,7 +66,7 @@ export default function Navbar() {
                   key={item.href}
                   href={item.href}
                   aria-current={isActive ? "page" : undefined}
-                  className={`group relative transition ${
+                  className={`group relative transition focus:outline-none   rounded-sm px-1 ${
                     isActive ? "text-white" : "hover:text-white"
                   }`}
                 >
@@ -81,7 +85,7 @@ export default function Navbar() {
           <div className="hidden md:flex">
             <Link
               href="/contact"
-              className="group relative overflow-hidden rounded-lg bg-[#1EA64B] px-6 py-2.5 text-sm font-medium"
+              className="group relative overflow-hidden rounded-lg bg-[#1EA64B] px-6 py-2.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[#041A18] focus:ring-[#1EA64B]"
             >
               <span
                 aria-hidden="true"
@@ -97,7 +101,7 @@ export default function Navbar() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label="Open navigation menu"
-            className="text-2xl text-white md:hidden"
+            className="text-2xl text-white md:hidden focus:outline-none focus:ring-2 focus:ring-[#1EA64B] rounded-md p-1"
           >
             <List size={28} aria-hidden="true" />
           </button>
@@ -138,6 +142,7 @@ export default function Navbar() {
                   type="button"
                   onClick={() => setOpen(false)}
                   aria-label="Close navigation menu"
+                  className="focus:outline-none focus:ring-2 focus:ring-[#1EA64B] rounded-md p-1"
                 >
                   <X size={26} className="text-white" aria-hidden="true" />
                 </button>
@@ -155,7 +160,7 @@ export default function Navbar() {
                       key={item.href}
                       href={item.href}
                       aria-current={isActive ? "page" : undefined}
-                      className={`transition ${
+                      className={`transition focus:outline-none focus:ring-2 focus:ring-[#1EA64B] rounded-sm px-1 ${
                         isActive ? "text-white" : "hover:text-white"
                       }`}
                     >
@@ -167,7 +172,7 @@ export default function Navbar() {
 
               <Link
                 href="/contact"
-                className="mt-10 rounded-lg bg-[#1EA64B] py-3 text-center text-sm font-medium"
+                className="mt-10 rounded-lg bg-[#1EA64B] py-3 text-center text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[#041A18] focus:ring-[#1EA64B]"
               >
                 Invest Now
               </Link>

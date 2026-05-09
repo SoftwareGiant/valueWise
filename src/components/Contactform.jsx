@@ -53,8 +53,9 @@ const Contactform = () => {
                         id="contact-subject"
                         name="subject"
                         required
+                        aria-required="true"
                         defaultValue=""
-                        className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none"
+                        className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
                       >
                         <option value="" className="bg-[#041A18]">
                           Select a subject
@@ -93,14 +94,15 @@ const Contactform = () => {
                         name="message"
                         rows={4}
                         required
+                        aria-required="true"
                         placeholder="Please provide details about your inquiry..."
-                        className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-[#1EA64B] focus:outline-none"
+                        className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
                       />
                     </div>
 
                     <button
                       type="submit"
-                      className="w-full cursor-pointer rounded-lg bg-[#1EA64B] py-3 text-sm font-medium transition hover:opacity-90"
+                      className="w-full cursor-pointer rounded-lg bg-[#1EA64B] py-3 text-sm font-medium transition hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-[#1EA64B] focus:ring-offset-2 focus:ring-offset-[#041A18]"
                     >
                       Send Message
                     </button>
@@ -135,8 +137,9 @@ function Input({
         name={name}
         type={type}
         required={required}
+        aria-required={required ? "true" : undefined}
         autoComplete={autoComplete}
-        className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-[#1EA64B] focus:outline-none"
+        className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
       />
     </div>
   );

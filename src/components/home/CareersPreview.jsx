@@ -7,7 +7,7 @@ export default function CareersPreview() {
     <section className="relative bg-[#041A18] py-24  px-6 overflow-hidden">
 
       {/* 🔥 BACKGROUND GLOW */}
-      <div className="absolute left-1/2 top-0 -translate-x-1/2 w-[600px] h-[600px] bg-[#1EA64B]/10 blur-[160px] rounded-full"></div>
+      <div className="absolute left-1/2 top-0 -translate-x-1/2 w-[600px] h-[600px] bg-[#1EA64B]/10 blur-[160px] rounded-full" aria-hidden="true"></div>
 
       <div className="relative z-10 max-w-[1100px]  sm:mx-auto sm:text-center">
 
@@ -21,7 +21,7 @@ export default function CareersPreview() {
           Build Your Career With{" "}
           <span className="text-[#1EA64B]">ValueWise</span>
         </h2>
- <div className="w-12 h-[3px] bg-[#1EA64B] sm:mx-auto mb-4 rounded"></div>
+        <div className="w-12 h-[3px] bg-[#1EA64B] sm:mx-auto mb-4 rounded" aria-hidden="true"></div>
 
         {/* 🔥 DESCRIPTION */}
         <p className="text-gray-300 text-[15px] max-w-[600px] mx-auto mb-10">
@@ -35,11 +35,11 @@ export default function CareersPreview() {
           {/* CARD 1 */}
           <div className="group relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 text-left overflow-hidden hover:-translate-y-2 transition duration-500">
 
-            <div className="absolute -top-16 -right-16 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[120px] rounded-full opacity-0 group-hover:opacity-100 transition"></div>
+            <div className="absolute -top-16 -right-16 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[120px] rounded-full opacity-0 group-hover:opacity-100 transition" aria-hidden="true"></div>
 
             <div className="relative z-10">
               <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-[#1EA64B]/10 text-[#1EA64B] mb-4">
-                <Users size={22} />
+                <Users size={22} aria-hidden="true" />
               </div>
 
               <h3 className="text-white font-semibold mb-2">
@@ -55,11 +55,11 @@ export default function CareersPreview() {
           {/* CARD 2 */}
           <div className="group relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 text-left overflow-hidden hover:-translate-y-2 transition duration-500">
 
-            <div className="absolute -top-16 -right-16 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[120px] rounded-full opacity-0 group-hover:opacity-100 transition"></div>
+            <div className="absolute -top-16 -right-16 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[120px] rounded-full opacity-0 group-hover:opacity-100 transition" aria-hidden="true"></div>
 
             <div className="relative z-10">
               <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-[#1EA64B]/10 text-[#1EA64B] mb-4">
-                <Briefcase size={22} />
+                <Briefcase size={22} aria-hidden="true" />
               </div>
 
               <h3 className="text-white font-semibold mb-2">
@@ -77,16 +77,17 @@ export default function CareersPreview() {
         {/* 🔥 CTA BUTTONS */}
         <div className="flex flex-row items-center justify-start  gap-4">
 
-          <Link href="/careers">
-            <button className="relative cursor-pointer bg-[#1EA64B] px-7 py-3 rounded-lg text-sm font-medium overflow-hidden group">
+          <Link 
+            href="/careers"
+            className="inline-block relative cursor-pointer bg-[#1EA64B] px-7 py-3 rounded-lg text-sm font-medium overflow-hidden group focus:outline-none focus:ring-2 focus:ring-[#1EA64B] focus:ring-offset-2 focus:ring-offset-[#041A18]"
+          >
               
-              <span className="absolute inset-0 bg-[#1EA64B] blur-md opacity-40 group-hover:opacity-70 transition"></span>
+              <span className="absolute inset-0 bg-[#1EA64B] blur-md opacity-40 group-hover:opacity-70 transition" aria-hidden="true"></span>
 
               <span className="relative z-10">
                     Explore Careers →
               </span>
 
-            </button>
           </Link>
 
 

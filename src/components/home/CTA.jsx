@@ -31,7 +31,7 @@ export default function CTA() {
 
               <Link
                 href="/contact"
-                className="mt-6 inline-flex rounded-lg bg-[#1EA64B] px-7 py-3 text-sm font-medium text-white transition hover:bg-[#1EA64B]/90"
+                className="mt-6 inline-flex rounded-lg bg-[#1EA64B] px-7 py-3 text-sm font-medium text-white transition hover:bg-[#1EA64B]/90 focus:outline-none focus:ring-2 focus:ring-[#1EA64B] focus:ring-offset-2 focus:ring-offset-[#041A18]"
               >
                 Invest Now
               </Link>

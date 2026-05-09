@@ -17,7 +17,7 @@ export default function WhyChoose() {
         </h2>
 
         {/* underline */}
-        <div className="w-12 h-[3px] bg-[#1EA64B] sm:mx-auto mt-4 rounded"></div>
+        <div className="w-12 h-[3px] bg-[#1EA64B] sm:mx-auto mt-4 rounded" aria-hidden="true"></div>
 
         {/* CARDS */}
                <div className="grid md:grid-cols-3 gap-6 mt-12">
@@ -28,6 +28,7 @@ export default function WhyChoose() {
                 size={26}
                 weight="duotone"
                 className="text-[#1EA64B]"
+                aria-hidden="true"
               />
             </div>
 
@@ -52,6 +53,7 @@ export default function WhyChoose() {
                 size={26}
                 weight="duotone"
                 className="text-[#1EA64B]"
+                aria-hidden="true"
               />
             </div>
 
@@ -72,7 +74,7 @@ export default function WhyChoose() {
           {/* CARD 3 */}
           <div className="bg-white border hover:border-emerald-800 rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
-              <Users size={26} weight="duotone" className="text-[#1EA64B]" />
+              <Users size={26} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />
             </div>
 
             <h3 className="heading text-lg font-semibold text-[#1c1c1c]">

@@ -8,7 +8,7 @@ import React from "react";
 
 const page = () => {
   return (
-    <div>
+    <>
       <Navbar />
       <main id="main-content">
         <AboutHero />
@@ -17,7 +17,7 @@ const page = () => {
         <OurPhilosophy />
       </main>
       <Footer />
-    </div>
+    </>
   );
 };
 
