@@ -59,21 +59,22 @@
 import { ChartBar, TrendUp, Users } from "phosphor-react";
 
 const stats = [
+    {
+    icon: <Users size={24} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />,
+    value: "20+ Years",
+    label: "of deep institutional market experience across multiple cycles",
+  },
   {
     icon: <ChartBar size={24} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />,
-    value: "₹100 Cr+",
-    label: "Assets Under Management",
+    value: "$1Bn+ ",
+    label: "Assets managed by Leadership",
   },
   {
     icon: <TrendUp size={24} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />,
     value: "30±5",
-    label: "High-Conviction Stocks",
+    label: "High Conviction Portfolio holdings",
   },
-  {
-    icon: <Users size={24} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />,
-    value: "20+ Years",
-    label: "Combined Team Experience",
-  },
+
 ];
 
 export default function Stats() {

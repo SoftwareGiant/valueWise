@@ -1,4 +1,7 @@
 import AboutHero from "@/components/about/AboutHero";
+import InvestmentApproach from "@/components/about/InvestmentApproach";
+import InvestmentPhilosophy from "@/components/about/InvestmentPhilosophy";
+import LeadershipSection from "@/components/about/LeadershipSection";
 import OurApproach from "@/components/about/OurApproach";
 import OurPhilosophy from "@/components/about/OurPhilosophy";
 import OurTeam from "@/components/about/OurTeam";
@@ -12,7 +15,10 @@ const page = () => {
       <Navbar />
       <main id="main-content">
         <AboutHero />
-        <OurTeam />
+        <InvestmentPhilosophy />
+        <InvestmentApproach />
+        <LeadershipSection />
+        {/* <OurTeam /> */}
         <OurApproach />
         <OurPhilosophy />
       </main>

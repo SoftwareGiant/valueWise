@@ -17,84 +17,102 @@ export default function PortfolioCharacteristics() {
         </h2>
 
         {/* CARDS */}
-        <div className="grid md:grid-cols-2 gap-6">
+      <div className="grid gap-5 md:grid-cols-2">
+  {/* CARD 1 */}
+  <div className="rounded-2xl border border-[#1EA64B]/15 bg-[#05221d] p-6">
+    <div className="flex items-center gap-3">
+      <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#1EA64B]/10">
+        <ChartLineUp size={20} className="text-[#1EA64B]" />
+      </div>
 
-          {/* CARD 1 */}
-          <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden">
-            <div className="absolute -top-10 -right-10 w-[180px] h-[180px] bg-[#1EA64B]/20 blur-[100px] rounded-full"></div>
+      <h3 className="text-lg font-semibold text-white">
+        Flexible Market Cap Exposure
+      </h3>
+    </div>
 
-            <div className="relative z-10">
-              <ChartLineUp size={22} className="text-[#1EA64B] mb-3" />
-              <h3 className="text-white font-semibold mb-2">
-                Flexible Market Cap Exposure
-              </h3>
-              <p className="text-gray-300 text-sm leading-relaxed">
-                A flexi-cap portfolio with a strong bias towards mid, small and emerging businesses across sectors where long-term growth potential is significantly under-recognized.
-              </p>
-            </div>
-          </div>
+    <p className="mt-4 text-sm leading-relaxed text-gray-300">
+      A flexi-cap portfolio with a strong bias towards mid, small and emerging
+      businesses across sectors where long-term growth potential is
+      significantly under-recognized.
+    </p>
+  </div>
 
-          {/* CARD 2 */}
-          <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden">
-            <div className="absolute -top-10 -right-10 w-[180px] h-[180px] bg-[#1EA64B]/20 blur-[100px] rounded-full"></div>
+  {/* CARD 2 */}
+  <div className="rounded-2xl border border-[#1EA64B]/15 bg-[#05221d] p-6">
+    <div className="flex items-center gap-3">
+      <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#1EA64B]/10">
+        <Stack size={20} className="text-[#1EA64B]" />
+      </div>
 
-            <div className="relative z-10">
-              <Stack size={22} className="text-[#1EA64B] mb-3" />
-              <h3 className="text-white font-semibold mb-2">
-                Equity Instruments
-              </h3>
-              <p className="text-gray-300 text-sm leading-relaxed">
-                Investments are primarily made in listed equities, with selective exposure to unlisted and pre-IPO opportunities where risk-reward is favourable.
-              </p>
-            </div>
-          </div>
+      <h3 className="text-lg font-semibold text-white">
+        Equity Instruments
+      </h3>
+    </div>
 
-          {/* CARD 3 */}
-          <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden">
-            <div className="absolute -top-10 -right-10 w-[180px] h-[180px] bg-[#1EA64B]/20 blur-[100px] rounded-full"></div>
+    <p className="mt-4 text-sm leading-relaxed text-gray-300">
+      Investments are primarily made in listed equities, with selective
+      exposure to unlisted and pre-IPO opportunities where risk-reward is
+      favourable.
+    </p>
+  </div>
 
-            <div className="relative z-10">
-              <Target size={22} className="text-[#1EA64B] mb-3" />
-              <h3 className="text-white font-semibold mb-2">
-                High Conviction Structure
-              </h3>
-              <p className="text-gray-300 text-sm leading-relaxed">
-                The portfolio follows a concentrated “comet” approach — higher allocation to best ideas complemented by a diversified tail — enabling meaningful alpha generation.
-              </p>
-            </div>
-          </div>
+  {/* CARD 3 */}
+  <div className="rounded-2xl border border-[#1EA64B]/15 bg-[#05221d] p-6">
+    <div className="flex items-center gap-3">
+      <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#1EA64B]/10">
+        <Target size={20} className="text-[#1EA64B]" />
+      </div>
 
-          {/* CARD 4 */}
-          <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden">
-            <div className="absolute -top-10 -right-10 w-[180px] h-[180px] bg-[#1EA64B]/20 blur-[100px] rounded-full"></div>
+      <h3 className="text-lg font-semibold text-white">
+        High Conviction Structure
+      </h3>
+    </div>
 
-            <div className="relative z-10">
-              <ListChecks size={22} className="text-[#1EA64B] mb-3" />
-              <h3 className="text-white font-semibold mb-2">
-                Focused Portfolio Size
-              </h3>
-              <p className="text-gray-300 text-sm leading-relaxed">
-                Maintains a disciplined portfolio of approximately 30 (±5) carefully selected companies to ensure adequate monitoring and conviction-led allocation.
-              </p>
-            </div>
-          </div>
+    <p className="mt-4 text-sm leading-relaxed text-gray-300">
+      The portfolio follows a concentrated “comet” approach — higher allocation
+      to best ideas complemented by a diversified tail — enabling meaningful
+      alpha generation.
+    </p>
+  </div>
 
-          {/* CARD 5 (FULL WIDTH) */}
-          <div className="md:col-span-2 relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden">
-            <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full"></div>
+  {/* CARD 4 */}
+  <div className="rounded-2xl border border-[#1EA64B]/15 bg-[#05221d] p-6">
+    <div className="flex items-center gap-3">
+      <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#1EA64B]/10">
+        <ListChecks size={20} className="text-[#1EA64B]" />
+      </div>
 
-            <div className="relative z-10">
-              <WaveSine size={22} className="text-[#1EA64B] mb-3" />
-              <h3 className="text-white font-semibold mb-2">
-                Volatility Profile
-              </h3>
-              <p className="text-gray-300 text-sm leading-relaxed">
-                Due to higher exposure towards emerging businesses and concentrated positioning, the portfolio may experience relatively higher interim volatility while targeting superior long-term returns.
-              </p>
-            </div>
-          </div>
+      <h3 className="text-lg font-semibold text-white">
+        Focused Portfolio Size
+      </h3>
+    </div>
 
-        </div>
+    <p className="mt-4 text-sm leading-relaxed text-gray-300">
+      Maintains a disciplined portfolio of approximately 30 (±5) carefully
+      selected companies to ensure adequate monitoring and conviction-led
+      allocation.
+    </p>
+  </div>
+
+  {/* CARD 5 */}
+  <div className="md:col-span-2 rounded-2xl border border-[#1EA64B]/15 bg-[#05221d] p-6">
+    <div className="flex items-center gap-3">
+      <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#1EA64B]/10">
+        <WaveSine size={20} className="text-[#1EA64B]" />
+      </div>
+
+      <h3 className="text-lg font-semibold text-white">
+        Volatility Profile
+      </h3>
+    </div>
+
+    <p className="mt-4 text-sm leading-relaxed text-gray-300">
+      Due to higher exposure towards emerging businesses and concentrated
+      positioning, the portfolio may experience relatively higher interim
+      volatility while targeting superior long-term returns.
+    </p>
+  </div>
+</div>
 
       </div>
     </section>

@@ -3,6 +3,7 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { EnvelopeSimple, FileText } from "phosphor-react";
+import NewletterForm from "./NewletterForm";
 
 export default function page() {
   const months = [
@@ -44,7 +45,9 @@ export default function page() {
                       aria-hidden="true"
                     />
                   </div>
-                  <h2 className="text-lg font-semibold text-white">Newsletter</h2>
+                  <h2 className="text-lg font-semibold text-white">
+                    Newsletter
+                  </h2>
                 </div>
 
                 <p className="mb-6 text-sm text-gray-300">
@@ -52,64 +55,7 @@ export default function page() {
                   trends, investment insights, and fund performance.
                 </p>
 
-                <form className="space-y-4" aria-label="Newsletter signup">
-                  <div>
-                    <label
-                      htmlFor="newsletter-name"
-                      className="mb-2 block text-sm text-gray-300"
-                    >
-                      Full Name
-                    </label>
-                    <input
-                      id="newsletter-name"
-                      name="name"
-                      type="text"
-                      autoComplete="name"
-                      className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
-                    />
-                  </div>
-
-                  <div>
-                    <label
-                      htmlFor="newsletter-email"
-                      className="mb-2 block text-sm text-gray-300"
-                    >
-                      Email Address
-                    </label>
-                    <input
-                      id="newsletter-email"
-                      name="email"
-                      type="email"
-                      required
-                      aria-required="true"
-                      autoComplete="email"
-                      className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
-                    />
-                  </div>
-
-                  <div>
-                    <label
-                      htmlFor="newsletter-phone"
-                      className="mb-2 block text-sm text-gray-300"
-                    >
-                      Phone Number
-                    </label>
-                    <input
-                      id="newsletter-phone"
-                      name="phone"
-                      type="tel"
-                      autoComplete="tel"
-                      className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
-                    />
-                  </div>
-
-                  <button
-                    type="submit"
-                    className="mt-2 cursor-pointer w-full rounded-lg bg-[#1EA64B] py-3 text-sm font-medium transition hover:opacity-90"
-                  >
-                    Subscribe to Newsletter
-                  </button>
-                </form>
+                <NewletterForm />
 
                 <div className="mt-10 border-t border-white/10 pt-6">
                   <h3 className="mb-4 text-sm font-medium text-white">
@@ -141,12 +87,14 @@ export default function page() {
                       aria-hidden="true"
                     />
                   </div>
-                  <h2 className="text-lg font-semibold text-white">Fact Sheet</h2>
+                  <h2 className="text-lg font-semibold text-white">
+                    Fact Sheet
+                  </h2>
                 </div>
 
                 <p className="mb-6 text-sm text-gray-300">
-                  Access monthly fact sheets containing detailed fund performance,
-                  portfolio composition, and key metrics.
+                  Access monthly fact sheets containing detailed fund
+                  performance, portfolio composition, and key metrics.
                 </p>
 
                 <div className="mb-6 rounded-lg border border-[#1EA64B]/20 bg-[#1EA64B]/10 p-4 text-sm text-gray-300">

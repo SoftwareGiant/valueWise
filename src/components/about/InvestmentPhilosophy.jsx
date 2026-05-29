@@ -1,0 +1,119 @@
+"use client";
+
+import {
+  TrendUp,
+  Target,
+  ShieldCheck,
+} from "phosphor-react";
+
+const philosophy = [
+  {
+    icon: TrendUp,
+    number: "01",
+    title: "Long-Term Wealth Creation",
+    description:
+      "We focus on owning businesses capable of generating durable value and sustained wealth creation across market cycles.",
+  },
+  {
+    icon: Target,
+    number: "02",
+    title: "Relative Outperformance",
+    description:
+      "We strive to outperform the benchmark over medium to long term, especially during market drawdowns and generate superior outcomes through differentiated ideas and disciplined execution.",
+  },
+  {
+    icon: ShieldCheck,
+    number: "03",
+    title: "Disciplined Risk Management",
+    description:
+      "We evaluate all investment opportunities through a balanced risk-reward lens supported by internal risk guardrails.",
+  },
+];
+
+export default function InvestmentPhilosophy() {
+  return (
+    <section className="relative overflow-hidden bg-[#041A18] py-24 px-6">
+
+      {/* 🔥 BACKGROUND GLOW */}
+      <div className="absolute left-1/2 top-0 -translate-x-1/2 w-[700px] h-[700px] bg-[#1EA64B]/10 blur-[180px] rounded-full"></div>
+
+      <div className="relative z-10 mx-auto max-w-[1100px]">
+
+        {/* ================= HEADING ================= */}
+        <div className="max-w-[760px]">
+
+      
+
+          <h2 className="heading text-[38px] text-[#1EA64B] md:text-[56px] leading-[1.1] ">
+           
+             INVESTMENT PHILOSOPHY
+           
+          </h2>
+
+          <p className="mt-6 text-gray-400 text-[15px] leading-relaxed max-w-[680px]">
+            Our philosophy is built around disciplined investing, long-term
+            thinking, and consistent risk management aimed at delivering
+            sustainable wealth creation for investors.
+          </p>
+
+        </div>
+
+        {/* ================= CARDS ================= */}
+        <div className="mt-16 grid gap-6 lg:grid-cols-3">
+
+          {philosophy.map((item, index) => {
+            const Icon = item.icon;
+
+            return (
+              <div
+                key={index}
+                className="group relative overflow-hidden rounded-[30px] border border-white/10 bg-gradient-to-br from-[#052824] to-[#041A18] p-8 transition duration-300 hover:-translate-y-2 hover:border-[#1EA64B]/30"
+              >
+
+                {/* 🔥 HOVER GLOW */}
+                <div className="absolute -right-10 -top-10 h-[180px] w-[180px] rounded-full bg-[#1EA64B]/10 blur-[90px] opacity-0 transition duration-300 group-hover:opacity-100"></div>
+
+                {/* NUMBER */}
+                <div className="relative z-10 flex items-center justify-between">
+
+                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-[#1EA64B]/10 bg-[#1EA64B]/10">
+
+                    <Icon
+                      size={28}
+                      weight="duotone"
+                      className="text-[#1EA64B]"
+                    />
+
+                  </div>
+
+                  <span className="text-[32px] font-semibold text-white/10">
+                    {item.number}
+                  </span>
+
+                </div>
+
+                {/* CONTENT */}
+                <div className="relative z-10 mt-8">
+
+                  <h3 className="text-[22px] font-semibold leading-snug text-white">
+                    {item.title}
+                  </h3>
+
+                  <div className="mt-5 h-[1px] w-16 bg-[#1EA64B]/20"></div>
+
+                  <p className="mt-5 text-sm leading-relaxed text-gray-400">
+                    {item.description}
+                  </p>
+
+                </div>
+
+              </div>
+            );
+          })}
+
+        </div>
+
+      </div>
+    </section>
+  );
+}

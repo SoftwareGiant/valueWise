@@ -8,7 +8,7 @@ export default function WhyChoose() {
       <div className="max-w-[1100px] sm:mx-auto sm:text-center">
         {/* SMALL TITLE */}
         <p className="text-[#1EA64B] text-sm tracking-widest font-medium uppercase">
-          Why Choose ValueWise
+          Why ValueWise
         </p>
 
         {/* MAIN HEADING */}
@@ -17,10 +17,13 @@ export default function WhyChoose() {
         </h2>
 
         {/* underline */}
-        <div className="w-12 h-[3px] bg-[#1EA64B] sm:mx-auto mt-4 rounded" aria-hidden="true"></div>
+        <div
+          className="w-12 h-[3px] bg-[#1EA64B] sm:mx-auto mt-4 rounded"
+          aria-hidden="true"
+        ></div>
 
         {/* CARDS */}
-               <div className="grid md:grid-cols-3 gap-6 mt-12">
+        <div className="grid md:grid-cols-3 gap-6 mt-12">
           {/* CARD 1 */}
           <div className="bg-white border hover:border-emerald-800 rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
@@ -37,8 +40,9 @@ export default function WhyChoose() {
             </h3>
 
             <p className="mt-3 text-sm text-gray-600 leading-relaxed">
-              Bottom-up stock selection driven by in-depth fundamental research
-              and disciplined valuation framework.
+              Identifying high-quality opportunities through bottom-up
+              fundamental analysis, disciplined due diligence, and deep market
+              research.
             </p>
             {/* 
             <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1 group">
@@ -62,8 +66,8 @@ export default function WhyChoose() {
             </h3>
 
             <p className="mt-3 text-sm text-gray-600 leading-relaxed">
-              Selective use of derivatives and hedging strategies to protect
-              capital during market volatility.
+              Defined risk guardrails and prudent portfolio construction to
+              preserve capital while optimizing risk-adjusted returns.
             </p>
             {/* 
             <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1">
@@ -74,16 +78,21 @@ export default function WhyChoose() {
           {/* CARD 3 */}
           <div className="bg-white border hover:border-emerald-800 rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
-              <Users size={26} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />
+              <Users
+                size={26}
+                weight="duotone"
+                className="text-[#1EA64B]"
+                aria-hidden="true"
+              />
             </div>
 
             <h3 className="heading text-lg font-semibold text-[#1c1c1c]">
-              Experienced Team
+              Experienced Leadership
             </h3>
 
             <p className="body-text mt-3 text-sm text-gray-600 leading-relaxed">
-              Led by seasoned professionals with proven track record across
-              multiple market cycles.
+              Led by seasoned investment professionals with experience across
+              leading institutions and multiple market cycles.
             </p>
 
             {/* <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1">

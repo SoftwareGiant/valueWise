@@ -1,88 +1,151 @@
 "use client";
+
 import Link from "next/link";
-import { TrendUp, Target, ShieldCheck } from "phosphor-react";
+
+import {
+  CalendarBlank,
+  ChartLineUp,
+  Globe,
+  CurrencyInr,
+  ArrowsLeftRight,
+  FileText,
+  ArrowRight,
+} from "phosphor-react";
+
+const fundInfo = [
+  {
+    icon: CalendarBlank,
+    text: "Open-ended scheme",
+  },
+  {
+    icon: CurrencyInr,
+    text: "Inception date: 17th December 2024",
+  },
+  {
+    icon: ChartLineUp,
+    text: "Benchmark: NSE500 TRI",
+  },
+  {
+    icon: Globe,
+    text: "INR denominated fund for Resident and Non-Resident Investors",
+  },
+  {
+    icon: ArrowsLeftRight,
+    text: "Long Short Indian Equity Strategy",
+  },
+  {
+    icon: FileText,
+    text: "Monthly Investor Statements of Accounts (SOA)",
+  },
+];
 
 export default function OfferingPreview() {
   return (
-    <section className="relative bg-[#041A18] py-28   px-6 overflow-hidden">
-      {/* 🔥 BACKGROUND GLOW */}
-      <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#1EA64B]/10 blur-[160px] rounded-full" aria-hidden="true"></div>
+    <section className="relative overflow-hidden bg-[#F5F7F6] py-24 px-6">
 
-      <div className="relative z-10 max-w-[1100px]  mx-auto">
-        {/* 🔥 HEADER */}
-        <div className="mb-14 max-w-[800px]">
-          <p className="text-[#1EA64B] text-sm tracking-[2px] mb-3">
-            OUR OFFERING
-          </p>
+      {/* 🔥 GLOW */}
+      <div className="absolute right-0 top-0 h-[400px] w-[400px] rounded-full bg-[#1EA64B]/10 blur-[140px]"></div>
 
-          <h2 className="heading text-[42px] md:text-[52px] text-white leading-[1.1] mb-5">
-            Investment Strategies Built for{" "}
-            <span className="text-[#1EA64B]">Long-Term Alpha</span>
-          </h2>
-          <div className="w-12 h-[3px] bg-[#1EA64B] my-4 rounded" aria-hidden="true"></div>
+      <div className="relative z-10 mx-auto max-w-[1200px]">
 
-          <p className="text-gray-300 text-[15px]">
-            Our disciplined framework combines deep research, tactical
-            positioning, and robust risk management to deliver consistent
-            long-term performance.
-          </p>
-        </div>
+        {/* ================= TOP ================= */}
+        <div className="grid gap-14 lg:grid-cols-[1fr_520px] items-center">
 
-        {/* 🔥 CARDS */}
-        <div className="grid md:grid-cols-3 gap-8">
-          {[
-            {
-              title: "Fundamental Approach",
-              desc: "Bottom-up stock selection driven by deep research and long-term value creation.",
-              icon: <TrendUp size={22} aria-hidden="true" />,
-            },
-            {
-              title: "Tactical Approach",
-              desc: "Flexible positioning to capture market inefficiencies and short-term opportunities.",
-              icon: <Target size={22} aria-hidden="true" />,
-            },
-            {
-              title: "Risk Management",
-              desc: "Structured risk controls to protect capital and ensure stability across cycles.",
-              icon: <ShieldCheck size={22} aria-hidden="true" />,
-            },
-          ].map((item, i) => (
-            <div
-              key={i}
-              className="group relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-7 overflow-hidden hover:-translate-y-2 transition duration-500"
-            >
-              {/* glow */}
-              <div className="absolute -top-16 -right-16 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[120px] rounded-full opacity-0 group-hover:opacity-100 transition" aria-hidden="true"></div>
+          {/* LEFT */}
+          <div>
 
-              <div className="relative z-10">
-                {/* icon */}
-                <div className="w-12 h-12 flex items-center justify-center rounded-xl bg-[#1EA64B]/10 text-[#1EA64B] mb-5">
-                  {item.icon}
-                </div>
+            <p className="text-[#1EA64B] text-sm tracking-[3px] mb-4">
+              FEATURED FUND
+            </p>
 
-                {/* title */}
-                <h3 className="text-white text-lg font-semibold mb-3">
-                  {item.title}
-                </h3>
+            <h2 className="heading text-[38px] md:text-[56px] leading-[1.1] text-[#0f1f1c]">
+              Value Wise{" "}
+              <span className="text-[#1EA64B]">
+                Undiscovered Fund
+              </span>
+            </h2>
 
-                {/* desc */}
-                <p className="text-gray-300 text-sm leading-relaxed">
-                  {item.desc}
-                </p>
-              </div>
+            <p className="mt-6 text-gray-600 text-[15px] leading-relaxed max-w-[640px]">
+              A SEBI registered Category III Alternative Investment Fund aiming
+              to generate superior risk-adjusted returns over the medium to long
+              term by identifying alpha generating Indian businesses.
+            </p>
+
+         
+
+            {/* CTA */}
+            <div className="mt-10">
+
+              <Link href="/offering">
+
+                <button className="relative overflow-hidden rounded-xl bg-[#1EA64B] px-7 py-3 text-sm font-medium text-white group cursor-pointer">
+
+                  {/* glow */}
+                  <span className="absolute inset-0 bg-[#1EA64B] blur-md opacity-40 transition group-hover:opacity-70"></span>
+
+                  <span className="relative z-10 flex items-center gap-2">
+                    Explore Our Offerings
+                    <ArrowRight size={18} />
+                  </span>
+
+                </button>
+
+              </Link>
+
             </div>
-          ))}
+
+          </div>
+
+          {/* ================= RIGHT CARD ================= */}
+          <div className="relative">
+
+            {/* glow */}
+            <div className="absolute -inset-4 rounded-[36px] bg-[#1EA64B]/10 blur-3xl"></div>
+
+            <div className="relative overflow-hidden rounded-[32px] border border-[#1EA64B]/10 bg-white p-8 shadow-[0_20px_60px_rgba(0,0,0,0.06)]">
+
+              {/* top gradient */}
+              <div className="absolute top-0 left-0 h-1 w-full bg-gradient-to-r from-[#1EA64B] to-emerald-300"></div>
+
+             <div className="grid gap-4">
+
+  {fundInfo.map((item, index) => {
+    const Icon = item.icon;
+
+    return (
+      <div
+        key={index}
+        className="flex items-center gap-4 rounded-2xl border border-[#1EA64B]/10 bg-[#F8FBF9] p-5 transition hover:-translate-y-1"
+      >
+
+        {/* ICON */}
+        <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl bg-[#1EA64B]/10">
+
+          <Icon
+            size={22}
+            weight="duotone"
+            className="text-[#1EA64B]"
+          />
+
         </div>
 
-        {/* 🔥 CTA */}
-        <div className="mt-12 flex items-center gap-4">
-          <Link 
-            href="/offering"
-            className="inline-block bg-[#1EA64B] cursor-pointer px-6 py-3 rounded-lg text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#1EA64B] focus:ring-offset-2 focus:ring-offset-[#041A18]"
-          >
-              Explore Our Offering →
-          </Link>
+        {/* TEXT */}
+        <p className="text-sm  leading-relaxed text-[#0f1f1c]">
+          {item.text}
+        </p>
+
+      </div>
+    );
+  })}
+
+</div>
+
+            </div>
+
+          </div>
+
         </div>
+
       </div>
     </section>
   );

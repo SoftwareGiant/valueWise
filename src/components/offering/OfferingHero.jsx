@@ -24,12 +24,10 @@ export default function OfferingSection() {
           <div className="space-y-5 text-gray-300 text-[15px] leading-relaxed">
 
             <p>
-              Value Wise Undiscovered Fund is a SEBI registered Category III Alternative Investment Fund – Long Short strategy, aiming to generate superior long-term risk-adjusted returns for investors. The fund follows a research-driven and disciplined investment framework focused on capital preservation and sustainable wealth creation.
-            </p>
+          Value Wise Undiscovered Fund is the first scheme of Value Wise Investment Trust, a SEBI-registered Category III AIF. This open-ended scheme follows a long–short strategy focused on identifying high-conviction opportunities in Indian equities while seeking superior risk-adjusted returns through disciplined investing, prudent portfolio construction and selective hedging. </p>
 
             <p>
-              We manage the portfolio through an integrated multi-layer approach:
-            </p>
+         We manage the portfolio through an integrated multi-layer approach:  </p>
 
           </div>
 
@@ -50,8 +48,7 @@ export default function OfferingSection() {
               </h3>
 
               <p className="text-gray-300 text-sm leading-relaxed">
-                Bottom-up stock selection based on business quality, earnings visibility, return on capital, valuation comfort, and management strength to create long-term compounding opportunities.
-              </p>
+          Bottom-up stock selection based on business quality, earnings visibility, return on capital, valuation comfort, and management strength to create long-term compounding opportunities.   </p>
             </div>
           </div>
 
@@ -66,8 +63,7 @@ export default function OfferingSection() {
               </h3>
 
               <p className="text-gray-300 text-sm leading-relaxed">
-                Opportunistic allocation to capture alpha arising from corporate actions, volatility, and valuation dislocations across market cycles.
-              </p>
+            Opportunistic allocation to capture alpha arising from corporate actions, volatility, and valuation dislocations across market cycles. </p>
             </div>
           </div>
 

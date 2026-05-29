@@ -19,7 +19,7 @@ export default function Careershero() {
         {/* ================= HERO ================= */}
         <div className="max-w-[750px] mb-16">
 
-          <h1 className="heading text-4xl md:text-5xl text-white mb-5">
+          <h1 className="heading text-[42px] md:text-[64px]  text-white mb-5">
             Join Our <span className="text-[#1EA64B]">Team</span>
           </h1>
 
@@ -55,8 +55,7 @@ export default function Careershero() {
                 </h3>
 
                 <p className="text-gray-300 text-sm">
-                  Work directly with senior leadership and gain exposure to institutional-grade investment management.
-                </p>
+              Work directly with senior leadership and gain exposure to institutional-grade investment management.   </p>
 
               </div>
             </div>
@@ -73,12 +72,11 @@ export default function Careershero() {
                 </div>
 
                 <h3 className="text-white font-semibold mb-2">
-                  Learning Culture
+              Learning Environment 
                 </h3>
 
                 <p className="text-gray-300 text-sm">
-                  Continuous learning environment with access to research resources and market insights.
-                </p>
+              Take on meaningful responsibilities in an organization that encourages continuous learning and practical experience.</p>
 
               </div>
             </div>
@@ -99,8 +97,9 @@ export default function Careershero() {
                 </h3>
 
                 <p className="text-gray-300 text-sm">
-                  Your work directly influences investment decisions and portfolio outcomes.
-                </p>
+             Your work directly influences investment decisions and portfolio outcomes.
+
+  </p>
 
               </div>
             </div>
@@ -121,8 +120,7 @@ export default function Careershero() {
                 </h3>
 
                 <p className="text-gray-300 text-sm">
-                  Work in a supportive environment that values integrity, transparency, and teamwork.
-                </p>
+              Work in an environment that values integrity, transparency, accountability, and teamwork. </p>
 
               </div>
             </div>

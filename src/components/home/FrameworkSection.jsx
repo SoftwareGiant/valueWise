@@ -1,0 +1,125 @@
+"use client";
+
+import {
+  GlobeHemisphereWest,
+  TrendUp,
+  ChartLineUp,
+  ShieldCheck,
+  Scales,
+} from "phosphor-react";
+
+const pillars = [
+  {
+    icon: GlobeHemisphereWest,
+    title: "Opportunity Size",
+    description:
+      "Large and expanding markets that can support sustained long-term growth.",
+  },
+  {
+    icon: TrendUp,
+    title: "Growth Potential",
+    description:
+      "Businesses with the ability to deliver consistent growth in revenue and earnings over time.",
+  },
+  {
+    icon: ChartLineUp,
+    title: "Growth Quality",
+    description:
+      "Businesses that convert growth into durable value through strong capital efficiency and profitability.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Management Quality",
+    description:
+      "Leadership’s focus on strong governance and disciplined capital allocation.",
+  },
+  {
+    icon: Scales,
+    title: "Valuation Discipline",
+    description:
+      "Investing with a focus on intrinsic value and attractive risk-reward opportunities.",
+  },
+];
+
+const FrameworkSection = () => {
+  return (
+    <section className="relative overflow-hidden bg-[#041A18] py-24 px-6">
+
+      {/* 🔥 BACKGROUND GLOW */}
+      <div className="absolute left-1/2 top-0 -translate-x-1/2 w-[700px] h-[700px] bg-[#1EA64B]/10 blur-[180px] rounded-full"></div>
+
+      <div className="relative z-10 mx-auto max-w-[1200px]">
+
+        {/* ================= HEADING ================= */}
+        <div className="max-w-[760px]">
+
+          <p className="text-[#1EA64B] text-sm tracking-[3px] mb-4">
+            INVESTMENT FRAMEWORK
+          </p>
+
+          <h2 className="heading text-[38px] md:text-[56px] leading-[1.1] text-white">
+            Our Framework for{" "}
+            <span className="text-[#1EA64B]">
+              Identifying Tomorrow’s Winners
+            </span>
+          </h2>
+
+          <p className="mt-6 text-gray-400 text-[15px] leading-relaxed max-w-[700px]">
+            We evaluate every investment opportunity through five key tenets
+            that guide our search for businesses capable of creating
+            sustainable long-term value.
+          </p>
+
+        </div>
+
+        {/* ================= CARDS ================= */}
+        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+          {pillars.map((pillar, index) => {
+            const Icon = pillar.icon;
+
+            return (
+              <div
+                key={index}
+                className="group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-7 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+              >
+
+                {/* glow */}
+                <div className="absolute -right-10 -top-10 h-[140px] w-[140px] rounded-full bg-[#1EA64B]/10 blur-[80px] transition group-hover:bg-[#1EA64B]/20"></div>
+
+                <div className="relative z-10">
+
+                  {/* ICON */}
+                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#1EA64B]/10 border border-[#1EA64B]/10">
+
+                    <Icon
+                      size={28}
+                      weight="duotone"
+                      className="text-[#1EA64B]"
+                    />
+
+                  </div>
+
+                  {/* TITLE */}
+                  <h3 className="text-xl font-semibold text-white mb-4">
+                    {pillar.title}
+                  </h3>
+
+                  {/* DESC */}
+                  <p className="text-sm leading-relaxed text-gray-400">
+                    {pillar.description}
+                  </p>
+
+                </div>
+
+              </div>
+            );
+          })}
+
+        </div>
+
+      </div>
+    </section>
+  );
+}
+export default FrameworkSection

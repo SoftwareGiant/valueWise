@@ -1,5 +1,6 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
+import FundCTA from "@/components/offering/FundCTA";
 import FundFeatures from "@/components/offering/FundFeatures";
 import OfferingSection from "@/components/offering/OfferingHero";
 import PortfolioCharacteristics from "@/components/offering/PortfolioCharacteristics";
@@ -12,9 +13,10 @@ const page = () => {
       <Navbar />
       <main id="main-content">
         <OfferingSection />
-        <TeamStructure />
+        {/* <TeamStructure /> */}
         <PortfolioCharacteristics />
         <FundFeatures />
+        <FundCTA/>
       </main>
       <Footer />
     </div>

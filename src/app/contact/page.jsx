@@ -28,16 +28,20 @@ export default function page() {
 
             <div className="grid gap-10 md:grid-cols-2">
               <div className="space-y-8">
-                <h2 className="text-xl font-semibold text-white">Get In Touch</h2>
+                <h2 className="text-xl font-semibold text-white">
+                  Get In Touch
+                </h2>
 
                 <ContactItem
                   icon={<MapPin size={20} aria-hidden="true" />}
                   title="Office Address"
                   content={
                     <>
-                      ValueWise Advisory LLP <br />
-                      Mumbai, Maharashtra <br />
-                      India
+                      Unit 1221, The Summit Business Bay,
+                      <br />
+                      Gundavali, Andheri East,
+                      <br />
+                      Mumbai - 400093, India
                     </>
                   }
                 />
@@ -47,12 +51,12 @@ export default function page() {
                   title="Email"
                   content={
                     <>
-                      info@valuewise.in <br />
-                      invest@valuewise.in
+                      investor_relations@valuewisecapital.com <br />
+                      Operations@valuewisecapital.com
                     </>
                   }
                 />
-
+                {/* 
                 <ContactItem
                   icon={<Phone size={20} aria-hidden="true" />}
                   title="Phone"
@@ -62,14 +66,14 @@ export default function page() {
                       Monday to Friday, 9:30 AM - 6:00 PM IST
                     </>
                   }
-                />
+                /> */}
 
                 <ContactItem
                   icon={<Clock size={20} aria-hidden="true" />}
                   title="Business Hours"
                   content={
                     <>
-                      Monday - Friday: 9:30 AM - 6:00 PM <br />
+                      Monday - Friday: 8:30 AM - 6:00 PM <br />
                       Saturday - Sunday: Closed
                     </>
                   }
@@ -79,9 +83,9 @@ export default function page() {
                   <p className="mb-2 text-white font-medium">
                     Investment Inquiries
                   </p>
-                  For detailed information about our fund, investment process, or
-                  to schedule a meeting, please use the contact form or reach out
-                  directly via email or phone.
+                  For detailed information about our fund, investment process,
+                  or to schedule a meeting, please use the contact form or reach
+                  out directly via email or phone.
                 </div>
 
                 <div className="mt-12 overflow-hidden rounded-2xl border border-[#1EA64B]/20">
@@ -99,7 +103,7 @@ export default function page() {
               </div>
 
               <div>
-             <Contactform/>
+                <Contactform />
               </div>
             </div>
           </div>
@@ -109,8 +113,6 @@ export default function page() {
     </div>
   );
 }
-
-
 
 function ContactItem({ icon, title, content }) {
   return (

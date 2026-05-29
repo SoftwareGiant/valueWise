@@ -1,4 +1,5 @@
 import { Geist, Geist_Mono, Inter, Playfair_Display } from "next/font/google";
+import { Toaster } from "react-hot-toast";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -56,6 +57,37 @@ export default function RootLayout({ children }) {
           Skip to main content
         </a>
         {children}
+        <Toaster
+          position="top-center"
+          toastOptions={{
+            duration: 3500,
+            style: {
+              background: "rgba(4, 26, 24, 0.94)",
+              color: "#E8FFF0",
+              border: "1px solid rgba(30, 166, 75, 0.28)",
+              borderRadius: "9999px",
+              padding: "14px 18px",
+              boxShadow: "0 20px 60px rgba(0, 0, 0, 0.35)",
+              backdropFilter: "blur(16px)",
+            },
+            success: {
+              iconTheme: {
+                primary: "#1EA64B",
+                secondary: "#041A18",
+              },
+            },
+            error: {
+              style: {
+                border: "1px solid rgba(249, 115, 22, 0.28)",
+                color: "#FFE7D6",
+              },
+              iconTheme: {
+                primary: "#F97316",
+                secondary: "#2A140B",
+              },
+            },
+          }}
+        />
       </body>
     </html>
   );

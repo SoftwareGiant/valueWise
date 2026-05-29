@@ -42,7 +42,7 @@ export default function Navbar() {
           <Link
             href="/"
             aria-label="Go to the ValueWise home page"
-            className="focus:outline-none focus:ring-2 focus:ring-[#1EA64B] rounded-sm"
+  className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1EA64B] rounded-sm"
           >
             <Image
               src="/mainlogo.png"
