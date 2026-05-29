@@ -34,17 +34,15 @@ const Contactform = () => {
       const data = await response.json();
 
       if (data.success) {
-        toast.success(
-          "Thank you for reaching out. Our team will get back to you shortly."
-        );
+        toast.success("Example toast: form submitted successfully.");
 
         e.target.reset();
       } else {
-        toast.error("Something went wrong. Please try again.");
+        toast.error("Example toast: something went wrong.");
       }
     } catch (error) {
       console.error(error);
-      toast.error("Failed to submit form.");
+      toast.error("Example toast: request failed.");
     } finally {
       setLoading(false);
     }
