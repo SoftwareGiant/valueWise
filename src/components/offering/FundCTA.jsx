@@ -19,16 +19,14 @@ export default function FundCTA() {
 
             {/* Left */}
             <div className="max-w-[700px]">
-              <p className="mb-3 text-sm tracking-[3px] text-[#1EA64B]">
-                FEATURED FUND
-              </p>
+             
 
               <h2 className="heading text-3xl md:text-4xl text-white">
-                Interested in Learning More About the Fund?
+                Interested to learn more about the fund?
               </h2>
 
               <p className="mt-5 text-sm leading-relaxed text-gray-400 md:text-[15px]">
-             Connect with us to receive detailed information on fund features, fees, and investment-related details.
+             Reach out to us to receive detailed information on fund features, fees, and investment-related information.
               </p>
             </div>
 

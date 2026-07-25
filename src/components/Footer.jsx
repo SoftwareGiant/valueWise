@@ -3,12 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import {
-  Envelope,
-  LinkedinLogo,
-  MapPin,
-  Phone,
-} from "phosphor-react";
+import { Envelope, LinkedinLogo, MapPin, Phone } from "phosphor-react";
 
 const quickLinks = [
   { name: "About Us", href: "/about" },
@@ -52,37 +47,12 @@ export default function Footer() {
             </Link>
 
             <p className="mt-4 text-sm leading-relaxed text-gray-400 max-w-[420px]">
-              ValueWise Advisory LLP is a SEBI-registered investment management
-              firm focused on delivering disciplined, research-driven investment
-              solutions in Indian equity markets.
+              ValueWise Advisory LLP is the Investment Manager to a
+              SEBI-registered AIF focused on delivering disciplined,
+              research-driven investment solutions in Indian equity markets.
             </p>
 
-            <div className="mt-3 max-w-[420px] rounded-2xl border border-white/10 bg-white/5 p-4 text-xs leading-relaxed text-gray-400">
-              <p className="font-medium uppercase tracking-[0.18em] text-[#9FE0B4]">
-                Compliance Information
-              </p>
-              <div className="mt-2 space-y-2">
-                <p>
-                  <span className="text-white">Investment Managers:</span>{" "}
-                  Valuewise Advisory LLP
-                </p>
-                <p>
-                  <span className="text-white">LLPIN:</span> ACD-3914
-                </p>
-                <p>
-                  <span className="text-white">Category:</span> III Alternative
-                  Investment Fund
-                </p>
-                <p>
-                  <span className="text-white">Name of the AIF:</span> Value
-                  Wise Investment Trust
-                </p>
-                <p>
-                  <span className="text-white">SEBI Reg. No:</span>{" "}
-                  IN/AIF3/23-24/1475
-                </p>
-              </div>
-            </div>
+            
           </div>
 
           {/* ================= QUICK LINKS ================= */}
@@ -119,7 +89,7 @@ export default function Footer() {
                 className="flex w-fit items-start gap-3 text-gray-400 transition hover:text-white focus:outline-none focus:ring-2 focus:ring-[#1EA64B] rounded-sm px-1 -mx-1"
               >
                 <Envelope size={18} className="mt-0.5 flex-shrink-0" />
-                <span>Operations@valuewisecapital.com</span>
+                <span>investor_relations@valuewisecapital.com</span>
               </a>
 
               {/* PHONE */}
@@ -159,7 +129,7 @@ export default function Footer() {
         </div>
 
         {/* ================= DISCLAIMER ================= */}
-        <div className="mt-12 rounded-2xl border border-white/10 bg-white/5 p-3 text-xs leading-relaxed text-gray-500 backdrop-blur">
+        <div className="mt-12 p-3 text-xs leading-relaxed text-gray-500">
           Investments in securities markets are subject to market risks. Please
           read all related documents carefully before investing. Past
           performance may not be indicative of future results.

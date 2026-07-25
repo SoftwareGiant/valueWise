@@ -26,16 +26,12 @@ const fundInfo = [
     text: "Benchmark: NSE500 TRI",
   },
   {
-    icon: Globe,
-    text: "INR denominated fund for Resident and Non-Resident Investors",
-  },
-  {
     icon: ArrowsLeftRight,
-    text: "Long Short Indian Equity Strategy",
+    text: "Long Short Strategy",
   },
   {
     icon: FileText,
-    text: "Monthly Investor Statements of Accounts (SOA)",
+    text: "Monthly post-tax NAV reporting for investors",
   },
 ];
 
@@ -54,12 +50,8 @@ export default function OfferingPreview() {
           {/* LEFT */}
           <div>
 
-            <p className="text-[#1EA64B] text-sm tracking-[3px] mb-4">
-              FEATURED FUND
-            </p>
-
             <h2 className="heading text-[38px] md:text-[56px] leading-[1.1] text-[#0f1f1c]">
-              Value Wise{" "}
+             Introducing Value Wise{" "}
               <span className="text-[#1EA64B]">
                 Undiscovered Fund
               </span>

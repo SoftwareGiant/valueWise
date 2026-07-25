@@ -14,7 +14,7 @@ export default function page() {
           <div className="absolute left-1/2 top-0 h-[600px] w-[600px] -translate-x-1/2 rounded-full bg-[#1EA64B]/10 blur-[160px]"></div>
 
           <div className="relative z-10 mx-auto max-w-[1100px]">
-            <div className="mb-14 max-w-[700px]">
+            <div className="mb-14">
               <h1 className="heading mb-4 text-4xl text-white md:text-5xl">
                 Contact <span className="text-[#1EA64B]">Us</span>
               </h1>
@@ -52,7 +52,6 @@ export default function page() {
                   content={
                     <>
                       investor_relations@valuewisecapital.com <br />
-                      Operations@valuewisecapital.com
                     </>
                   }
                 />
@@ -73,8 +72,8 @@ export default function page() {
                   title="Business Hours"
                   content={
                     <>
-                      Monday - Friday: 8:30 AM - 6:00 PM <br />
-                      Saturday - Sunday: Closed
+                      Monday - Saturday: 8:30 AM - 6:00 PM <br />
+                      Sunday: Closed
                     </>
                   }
                 />
@@ -84,14 +83,13 @@ export default function page() {
                     Investment Inquiries
                   </p>
                   For detailed information about our fund, investment process,
-                  or to schedule a meeting, please use the contact form or reach
-                  out directly via email or phone.
+                  or to schedule a meeting, please use the contact form.
                 </div>
 
                 <div className="mt-12 overflow-hidden rounded-2xl border border-[#1EA64B]/20">
                   <iframe
                     title="ValueWise office location on Google Maps"
-                    src="https://www.google.com/maps?q=19.052962,72.897631&z=15&output=embed"
+                    src="https://www.google.com/maps?q=19.124548,72.858372&z=15&output=embed"
                     width="100%"
                     height="350"
                     style={{ border: 0 }}
@@ -114,17 +112,14 @@ export default function page() {
   );
 }
 
-function ContactItem({ icon, title, content }) {
+function ContactItem({ icon, content }) {
   return (
-    <div className="flex items-start gap-4">
-      <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#1EA64B]/10 text-[#1EA64B]">
+    <div className="flex items-center gap-4">
+      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#1EA64B]/10 text-[#1EA64B]">
         {icon}
       </div>
 
-      <div>
-        <p className="mb-1 font-medium text-white">{title}</p>
-        <p className="text-sm leading-relaxed text-gray-300">{content}</p>
-      </div>
+      <p className="text-sm leading-relaxed text-gray-300">{content}</p>
     </div>
   );
 }

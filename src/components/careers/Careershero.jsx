@@ -23,18 +23,20 @@ export default function Careershero() {
             Join Our <span className="text-[#1EA64B]">Team</span>
           </h1>
 
-          <p className="text-gray-300 text-sm leading-relaxed">
+         
+
+        </div>
+
+         <p className="text-gray-300 text-sm leading-relaxed">
             Be part of a dynamic team that's shaping the future of investment management in India.
             We're looking for passionate individuals who share our commitment to excellence and long-term value creation.
           </p>
-
-        </div>
 
         {/* ================= WHY JOIN ================= */}
         <div>
 
           <h2 className="heading text-2xl md:text-3xl text-white text-center mb-12">
-            Why Join ValueWise
+            What We Offer
           </h2>
 
           <div className="grid md:grid-cols-4 gap-6">
@@ -54,7 +56,7 @@ export default function Careershero() {
                   Growth Opportunities
                 </h3>
 
-                <p className="text-gray-300 text-sm">
+                <p className="text-gray-300 text-sm leading-relaxed">
               Work directly with senior leadership and gain exposure to institutional-grade investment management.   </p>
 
               </div>

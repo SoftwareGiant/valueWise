@@ -19,14 +19,10 @@ export default function AboutHero() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* LEFT */}
           <div>
-            <p className="text-[#1EA64B] text-sm tracking-[3px] mb-4">
-              ABOUT US
-            </p>
-
             <h1 className="heading text-[42px] md:text-[64px] leading-[1.05] text-white">
               Building Wealth <br />
               Through{" "}
-              <span className="text-[#1EA64B]">Discipline & Research</span>
+              <span className="text-[#1EA64B]">Discipline and Research</span>
             </h1>
 
             <div
@@ -54,11 +50,7 @@ export default function AboutHero() {
             ></div>
 
             {/* card */}
-            <div className="relative rounded-[32px] border border-white/10 bg-gradient-to-br from-[#052824] to-[#041A18] p-3 sm:p-4 overflow-hidden">
-              <div
-                className="absolute top-0 right-0 w-[220px] h-[220px] bg-[#1EA64B]/10 blur-[100px] rounded-full"
-                aria-hidden="true"
-              ></div>
+
 
               <Image
                 src="/about/hero.png"
@@ -67,7 +59,7 @@ export default function AboutHero() {
                 height={500}
                 className="rounded-[24px] object-cover"
               />
-            </div>
+            
           </div>
         </div>
 
@@ -86,7 +78,7 @@ export default function AboutHero() {
             </div>
 
             <h2 className="text-white text-xl font-semibold mb-4">
-              Institutional Experience
+              Experience That Matters
             </h2>
 
             <p className="text-gray-400 text-sm leading-relaxed">
@@ -134,7 +126,7 @@ export default function AboutHero() {
             </div>
 
             <h2 className="text-white text-xl font-semibold mb-4">
-              Risk & Long-Term Compounding
+              Risk and Long-Term Compounding
             </h2>
 
             <p className="text-gray-400 text-sm leading-relaxed">
@@ -164,7 +156,7 @@ export default function AboutHero() {
       
 
         <h2 className="text-[#1EA64B] text-2xl md:text-3xl font-semibold leading-tight">
-          ASPIRATIONS & GUIDING PRINCIPLES
+         Aspirations and Guiding Principles
         </h2>
 
         <p className="mt-5 text-gray-300 text-sm md:text-[15px] leading-relaxed">

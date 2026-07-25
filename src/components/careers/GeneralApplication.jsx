@@ -3,15 +3,48 @@
 import { useState } from "react";
 import toast from "react-hot-toast";
 
+const MAX_RESUME_SIZE = 5 * 1024 * 1024; // 5MB
+
+function fileToBase64(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+
+    reader.onload = () => {
+      const result = reader.result;
+      resolve(typeof result === "string" ? result.split(",")[1] : "");
+    };
+
+    reader.onerror = reject;
+
+    reader.readAsDataURL(file);
+  });
+}
+
 export default function GeneralApplication() {
   const [loading, setLoading] = useState(false);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    setLoading(true);
-
     const formData = new FormData(e.target);
+    const resume = formData.get("resume");
+
+    if (!(resume instanceof File) || resume.size === 0) {
+      toast.error("Please attach your resume PDF.");
+      return;
+    }
+
+    if (resume.type !== "application/pdf") {
+      toast.error("Resume must be a PDF file.");
+      return;
+    }
+
+    if (resume.size > MAX_RESUME_SIZE) {
+      toast.error("Resume file must be under 5MB.");
+      return;
+    }
+
+    setLoading(true);
 
     const payload = {
       firstName: formData.get("firstName"),
@@ -20,7 +53,8 @@ export default function GeneralApplication() {
       phone: formData.get("phone"),
       position: formData.get("position"),
       message: formData.get("message"),
-      resumeUrl: formData.get("resumeLink"),
+      resumeFileName: resume.name,
+      resumeFileBase64: await fileToBase64(resume),
     };
 
     try {
@@ -71,8 +105,8 @@ export default function GeneralApplication() {
           </h2>
 
           <p className="mt-3 text-sm text-gray-300">
-            Don't see the right position? Share your details and resume link,
-            and we'll keep you in mind for future opportunities.
+            Don’t see the right role? Share your details below, and we'll reach
+            out when a suitable opportunity arises.
           </p>
         </div>
 
@@ -127,14 +161,25 @@ export default function GeneralApplication() {
               autoComplete="organization-title"
             />
 
-            <Input
-              id="application-resume-link"
-              name="resumeLink"
-              label="Resume Drive Link *"
-              type="url"
-              required
-              placeholder="https://drive.google.com/..."
-            />
+            <div>
+              <label
+                htmlFor="application-resume"
+                className="mb-2 block text-sm text-gray-300"
+              >
+                Attach Resume PDF *
+              </label>
+
+              <input
+                id="application-resume"
+                name="resume"
+                type="file"
+                accept="application/pdf,.pdf"
+                required
+                className="w-full cursor-pointer rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-gray-300 file:mr-4 file:cursor-pointer file:rounded-md file:border-0 file:bg-[#1EA64B]/10 file:px-4 file:py-2 file:text-sm file:font-medium file:text-[#1EA64B] hover:file:bg-[#1EA64B]/20 focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
+              />
+
+              <p className="mt-2 text-xs text-gray-500">PDF only, up to 5MB.</p>
+            </div>
 
             <div>
               <label

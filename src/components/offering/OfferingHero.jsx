@@ -44,7 +44,7 @@ export default function OfferingSection() {
 
             <div className="relative z-10">
               <h3 className="text-white font-semibold mb-3">
-                • Fundamental Approach
+                Fundamental Approach
               </h3>
 
               <p className="text-gray-300 text-sm leading-relaxed">
@@ -59,7 +59,7 @@ export default function OfferingSection() {
 
             <div className="relative z-10">
               <h3 className="text-white font-semibold mb-3">
-                • Tactical Approach
+                Tactical Approach
               </h3>
 
               <p className="text-gray-300 text-sm leading-relaxed">
@@ -74,7 +74,7 @@ export default function OfferingSection() {
 
             <div className="relative z-10">
               <h3 className="text-white font-semibold mb-3">
-                • Derivative & Hedging Approach
+                Derivative & Hedging Approach
               </h3>
 
               <p className="text-gray-300 text-sm leading-relaxed">

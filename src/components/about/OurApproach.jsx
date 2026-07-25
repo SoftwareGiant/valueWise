@@ -9,11 +9,13 @@ export default function OurApproach() {
       <div className="max-w-[1100px] mx-auto">
 
         {/* 🔥 HEADING */}
-        <h2 className="heading text-3xl md:text-4xl text-white mb-4">
-          Our Approach
-        </h2>
+        
 
-        <p className="text-gray-300 max-w-[700px] mb-10 text-sm leading-relaxed">
+        <h2 className="heading text-[38px] md:text-[56px] text-[#1EA64B] leading-[1.1]">
+          Our Approach
+          </h2>
+
+        <p className="text-gray-300 mt-4 mb-10 text-sm leading-relaxed">
   Our investment approach combines bottom-up stock selection with a focus on exploiting opportunities arising from temporary market dislocations and inefficiencies. This structured approach enables us to navigate varying market conditions while focusing on long-term wealth creation
         </p>
 
@@ -37,9 +39,18 @@ export default function OurApproach() {
               </h3>
 
               <ul className="text-gray-300 text-sm space-y-2">
-                <li>• Bottom-up stock selection driven by in-depth research</li>
-                <li>• Focus on business quality and margin of safety</li>
-                <li>• Preference for long-term compounding businesses</li>
+                <li className="flex gap-2">
+                  <span className="shrink-0">•</span>
+                  <span>Bottom-up stock selection driven by in-depth research</span>
+                </li>
+                <li className="flex gap-2">
+                  <span className="shrink-0">•</span>
+                  <span>Focus on business quality and margin of safety</span>
+                </li>
+                <li className="flex gap-2">
+                  <span className="shrink-0">•</span>
+                  <span>Preference for long-term compounding businesses</span>
+                </li>
               </ul>
 
             </div>
@@ -62,9 +73,18 @@ export default function OurApproach() {
               </h3>
 
               <ul className="text-gray-300 text-sm space-y-2">
-                <li>• Capture short-term market dislocations</li>
-                <li>• Flexible allocation across sectors and themes</li>
-                <li>• Enhance returns with disciplined positioning</li>
+                <li className="flex gap-2">
+                  <span className="shrink-0">•</span>
+                  <span>Capture short-term market dislocations</span>
+                </li>
+                <li className="flex gap-2">
+                  <span className="shrink-0">•</span>
+                  <span>Flexible allocation across sectors and themes</span>
+                </li>
+                <li className="flex gap-2">
+                  <span className="shrink-0">•</span>
+                  <span>Enhance returns with disciplined positioning</span>
+                </li>
               </ul>
 
             </div>
@@ -87,9 +107,18 @@ export default function OurApproach() {
               </h3>
 
               <ul className="text-gray-300 text-sm space-y-2">
-                <li>• Used selectively for hedging and protection</li>
-                <li>• Improve portfolio risk-return profile</li>
-                <li>• Strict adherence to risk management discipline</li>
+                <li className="flex gap-2">
+                  <span className="shrink-0">•</span>
+                  <span>Used selectively for hedging and protection</span>
+                </li>
+                <li className="flex gap-2">
+                  <span className="shrink-0">•</span>
+                  <span>Improve portfolio risk-return profile</span>
+                </li>
+                <li className="flex gap-2">
+                  <span className="shrink-0">•</span>
+                  <span>Strict adherence to risk management discipline</span>
+                </li>
               </ul>
 
             </div>

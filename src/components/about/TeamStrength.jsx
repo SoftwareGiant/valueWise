@@ -5,13 +5,13 @@ import { ChartLineUp, ShieldCheck, UsersThree } from "phosphor-react";
 const teams = [
   {
     icon: ChartLineUp,
-    members: "3 Members",
+    members: "5 Members",
     title: "Equity Research",
   },
   {
     icon: ShieldCheck,
     members: "2 Members",
-    title: "Ops & Compliance",
+    title: "Operations and Compliance",
   },
   {
     icon: UsersThree,
@@ -23,16 +23,12 @@ const teams = [
 export default function TeamStrength() {
   return (
     <div className="mt-20 overflow-hidden rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-r from-[#052824] to-[#041A18] p-8 md:p-10">
-      <p className="text-[#1EA64B] text-sm tracking-[2px]">TEAM STRENGTH</p>
 
       <h3 className="mt-3 text-3xl font-semibold text-white">
-        Dedicated Team of 7 Professionals
+        Dedicated team of professionals
       </h3>
 
-      <p className="mt-4 max-w-[700px] text-gray-400">
-        Our dedicated team of 7 professionals ensure seamless operations and
-        exceptional client service.
-      </p>
+      
 
       <div className="mt-10 grid gap-5 md:grid-cols-3">
         {teams.map((team) => {

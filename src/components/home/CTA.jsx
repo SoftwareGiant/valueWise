@@ -4,8 +4,8 @@ import Link from "next/link";
 
 export default function CTA() {
   return (
-    <section className="relative  px-6">
-      <div className="relative z-20 -mt-32">
+    <section className="relative px-6 py-20">
+      <div className="relative z-20">
         <div className="mx-auto max-w-[1100px] ">
           <div className="relative overflow-hidden rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-r from-[#041A18] to-[#052f26] p-10 md:p-14">
             <div
@@ -21,12 +21,12 @@ export default function CTA() {
 
             <div className="relative z-10 mr-auto max-w-[520px] text-left">
               <h2 className="heading text-2xl leading-snug text-white md:text-3xl">
-                Ready to Invest with <span className="text-[#1EA64B]">ValueWise?</span>
+                Ready to Invest with{" "}
+                <span className="text-[#1EA64B]">ValueWise?</span>
               </h2>
-
               <p className="body-text mt-4 text-sm leading-relaxed text-gray-300">
-                Explore our investment strategies and discover how we can help you
-                achieve your financial goals.
+                Get in touch to understand our fund, investment terms, and
+                onboarding process.
               </p>
 
               <Link

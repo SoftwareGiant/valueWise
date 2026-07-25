@@ -21,3 +21,16 @@ body {
 .body-text {
   font-family: var(--font-body);
 }
+
+@keyframes partners-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-partners-marquee {
+  animation: partners-marquee 12s linear infinite;
+}

@@ -25,7 +25,7 @@ export default function WhyChoose() {
         {/* CARDS */}
         <div className="grid md:grid-cols-3 gap-6 mt-12">
           {/* CARD 1 */}
-          <div className="bg-white border hover:border-emerald-800 rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
+          <div className="bg-white border rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30">
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
               <MagnifyingGlass
                 size={26}
@@ -35,7 +35,7 @@ export default function WhyChoose() {
               />
             </div>
 
-            <h3 className="heading  text-lg font-semibold text-[#1c1c1c]">
+            <h3 className="heading  text-lg font-semibold text-[#1EA64B]">
               Research-Driven
             </h3>
 
@@ -51,7 +51,7 @@ export default function WhyChoose() {
           </div>
 
           {/* CARD 2 */}
-          <div className="bg-white border hover:border-emerald-800 rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
+          <div className="bg-white border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30">
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
               <ShieldCheck
                 size={26}
@@ -61,7 +61,7 @@ export default function WhyChoose() {
               />
             </div>
 
-            <h3 className="heading  text-lg font-semibold text-[#1c1c1c]">
+            <h3 className="heading  text-lg font-semibold text-[#1EA64B]">
               Risk Management
             </h3>
 
@@ -76,7 +76,7 @@ export default function WhyChoose() {
           </div>
 
           {/* CARD 3 */}
-          <div className="bg-white border hover:border-emerald-800 rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition">
+          <div className="bg-white border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30">
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
               <Users
                 size={26}
@@ -86,7 +86,7 @@ export default function WhyChoose() {
               />
             </div>
 
-            <h3 className="heading text-lg font-semibold text-[#1c1c1c]">
+            <h3 className="heading text-lg font-semibold text-[#1EA64B]">
               Experienced Leadership
             </h3>
 

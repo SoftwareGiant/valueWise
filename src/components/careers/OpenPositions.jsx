@@ -33,7 +33,7 @@ export default function OpenPositions() {
   return (
     <section className="bg-[#F5F7F6] px-6 py-20">
       <div className="mx-auto max-w-[1100px]">
-        <h2 className="heading mb-12 text-3xl text-[#0f1f1c] md:text-4xl">
+        <h2 className="heading mb-12 text-3xl text-[#1EA64B] md:text-4xl">
           Open Positions
         </h2>
 

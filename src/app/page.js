@@ -25,7 +25,7 @@ export default function Home() {
         <OfferingPreview />
         <ServicePartners />
         {/* <CareersPreview /> */}
-        <NewsletterPreview />
+        {/* <NewsletterPreview /> */}
         {/* <ContactPreview /> */}
         <CTA />
       </main>

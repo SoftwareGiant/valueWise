@@ -24,15 +24,14 @@ export default function Hero() {
             Investing in India’s Growth
             <br />
             <span className="text-[#1EA64B]">
-              through Research & Discipline
+              through Research and Discipline
             </span>
           </h1>
 
           <p className="body-text mt-6 text-[16px] leading-relaxed text-gray-300">
-            ValueWise Advisory LLP is a boutique investment manager focused on
-            Indian equity markets, combining disciplined research, deep market
-            expertise and prudent risk management to create long-term
-            wealth{" "}
+            ValueWise Advisory LLP is a boutique investment manager focusing on
+            combining disciplined research, deep market expertise and prudent
+            risk management to create long-term wealth.{" "}
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">

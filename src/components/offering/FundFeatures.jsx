@@ -50,15 +50,16 @@ export default function FundFeatures() {
       title: "Exit Fee",
       value: "As specified in PPM",
     },
+    {
+      value: "Monthly post-tax NAV reporting",
+    },
   ];
 
   return (
     <section className="bg-[#F5F7F6] px-6 py-20">
       <div className="mx-auto max-w-[1100px]">
         <div className="mb-10">
-          <p className="text-sm tracking-[3px] text-[#1EA64B]">FUND DETAILS</p>
-
-          <h2 className="heading mt-3 text-3xl md:text-4xl text-[#0f1f1c]">
+          <h2 className="heading text-[38px] md:text-[56px] text-[#1EA64B] leading-[1.1]">
             Fund Features
           </h2>
         </div>
@@ -80,8 +81,8 @@ export default function FundFeatures() {
               {/* Description */}
               <p className="mt-4 text-sm leading-relaxed text-gray-600">
                 A SEBI registered Category III Alternative Investment Fund
-                aiming to generate superior risk-adjusted returns over the
-                medium to long term by identifying alpha generating Indian
+                Scheme aiming to generate superior risk-adjusted returns over
+                the medium to long term by identifying alpha generating
                 businesses.
               </p>
 
@@ -98,21 +99,7 @@ export default function FundFeatures() {
 
               {/* Highlight Cards */}
               <div className="mt-6 grid grid-cols-2 gap-3">
-                <div className="rounded-xl border border-[#E8ECEA] bg-[#F8FAF9] p-4">
-                  <p className="text-xs text-gray-500">Fund Type</p>
-
-                  <p className="mt-1 text-sm font-semibold text-[#0f1f1c]">
-                    Category III AIF
-                  </p>
-                </div>
-
-                <div className="rounded-xl border border-[#E8ECEA] bg-[#F8FAF9] p-4">
-                  <p className="text-xs text-gray-500">Structure</p>
-
-                  <p className="mt-1 text-sm font-semibold text-[#0f1f1c]">
-                    Open Ended
-                  </p>
-                </div>
+                
 
                 <div className="rounded-xl border border-[#E8ECEA] bg-[#F8FAF9] p-4">
                   <p className="text-xs text-gray-500">Benchmark</p>
@@ -148,15 +135,9 @@ export default function FundFeatures() {
                       key={item.title}
                       className="rounded-xl border border-[#E8ECEA] bg-[#F8FAF9] p-4"
                     >
-                      <div className="flex items-center gap-2">
-                        <Icon size={16} className="text-[#1EA64B]" />
+                      
 
-                        <p className="text-xs font-semibold text-[#0f1f1c]">
-                          {item.title}
-                        </p>
-                      </div>
-
-                      <p className="mt-2 text-xs leading-relaxed text-gray-600">
+                      <p className="text-sm font-medium leading-relaxed text-[#0f1f1c]">
                         {item.value}
                       </p>
                     </div>
@@ -178,15 +159,8 @@ export default function FundFeatures() {
                       key={item.title}
                       className="rounded-xl border border-[#E8ECEA] bg-[#F8FAF9] p-4"
                     >
-                      <div className="flex items-center gap-2">
-                        <Icon size={16} className="text-[#1EA64B]" />
-
-                        <p className="text-xs font-semibold text-[#0f1f1c]">
-                          {item.title}
-                        </p>
-                      </div>
-
-                      <p className="mt-2 text-xs leading-relaxed text-gray-600">
+                     
+                      <p className="text-sm font-medium leading-relaxed text-[#0f1f1c]">
                         {item.value}
                       </p>
                     </div>
@@ -198,8 +172,7 @@ export default function FundFeatures() {
         </div>
 
         <p className="mt-5 text-sm text-gray-500">
-          Detailed terms are available in the Private Placement Memorandum
-          (PPM).
+          Please refer to the Private Placement Memorandum (PPM) for further details.
         </p>
       </div>
     </section>

@@ -10,7 +10,7 @@ export default function LeadershipSection() {
          
 
           <h2 className="heading text-[38px] md:text-[56px] text-[#1EA64B] leading-[1.1]">
-            OUR LEADERSHIP
+           Meet Our Team
           </h2>
         </div>
 

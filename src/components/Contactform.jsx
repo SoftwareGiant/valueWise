@@ -51,7 +51,7 @@ const Contactform = () => {
   return (
     <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-8">
         <h2 className="mb-6 text-xl font-semibold text-white">
-          Send Us a Message
+         Contact Form
         </h2>
 
       <form

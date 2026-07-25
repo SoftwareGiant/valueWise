@@ -47,12 +47,14 @@ export default function InvestmentApproach() {
             INVESTMENT APPROACH
           </h2>
 
-          <p className="mt-6 text-[15px] leading-relaxed text-gray-400">
+          
+        </div>
+
+        <p className="mt-6 text-[15px] leading-relaxed text-gray-400">
             Our investment process follows a structured framework aimed at
             identifying quality opportunities while maintaining discipline in
             portfolio management.
           </p>
-        </div>
 
         {/* Desktop Flow */}
         <div className="mt-20 hidden lg:flex items-stretch justify-center">

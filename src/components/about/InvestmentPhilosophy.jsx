@@ -45,18 +45,18 @@ export default function InvestmentPhilosophy() {
       
 
           <h2 className="heading text-[38px] text-[#1EA64B] md:text-[56px] leading-[1.1] ">
-           
+
              INVESTMENT PHILOSOPHY
-           
+
           </h2>
 
-          <p className="mt-6 text-gray-400 text-[15px] leading-relaxed max-w-[680px]">
-            Our philosophy is built around disciplined investing, long-term
-            thinking, and consistent risk management aimed at delivering
-            sustainable wealth creation for investors.
-          </p>
-
         </div>
+
+        <p className="mt-6 text-gray-400 text-[15px] leading-relaxed max-w-none">
+          Our philosophy is built around disciplined investing, long-term
+          thinking, and consistent risk management aimed at delivering
+          sustainable wealth creation for investors.
+        </p>
 
         {/* ================= CARDS ================= */}
         <div className="mt-16 grid gap-6 lg:grid-cols-3">
@@ -86,7 +86,7 @@ export default function InvestmentPhilosophy() {
 
                   </div>
 
-                  <span className="text-[32px] font-semibold text-white/10">
+                  <span className="text-[32px] font-semibold text-white">
                     {item.number}
                   </span>
 
