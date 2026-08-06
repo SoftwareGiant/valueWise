@@ -46,7 +46,7 @@ export default function Footer() {
               />
             </Link>
 
-            <p className="mt-4 text-sm leading-relaxed text-gray-400 max-w-[420px]">
+            <p className="mt-4 text-sm leading-relaxed text-gray-400 max-w-[420px] ">
               ValueWise Advisory LLP is the Investment Manager to a
               SEBI-registered AIF focused on delivering disciplined,
               research-driven investment solutions in Indian equity markets.

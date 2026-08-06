@@ -18,7 +18,7 @@ export default function Hero() {
 
          
 
-          <p className="body-text mt-6 text-[16px] leading-relaxed text-gray-300">
+          <p className="body-text mt-6 text-[16px] leading-relaxed text-gray-300 sm:text-justify">
             ValueWise Advisory LLP is a boutique investment manager focusing on
             combining disciplined research, deep market expertise and prudent
             risk management to create long-term wealth.{" "}

@@ -17,9 +17,9 @@ const page = () => {
         <AboutHero />
         <InvestmentPhilosophy />
         <InvestmentApproach />
+        <OurApproach />
         <LeadershipSection />
         {/* <OurTeam /> */}
-        <OurApproach />
         <OurPhilosophy />
       </main>
       <Footer />
