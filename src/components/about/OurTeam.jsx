@@ -138,7 +138,7 @@ export default function DirectorsNote() {
                 </h3>
 
                 <p className="text-[#1EA64B] text-sm mt-2 leading-relaxed">
-                  Co-Founder, Chief Executive Officer & Chief Investment Officer
+                  Co-Founder, Chief Executive Officer and Chief Investment Officer
                 </p>
 
               </div>
@@ -201,8 +201,8 @@ export default function DirectorsNote() {
               <div className="space-y-5 text-gray-600 leading-relaxed text-[15px]">
 
                 <p>
-                  Sudhir Kedia, Co-founder, shoulders responsibility as CEO &
-                  CIO. He is a seasoned investment professional with more than
+                  Sudhir Kedia, Co-founder, shoulders responsibility as CEO
+                  and CIO. He is a seasoned investment professional with more than
                   two decades of experience in the Indian capital markets, with
                   deep expertise in equity research, portfolio construction, and
                   active fund management.

@@ -126,7 +126,7 @@ const Contactform = () => {
             </option>
 
             <option value="media-press" className="bg-[#041A18]">
-              Media & Press
+              Media and Press
             </option>
 
             <option value="other" className="bg-[#041A18]">

@@ -1,12 +1,13 @@
 "use client";
 
 import Link from "next/link";
+import { motion } from "framer-motion";
 
 import {
   CalendarBlank,
   ChartLineUp,
   Globe,
-  CurrencyInr,
+  LockOpen,
   ArrowsLeftRight,
   FileText,
   ArrowRight,
@@ -14,11 +15,11 @@ import {
 
 const fundInfo = [
   {
-    icon: CalendarBlank,
+    icon: LockOpen,
     text: "Open-ended scheme",
   },
   {
-    icon: CurrencyInr,
+    icon: CalendarBlank,
     text: "Inception date: 17th December 2024",
   },
   {
@@ -105,9 +106,13 @@ export default function OfferingPreview() {
     const Icon = item.icon;
 
     return (
-      <div
+      <motion.div
         key={index}
-        className="flex items-center gap-4 rounded-2xl border border-[#1EA64B]/10 bg-[#F8FBF9] p-5 transition hover:-translate-y-1"
+        initial={{ opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.3 }}
+        transition={{ duration: 0.5, delay: index * 0.1 }}
+        className="flex items-center gap-4 rounded-2xl border border-[#1EA64B]/10 bg-[#F8FBF9] p-5 transition duration-300 hover:-translate-y-1"
       >
 
         {/* ICON */}
@@ -126,7 +131,7 @@ export default function OfferingPreview() {
           {item.text}
         </p>
 
-      </div>
+      </motion.div>
     );
   })}
 

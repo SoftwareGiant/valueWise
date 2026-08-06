@@ -1,5 +1,6 @@
 "use client";
 
+import { motion } from "framer-motion";
 import { TrendUp, Target, ShieldCheck } from "phosphor-react";
 
 export default function OurPhilosophy() {
@@ -18,7 +19,13 @@ export default function OurPhilosophy() {
         <div className="mt-10 grid md:grid-cols-3 gap-6">
 
           {/* CARD 1 */}
-          <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0 }}
+            className="relative rounded-2xl border border-[#1EA64B]/20 bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
 
             {/* Soft Glow */}
             <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/10 blur-[100px] rounded-full" aria-hidden="true"></div>
@@ -45,10 +52,16 @@ export default function OurPhilosophy() {
               </ul>
 
             </div>
-          </div>
+          </motion.div>
 
           {/* CARD 2 */}
-          <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="relative rounded-2xl border border-[#1EA64B]/20 bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
 
             <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/10 blur-[100px] rounded-full" aria-hidden="true"></div>
 
@@ -74,10 +87,16 @@ export default function OurPhilosophy() {
               </ul>
 
             </div>
-          </div>
+          </motion.div>
 
           {/* CARD 3 */}
-          <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="relative rounded-2xl border border-[#1EA64B]/20 bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
 
             <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/10 blur-[100px] rounded-full" aria-hidden="true"></div>
 
@@ -88,7 +107,7 @@ export default function OurPhilosophy() {
               </div>
 
               <h3 className="text-[#0f1f1c] font-semibold mb-3">
-                Balancing Risk & Reward
+                Balancing Risk and Reward
               </h3>
 
               <ul className="text-gray-600 text-sm space-y-2">
@@ -103,7 +122,7 @@ export default function OurPhilosophy() {
               </ul>
 
             </div>
-          </div>
+          </motion.div>
 
         </div>
 

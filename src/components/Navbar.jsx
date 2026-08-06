@@ -15,7 +15,7 @@ export default function Navbar() {
     { name: "Home", href: "/" },
     { name: "About Us", href: "/about" },
     { name: "Our Offering", href: "/offering" },
-    { name: "Newsletter & Fact Sheet", href: "/newsletter" },
+    { name: "Newsletter and Fact Sheet", href: "/newsletter" },
     { name: "Careers", href: "/careers" },
     { name: "Contact Us", href: "/contact" },
   ];
@@ -47,9 +47,9 @@ export default function Navbar() {
             <Image
               src="/mainlogo.png"
               alt="ValueWise Advisory LLP logo"
-              width={140}
+              width={202}
               height={40}
-              className="w-[90%] sm:h-full sm:w-full"
+              className="h-8 w-auto sm:h-10"
               priority
             />
           </Link>

@@ -8,7 +8,23 @@ export default function Hero() {
     <section className="relative flex sm:min-h-screen items-center overflow-hidden  px-6 bg-[#000103] pb-40 pt-32 text-white">
       <div className="relative z-10 mx-auto grid w-full max-w-[1100px] items-center gap-16 lg:grid-cols-2 ">
         <div className="max-w-[580px]">
-          <div className="mb-6">
+          <h1 className="heading text-[52px] leading-[1.05] lg:text-[64px]">
+            Investing in India’s Growth
+            <br />
+            <span className="text-[#1EA64B]">
+              through Research and Discipline
+            </span>
+          </h1>
+
+         
+
+          <p className="body-text mt-6 text-[16px] leading-relaxed text-gray-300">
+            ValueWise Advisory LLP is a boutique investment manager focusing on
+            combining disciplined research, deep market expertise and prudent
+            risk management to create long-term wealth.{" "}
+          </p>
+
+           <div className="mt-6">
             <div className="inline-flex max-w-full items-center rounded-lg border border-[#1EA64B]/40 bg-[#1EA64B]/10 px-4 py-2">
               <p className="text-sm leading-relaxed text-[#32c45f]">
                 Investment Manager to Value Wise Investment Trust, a
@@ -19,20 +35,6 @@ export default function Hero() {
               </p>
             </div>
           </div>
-
-          <h1 className="heading text-[52px] leading-[1.05] lg:text-[64px]">
-            Investing in India’s Growth
-            <br />
-            <span className="text-[#1EA64B]">
-              through Research and Discipline
-            </span>
-          </h1>
-
-          <p className="body-text mt-6 text-[16px] leading-relaxed text-gray-300">
-            ValueWise Advisory LLP is a boutique investment manager focusing on
-            combining disciplined research, deep market expertise and prudent
-            risk management to create long-term wealth.{" "}
-          </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
             <Link
@@ -51,13 +53,13 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="relative hidden sm:flex items-center justify-center">
+        <div className="relative hidden aspect-[5/3] w-full max-w-[560px] sm:flex items-center justify-center overflow-hidden">
           <Image
             src="/home/hero-bg2.png"
             alt="Abstract investment-themed illustration for ValueWise"
-            width={520}
-            height={520}
-            className="relative z-10 scale-110 object-contain"
+            fill
+            sizes="(max-width: 1280px) 50vw, 560px"
+            className="relative z-10 object-cover"
             priority
           />
         </div>

@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { motion } from "framer-motion";
 
 export default function AdvisorCard({
   image,
@@ -8,9 +9,16 @@ export default function AdvisorCard({
   title,
   experience,
   description,
+  index = 0,
 }) {
   return (
-    <div className="overflow-hidden rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#052824] to-[#041A18]">
+    <motion.div
+      initial={{ opacity: 0, y: 24 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.3 }}
+      transition={{ duration: 0.5, delay: index * 0.1 }}
+      className="overflow-hidden rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#052824] to-[#041A18] transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+    >
 
       <div className="grid md:grid-cols-[240px_1fr]">
 
@@ -51,6 +59,6 @@ export default function AdvisorCard({
 
       </div>
 
-    </div>
+    </motion.div>
   );
 }

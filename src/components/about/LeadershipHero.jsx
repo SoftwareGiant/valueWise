@@ -8,7 +8,7 @@ export default function LeadershipHero() {
       <div className="flex flex-col-reverse sm:grid  lg:grid-cols-[1fr_360px]">
         {/* CONTENT */}
         <div className="p-8 md:p-10">
-          <p className="text-[#1EA64B] text-sm tracking-[2px]">CEO & CIO</p>
+          <p className="text-[#1EA64B] text-sm tracking-[2px]">CEO and CIO</p>
 
           <h3 className="heading mt-2 text-3xl text-white">Sudhir Kedia</h3>
 

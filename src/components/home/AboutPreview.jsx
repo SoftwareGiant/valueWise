@@ -22,7 +22,7 @@ export default function AboutPreview() {
             Building Wealth <br />
             Through{" "}
             <span className="text-[#1EA64B]">
-              Discipline & <br /> Research
+              Discipline and <br /> Research
             </span>
           </h2>
 

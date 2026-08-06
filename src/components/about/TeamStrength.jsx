@@ -1,10 +1,11 @@
 "use client";
 
-import { ChartLineUp, ShieldCheck, UsersThree } from "phosphor-react";
+import { motion } from "framer-motion";
+import { MagnifyingGlass, ShieldCheck, UsersThree } from "phosphor-react";
 
 const teams = [
   {
-    icon: ChartLineUp,
+    icon: MagnifyingGlass,
     members: "5 Members",
     title: "Equity Research",
   },
@@ -31,13 +32,17 @@ export default function TeamStrength() {
       
 
       <div className="mt-10 grid gap-5 md:grid-cols-3">
-        {teams.map((team) => {
+        {teams.map((team, index) => {
           const Icon = team.icon;
 
           return (
-            <div
+            <motion.div
               key={team.title}
-              className="rounded-2xl border border-white/10 bg-white/5 p-6 text-center transition hover:border-[#1EA64B]/30"
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+              className="rounded-2xl border border-white/10 bg-white/5 p-6 text-center transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
             >
               <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#1EA64B]/10 border border-[#1EA64B]/20">
                 <Icon size={24} weight="duotone" className="text-[#1EA64B]" />
@@ -46,7 +51,7 @@ export default function TeamStrength() {
               <h4 className="mt-4 text-white font-medium">{team.title}</h4>
 
               <p className="mt-1 text-sm text-gray-400">{team.members}</p>
-            </div>
+            </motion.div>
           );
         })}
       </div>

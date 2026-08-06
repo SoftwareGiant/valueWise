@@ -2,8 +2,30 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { motion } from "framer-motion";
 
-import { Buildings, ShieldCheck, TrendUp, ArrowRight } from "phosphor-react";
+import { Medal, ShieldCheck, TrendUp, ArrowRight } from "phosphor-react";
+
+const principles = [
+  {
+    number: "01",
+    title: "Client-First",
+    description:
+      "Preservation of client interest is our primary objective. Every investment decision is made with the long-term well-being of our investors at its centre.",
+  },
+  {
+    number: "02",
+    title: "Integrity",
+    description:
+      "We ensure honesty, fairness, and transparency at every step — building trust and accountability across all our relationships.",
+  },
+  {
+    number: "03",
+    title: "Excellence",
+    description:
+      "We pursue the highest standards through continuous improvement, intellectual rigor, and unwavering investment discipline.",
+  },
+];
 
 export default function AboutHero() {
   return (
@@ -66,10 +88,16 @@ export default function AboutHero() {
         {/* ================= CONTENT GRID ================= */}
         <div className="mt-20 grid lg:grid-cols-3 gap-6">
           {/* CARD 1 */}
-          <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-7">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0 }}
+            className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
             {/* ICON */}
             <div className="w-14 h-14 rounded-2xl bg-[#1EA64B]/10 flex items-center justify-center mb-6">
-              <Buildings
+              <Medal
                 size={28}
                 weight="duotone"
                 className="text-[#1EA64B]"
@@ -85,11 +113,17 @@ export default function AboutHero() {
           We bring deep institutional experience and strong leadership with a proven track record across multiple market cycles. Our focus is rooted in long-term wealth creation through fundamental analysis, prudent risk management, and a strong understanding of India’s evolving economic landscape.
             </p>
 
-         
-          </div>
+
+          </motion.div>
 
           {/* CARD 2 */}
-          <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-7">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
             {/* ICON */}
             <div className="w-14 h-14 rounded-2xl bg-[#1EA64B]/10 flex items-center justify-center mb-6">
               <TrendUp
@@ -111,10 +145,16 @@ export default function AboutHero() {
               the push towards Atmanirbhar Bharat, and sustained capital
               expenditure.
             </p>
-          </div>
+          </motion.div>
 
           {/* CARD 3 */}
-          <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-7">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
             {/* ICON */}
             <div className="w-14 h-14 rounded-2xl bg-[#1EA64B]/10 flex items-center justify-center mb-6">
               <ShieldCheck
@@ -134,7 +174,7 @@ export default function AboutHero() {
               consistent compounding, and achieve outperformance over the medium
               to long term while maintaining disciplined portfolio construction.
             </p>
-          </div>
+          </motion.div>
         </div>
 
         {/* ================= TRUST BAR ================= */}
@@ -170,64 +210,32 @@ export default function AboutHero() {
 
       </div>
 
-      {/* ================= CARDS ================= */}
-      <div className="mt-10 grid gap-5 md:grid-cols-3">
+      {/* ================= NUMBERED LIST ================= */}
+      <div className="mt-10 flex flex-col divide-y divide-white/10 md:flex-row md:divide-x md:divide-y-0">
+        {principles.map((item, index) => (
+          <motion.div
+            key={item.number}
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: index * 0.1 }}
+            className="group flex-1 py-8 first:pt-0 last:pb-0 md:px-8 md:py-0 md:first:pl-0 md:last:pr-0"
+          >
+            <span
+              className="block text-[56px] font-bold leading-none text-transparent transition-colors duration-300 [-webkit-text-stroke:1.5px_rgba(30,166,75,0.4)] group-hover:[-webkit-text-stroke:1.5px_rgba(30,166,75,0.9)]"
+            >
+              {item.number}
+            </span>
 
-        {/* CARD 1 */}
-        <div className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-xl">
+            <h3 className="mt-5 text-lg font-semibold text-white">
+              {item.title}
+            </h3>
 
-          <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-[#1EA64B]/10 text-[#1EA64B] text-lg font-semibold mb-5">
-            01
-          </div>
-
-          <h3 className="text-white text-lg font-semibold mb-3">
-            Client-First
-          </h3>
-
-          <p className="text-sm leading-relaxed text-gray-400">
-            Preservation of client interest is our primary objective. Every
-            investment decision is made with the long-term well-being of our
-            investors at its centre.
-          </p>
-
-        </div>
-
-        {/* CARD 2 */}
-        <div className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-xl">
-
-          <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-[#1EA64B]/10 text-[#1EA64B] text-lg font-semibold mb-5">
-            02
-          </div>
-
-          <h3 className="text-white text-lg font-semibold mb-3">
-            Integrity
-          </h3>
-
-          <p className="text-sm leading-relaxed text-gray-400">
-            We ensure honesty, fairness, and transparency at every step —
-            building trust and accountability across all our relationships.
-          </p>
-
-        </div>
-
-        {/* CARD 3 */}
-        <div className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-xl">
-
-          <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-[#1EA64B]/10 text-[#1EA64B] text-lg font-semibold mb-5">
-            03
-          </div>
-
-          <h3 className="text-white text-lg font-semibold mb-3">
-            Excellence
-          </h3>
-
-          <p className="text-sm leading-relaxed text-gray-400">
-            We pursue the highest standards through continuous improvement,
-            intellectual rigor, and unwavering investment discipline.
-          </p>
-
-        </div>
-
+            <p className="mt-3 text-sm leading-relaxed text-gray-400">
+              {item.description}
+            </p>
+          </motion.div>
+        ))}
       </div>
 
     </div>

@@ -1,5 +1,6 @@
 "use client";
 
+import { motion } from "framer-motion";
 import {
   Stack,
   TrendUp,
@@ -127,20 +128,24 @@ export default function FundFeatures() {
               </h3>
 
               <div className="mt-5 grid gap-3 sm:grid-cols-2">
-                {keyInformation.map((item) => {
+                {keyInformation.map((item, index) => {
                   const Icon = item.icon;
 
                   return (
-                    <div
+                    <motion.div
                       key={item.title}
-                      className="rounded-xl border border-[#E8ECEA] bg-[#F8FAF9] p-4"
+                      initial={{ opacity: 0, y: 24 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: true, amount: 0.3 }}
+                      transition={{ duration: 0.5, delay: index * 0.1 }}
+                      className="rounded-xl border border-[#E8ECEA] bg-[#F8FAF9] p-4 transition duration-300 hover:-translate-y-1"
                     >
-                      
+
 
                       <p className="text-sm font-medium leading-relaxed text-[#0f1f1c]">
                         {item.value}
                       </p>
-                    </div>
+                    </motion.div>
                   );
                 })}
               </div>
@@ -151,19 +156,22 @@ export default function FundFeatures() {
               </h3>
 
               <div className="mt-5 grid gap-3 sm:grid-cols-2">
-                {features.map((item) => {
+                {features.map((item, index) => {
                   const Icon = item.icon;
 
                   return (
-                    <div
-                      key={item.title}
-                      className="rounded-xl border border-[#E8ECEA] bg-[#F8FAF9] p-4"
+                    <motion.div
+                      key={item.title ?? item.value}
+                      initial={{ opacity: 0, y: 24 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: true, amount: 0.3 }}
+                      transition={{ duration: 0.5, delay: index * 0.1 }}
+                      className="rounded-xl border border-[#E8ECEA] bg-[#F8FAF9] p-4 transition duration-300 hover:-translate-y-1"
                     >
-                     
                       <p className="text-sm font-medium leading-relaxed text-[#0f1f1c]">
                         {item.value}
                       </p>
-                    </div>
+                    </motion.div>
                   );
                 })}
               </div>

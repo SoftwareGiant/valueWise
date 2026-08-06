@@ -1,5 +1,6 @@
 "use client";
 
+import { motion } from "framer-motion";
 import {
   TrendUp,
   Target,
@@ -65,37 +66,35 @@ export default function InvestmentPhilosophy() {
             const Icon = item.icon;
 
             return (
-              <div
+              <motion.div
                 key={index}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.3 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="group relative overflow-hidden rounded-[30px] border border-white/10 bg-gradient-to-br from-[#052824] to-[#041A18] p-8 transition duration-300 hover:-translate-y-2 hover:border-[#1EA64B]/30"
               >
 
                 {/* 🔥 HOVER GLOW */}
                 <div className="absolute -right-10 -top-10 h-[180px] w-[180px] rounded-full bg-[#1EA64B]/10 blur-[90px] opacity-0 transition duration-300 group-hover:opacity-100"></div>
 
-                {/* NUMBER */}
-                <div className="relative z-10 flex items-center justify-between">
-
-                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-[#1EA64B]/10 bg-[#1EA64B]/10">
-
-                    <Icon
-                      size={28}
-                      weight="duotone"
-                      className="text-[#1EA64B]"
-                    />
-
-                  </div>
-
-                  <span className="text-[32px] font-semibold text-white">
-                    {item.number}
-                  </span>
-
+                {/* ICON */}
+                <div className="relative z-10 flex h-14 w-14 items-center justify-center rounded-2xl border border-[#1EA64B]/10 bg-[#1EA64B]/10">
+                  <Icon
+                    size={28}
+                    weight="duotone"
+                    className="text-[#1EA64B]"
+                  />
                 </div>
 
                 {/* CONTENT */}
                 <div className="relative z-10 mt-8">
 
-                  <h3 className="text-[22px] font-semibold leading-snug text-white">
+                  <span className="text-[#1EA64B] text-xs font-semibold uppercase tracking-[2px]">
+                    Step {item.number}
+                  </span>
+
+                  <h3 className="mt-2 text-[22px] font-semibold leading-snug text-white">
                     {item.title}
                   </h3>
 
@@ -107,7 +106,7 @@ export default function InvestmentPhilosophy() {
 
                 </div>
 
-              </div>
+              </motion.div>
             );
           })}
 

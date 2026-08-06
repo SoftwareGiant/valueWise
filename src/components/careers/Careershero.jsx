@@ -1,8 +1,9 @@
 "use client";
 
+import { motion } from "framer-motion";
 import {
   TrendUp,
-  Users,
+  GraduationCap,
   Briefcase,
   Heart,
 } from "phosphor-react";
@@ -42,7 +43,13 @@ export default function Careershero() {
           <div className="grid md:grid-cols-4 gap-6">
 
             {/* CARD 1 */}
-            <div className="relative text-center p-6 rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] overflow-hidden">
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.5, delay: 0 }}
+              className="relative text-center p-6 rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            >
 
               <div className="absolute -top-10 -right-10 w-[150px] h-[150px] bg-[#1EA64B]/20 blur-[100px] rounded-full"></div>
 
@@ -60,31 +67,43 @@ export default function Careershero() {
               Work directly with senior leadership and gain exposure to institutional-grade investment management.   </p>
 
               </div>
-            </div>
+            </motion.div>
 
             {/* CARD 2 */}
-            <div className="relative text-center p-6 rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] overflow-hidden">
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              className="relative text-center p-6 rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            >
 
               <div className="absolute -top-10 -right-10 w-[150px] h-[150px] bg-[#1EA64B]/20 blur-[100px] rounded-full"></div>
 
               <div className="relative z-10">
 
                 <div className="w-14 h-14 mx-auto flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-4">
-                  <Users size={22} className="text-[#1EA64B]" />
+                  <GraduationCap size={22} className="text-[#1EA64B]" />
                 </div>
 
                 <h3 className="text-white font-semibold mb-2">
-              Learning Environment 
+              Learning Environment
                 </h3>
 
                 <p className="text-gray-300 text-sm">
               Take on meaningful responsibilities in an organization that encourages continuous learning and practical experience.</p>
 
               </div>
-            </div>
+            </motion.div>
 
             {/* CARD 3 */}
-            <div className="relative text-center p-6 rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] overflow-hidden">
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              className="relative text-center p-6 rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            >
 
               <div className="absolute -top-10 -right-10 w-[150px] h-[150px] bg-[#1EA64B]/20 blur-[100px] rounded-full"></div>
 
@@ -104,10 +123,16 @@ export default function Careershero() {
   </p>
 
               </div>
-            </div>
+            </motion.div>
 
             {/* CARD 4 */}
-            <div className="relative text-center p-6 rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] overflow-hidden">
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+              className="relative text-center p-6 rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            >
 
               <div className="absolute -top-10 -right-10 w-[150px] h-[150px] bg-[#1EA64B]/20 blur-[100px] rounded-full"></div>
 
@@ -125,7 +150,7 @@ export default function Careershero() {
               Work in an environment that values integrity, transparency, accountability, and teamwork. </p>
 
               </div>
-            </div>
+            </motion.div>
 
           </div>
 

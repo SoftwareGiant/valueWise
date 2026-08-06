@@ -13,7 +13,7 @@ export default function TeamStructure() {
 
           {/* HEADING */}
           <h2 className="text-xl heading md:text-2xl font-semibold text-center text-[#0f1f1c]">
-            Operations, Client Servicing & Support Team
+            Operations, Client Servicing and Support Team
           </h2>
 
           {/* SUBTEXT */}

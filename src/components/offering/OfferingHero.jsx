@@ -1,5 +1,7 @@
 "use client";
 
+import { motion } from "framer-motion";
+
 export default function OfferingSection() {
   return (
     <section className="bg-[#041A18] pt-28 pb-24 px-6 relative overflow-hidden">
@@ -37,7 +39,13 @@ export default function OfferingSection() {
         <div className="grid md:grid-cols-3 gap-6 mt-16">
 
           {/* CARD 1 */}
-          <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden group">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0 }}
+            className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden group transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
 
             {/* glow */}
             <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full opacity-60 group-hover:opacity-100 transition"></div>
@@ -47,13 +55,19 @@ export default function OfferingSection() {
                 Fundamental Approach
               </h3>
 
-              <p className="text-gray-300 text-sm leading-relaxed">
+              <p className="text-gray-300 text-sm leading-relaxed text-justify">
           Bottom-up stock selection based on business quality, earnings visibility, return on capital, valuation comfort, and management strength to create long-term compounding opportunities.   </p>
             </div>
-          </div>
+          </motion.div>
 
           {/* CARD 2 */}
-          <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden group">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden group transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
 
             <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full opacity-60 group-hover:opacity-100 transition"></div>
 
@@ -62,26 +76,32 @@ export default function OfferingSection() {
                 Tactical Approach
               </h3>
 
-              <p className="text-gray-300 text-sm leading-relaxed">
+              <p className="text-gray-300 text-sm leading-relaxed text-justify">
             Opportunistic allocation to capture alpha arising from corporate actions, volatility, and valuation dislocations across market cycles. </p>
             </div>
-          </div>
+          </motion.div>
 
           {/* CARD 3 */}
-          <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden group">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden group transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
 
             <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full opacity-60 group-hover:opacity-100 transition"></div>
 
             <div className="relative z-10">
               <h3 className="text-white font-semibold mb-3">
-                Derivative & Hedging Approach
+                Derivative and Hedging Approach
               </h3>
 
-              <p className="text-gray-300 text-sm leading-relaxed">
+              <p className="text-gray-300 text-sm leading-relaxed text-justify">
                 Selective use of derivatives for hedging drawdowns, controlling portfolio risk, and enhancing returns without compromising downside protection.
               </p>
             </div>
-          </div>
+          </motion.div>
 
         </div>
 

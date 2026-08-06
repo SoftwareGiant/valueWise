@@ -26,8 +26,8 @@ export default function StrategicAdvisors() {
     <div className="mt-20 space-y-8">
       <h3 className="heading text-3xl text-white">Strategic Advisors</h3>
 
-      {advisors.map((advisor) => (
-        <AdvisorCard key={advisor.name} {...advisor} />
+      {advisors.map((advisor, index) => (
+        <AdvisorCard key={advisor.name} {...advisor} index={index} />
       ))}
     </div>
   );

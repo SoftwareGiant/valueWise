@@ -8,7 +8,7 @@ import { Envelope, LinkedinLogo, MapPin, Phone } from "phosphor-react";
 const quickLinks = [
   { name: "About Us", href: "/about" },
   { name: "Our Offering", href: "/offering" },
-  { name: "Newsletter & Fact Sheet", href: "/newsletter" },
+  { name: "Newsletter and Fact Sheet", href: "/newsletter" },
   { name: "Careers", href: "/careers" },
   { name: "Contact Us", href: "/contact" },
 ];

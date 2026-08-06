@@ -56,11 +56,12 @@
 
 "use client";
 
-import { ChartBar, TrendUp, Users } from "phosphor-react";
+import { motion } from "framer-motion";
+import { ChartBar, Clock, Target } from "phosphor-react";
 
 const stats = [
     {
-    icon: <Users size={24} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />,
+    icon: <Clock size={24} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />,
     value: "20+ Years",
     label: "of deep institutional market experience across multiple cycles",
   },
@@ -70,7 +71,7 @@ const stats = [
     label: "Assets managed by Leadership",
   },
   {
-    icon: <TrendUp size={24} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />,
+    icon: <Target size={24} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />,
     value: "30±5",
     label: "High Conviction Portfolio holdings",
   },
@@ -87,8 +88,12 @@ export default function Stats() {
           <ul className="flex flex-col divide-y divide-white/10 md:grid md:grid-cols-3 md:divide-y-0">
             
             {stats.map((stat, index) => (
-              <li
+              <motion.li
                 key={stat.label}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.3 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
                 className={`flex items-center gap-4 py-5 md:py-2 md:px-4 ${
                   index < stats.length - 1
                     ? "md:border-r md:border-white/10"
@@ -109,7 +114,7 @@ export default function Stats() {
                     {stat.label}
                   </p>
                 </div>
-              </li>
+              </motion.li>
             ))}
 
           </ul>

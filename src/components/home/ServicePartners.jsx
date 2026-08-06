@@ -6,12 +6,12 @@ const partners = [
   {
     logo: "/servicepartnerlogo/nuvama.jpeg",
     name: "Nuvama",
-    role: "Fund Accounting & Custody",
+    role: "Fund Accounting and Custody",
   },
   {
     logo: "/servicepartnerlogo/gandhi_associates.png",
     name: "Gandhi & Associates LLP",
-    role: "Auditor & Tax Advisor",
+    role: "Auditor and Tax Advisor",
   },
   {
     logo: "/servicepartnerlogo/mitcon.jpeg",

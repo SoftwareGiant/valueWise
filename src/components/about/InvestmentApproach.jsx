@@ -1,9 +1,10 @@
 "use client";
 
+import { motion } from "framer-motion";
 import {
   MagnifyingGlass,
   Funnel,
-  Briefcase,
+  Stack,
   ShieldCheck,
 } from "phosphor-react";
 
@@ -21,10 +22,10 @@ const steps = [
       "Evaluating management quality, growth potential, capital efficiency, and valuation.",
   },
   {
-    icon: Briefcase,
+    icon: Stack,
     title: "Portfolio Construction",
     description:
-      "Focused portfolio of high-conviction opportunities across market capitalizations & sectors with a small tail for tactical bets.",
+      "Focused portfolio of high-conviction opportunities across market capitalizations and sectors with a small tail for tactical bets.",
   },
   {
     icon: ShieldCheck,
@@ -64,7 +65,11 @@ export default function InvestmentApproach() {
             return (
               <div key={index} className="group relative flex-1 max-w-[290px]">
                 {/* Arrow Shape */}
-                <div
+                <motion.div
+                  initial={{ opacity: 0, y: 24 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.3 }}
+                  transition={{ duration: 0.5, delay: index * 0.1 }}
                   className="
                   relative h-full min-h-[320px]
                   bg-gradient-to-b from-[#07332d] to-[#041A18]
@@ -107,7 +112,7 @@ export default function InvestmentApproach() {
                       {step.description}
                     </p>
                   </div>
-                </div>
+                </motion.div>
               </div>
             );
           })}
@@ -119,9 +124,13 @@ export default function InvestmentApproach() {
             const Icon = step.icon;
 
             return (
-              <div
+              <motion.div
                 key={index}
-                className="relative rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-r from-[#07332d] to-[#041A18] p-6"
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.3 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+                className="relative rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-r from-[#07332d] to-[#041A18] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/40"
               >
                 <div className="flex items-center gap-4">
                   <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-[#1EA64B]/10 border border-[#1EA64B]/20">
@@ -144,7 +153,7 @@ export default function InvestmentApproach() {
                 <p className="mt-4 text-sm leading-relaxed text-gray-400">
                   {step.description}
                 </p>
-              </div>
+              </motion.div>
             );
           })}
         </div>

@@ -1,5 +1,6 @@
 "use client";
 
+import { motion } from "framer-motion";
 import { MagnifyingGlass, ShieldCheck, Users } from "phosphor-react";
 
 export default function WhyChoose() {
@@ -25,7 +26,13 @@ export default function WhyChoose() {
         {/* CARDS */}
         <div className="grid md:grid-cols-3 gap-6 mt-12">
           {/* CARD 1 */}
-          <div className="bg-white border rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0 }}
+            className="bg-white border rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
               <MagnifyingGlass
                 size={26}
@@ -48,10 +55,16 @@ export default function WhyChoose() {
             <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1 group">
               Learn More →
             </button> */}
-          </div>
+          </motion.div>
 
           {/* CARD 2 */}
-          <div className="bg-white border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="bg-white border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
               <ShieldCheck
                 size={26}
@@ -73,10 +86,16 @@ export default function WhyChoose() {
             <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1">
               Learn More →
             </button> */}
-          </div>
+          </motion.div>
 
           {/* CARD 3 */}
-          <div className="bg-white border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="bg-white border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
               <Users
                 size={26}
@@ -98,7 +117,7 @@ export default function WhyChoose() {
             {/* <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1">
               Learn More →
             </button> */}
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>

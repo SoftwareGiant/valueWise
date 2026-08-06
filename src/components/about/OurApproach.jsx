@@ -1,6 +1,7 @@
 "use client";
 
-import { TrendUp, Target, ShieldCheck } from "phosphor-react";
+import { motion } from "framer-motion";
+import { MagnifyingGlass, Target, ShieldCheck } from "phosphor-react";
 
 export default function OurApproach() {
   return (
@@ -23,7 +24,13 @@ export default function OurApproach() {
         <div className="grid md:grid-cols-3 gap-6">
 
           {/* CARD 1 */}
-          <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0 }}
+            className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
 
             {/* Glow */}
             <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full" aria-hidden="true"></div>
@@ -31,7 +38,7 @@ export default function OurApproach() {
             <div className="relative z-10">
 
               <div className="w-10 h-10 flex items-center justify-center rounded-lg bg-[#1EA64B]/10 mb-4">
-                <TrendUp size={20} className="text-[#1EA64B]" aria-hidden="true" />
+                <MagnifyingGlass size={20} className="text-[#1EA64B]" aria-hidden="true" />
               </div>
 
               <h3 className="text-white font-semibold mb-3">
@@ -55,10 +62,16 @@ export default function OurApproach() {
 
             </div>
 
-          </div>
+          </motion.div>
 
           {/* CARD 2 */}
-          <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
 
             <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full" aria-hidden="true"></div>
 
@@ -89,10 +102,16 @@ export default function OurApproach() {
 
             </div>
 
-          </div>
+          </motion.div>
 
           {/* CARD 3 */}
-          <div className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+          >
 
             <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full" aria-hidden="true"></div>
 
@@ -123,7 +142,7 @@ export default function OurApproach() {
 
             </div>
 
-          </div>
+          </motion.div>
 
         </div>
 

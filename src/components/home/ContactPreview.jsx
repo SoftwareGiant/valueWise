@@ -20,7 +20,7 @@ export default function ContactPreview() {
           </p>
 
           <h2 className="heading text-[40px] md:text-[52px] text-[#041A18] leading-[1.1] mb-4">
-            Let’s Connect & <br />
+            Let’s Connect and <br />
             <span className="text-[#1EA64B]">Grow Together</span>
           </h2>
 

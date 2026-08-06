@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { motion } from "framer-motion";
 import { Users, Briefcase } from "phosphor-react";
 
 export default function CareersPreview() {
@@ -33,7 +34,13 @@ export default function CareersPreview() {
         <div className="grid md:grid-cols-2 gap-6 mb-12">
 
           {/* CARD 1 */}
-          <div className="group relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 text-left overflow-hidden hover:-translate-y-2 transition duration-500">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0 }}
+            className="group relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 text-left overflow-hidden hover:-translate-y-2 transition duration-500"
+          >
 
             <div className="absolute -top-16 -right-16 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[120px] rounded-full opacity-0 group-hover:opacity-100 transition" aria-hidden="true"></div>
 
@@ -50,10 +57,16 @@ export default function CareersPreview() {
                 Work in a high-trust environment with strong mentorship and teamwork.
               </p>
             </div>
-          </div>
+          </motion.div>
 
           {/* CARD 2 */}
-          <div className="group relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 text-left overflow-hidden hover:-translate-y-2 transition duration-500">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="group relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 text-left overflow-hidden hover:-translate-y-2 transition duration-500"
+          >
 
             <div className="absolute -top-16 -right-16 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[120px] rounded-full opacity-0 group-hover:opacity-100 transition" aria-hidden="true"></div>
 
@@ -70,7 +83,7 @@ export default function CareersPreview() {
                 Contribute directly to investment decisions and portfolio outcomes.
               </p>
             </div>
-          </div>
+          </motion.div>
 
         </div>
 
