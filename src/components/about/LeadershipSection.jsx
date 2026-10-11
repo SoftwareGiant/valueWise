@@ -1,6 +1,5 @@
 import LeadershipHero from "./LeadershipHero.jsx";
 import StrategicAdvisors from "./StrategicAdvisors.jsx";
-import TeamStrength from "./TeamStrength.jsx";
 
 export default function LeadershipSection() {
   return (
@@ -17,8 +16,6 @@ export default function LeadershipSection() {
         <LeadershipHero />
 
         <StrategicAdvisors />
-
-        <TeamStrength />
       </div>
     </section>
   );

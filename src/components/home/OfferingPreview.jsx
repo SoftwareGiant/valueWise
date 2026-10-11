@@ -4,35 +4,29 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 
 import {
-  CalendarBlank,
-  ChartLineUp,
-  Globe,
   LockOpen,
-  ArrowsLeftRight,
-  FileText,
+  Stack,
+  MagnifyingGlass,
+  Target,
   ArrowRight,
 } from "phosphor-react";
 
 const fundInfo = [
   {
     icon: LockOpen,
-    text: "Open-ended scheme",
+    text: "Open-ended Scheme",
   },
   {
-    icon: CalendarBlank,
-    text: "Inception date: 17th December 2024",
+    icon: Stack,
+    text: "Flexi-cap Portfolio",
   },
   {
-    icon: ChartLineUp,
+    icon: MagnifyingGlass,
+    text: "Bottom-up Stock Selection",
+  },
+  {
+    icon: Target,
     text: "Benchmark: NSE500 TRI",
-  },
-  {
-    icon: ArrowsLeftRight,
-    text: "Long Short Strategy",
-  },
-  {
-    icon: FileText,
-    text: "Monthly post-tax NAV reporting for investors",
   },
 ];
 
@@ -52,16 +46,14 @@ export default function OfferingPreview() {
           <div>
 
             <h2 className="heading text-[38px] md:text-[56px] leading-[1.1] text-[#0f1f1c]">
-             Introducing Value Wise{" "}
+             Value Wise{" "}
               <span className="text-[#1EA64B]">
                 Undiscovered Fund
               </span>
             </h2>
 
             <p className="mt-6 text-gray-600 text-[15px] leading-relaxed max-w-[640px]">
-              A SEBI registered Category III Alternative Investment Fund aiming
-              to generate superior risk-adjusted returns over the medium to long
-              term by identifying alpha generating Indian businesses.
+              A SEBI registered Category III Alternative Investment Fund.
             </p>
 
          

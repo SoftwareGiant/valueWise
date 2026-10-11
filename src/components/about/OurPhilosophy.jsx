@@ -12,7 +12,7 @@ export default function OurPhilosophy() {
         {/* 🔥 HEADING */}
       
         <h2 className="heading text-[38px] md:text-[56px] text-[#1EA64B] leading-[1.1]">
-         Our Philosophy
+         Investment Philosophy
           </h2>
 
         {/* 🔥 CARDS */}

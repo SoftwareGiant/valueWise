@@ -13,7 +13,7 @@ export default function OurApproach() {
 
 
         <h2 className="heading text-[38px] md:text-[56px] text-[#1EA64B] leading-[1.1]">
-          Our Approach
+          Investment Approach
           </h2>
 
         <p className="text-gray-600 mt-4 mb-10 text-sm leading-relaxed">
@@ -21,7 +21,7 @@ export default function OurApproach() {
         </p>
 
         {/* 🔥 CARDS */}
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid gap-6 md:grid-cols-2">
 
           {/* CARD 1 */}
           <motion.div
@@ -104,7 +104,7 @@ export default function OurApproach() {
 
           </motion.div>
 
-          {/* CARD 3 */}
+          {/* CARD 3 (hidden)
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -143,6 +143,7 @@ export default function OurApproach() {
             </div>
 
           </motion.div>
+          */}
 
         </div>
 

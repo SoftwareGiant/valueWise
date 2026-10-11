@@ -25,8 +25,7 @@ export default function CTA() {
                 <span className="text-[#1EA64B]">ValueWise?</span>
               </h2>
               <p className="body-text mt-4 text-sm leading-relaxed text-gray-300">
-                Get in touch to understand our fund, investment terms, and
-                onboarding process.
+               Kindly contact us to understand our investment theme and process
               </p>
 
               <Link

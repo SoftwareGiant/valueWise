@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import { useState } from "react";
 import toast from "react-hot-toast";
 
 const Contactform = () => {
@@ -163,7 +163,7 @@ const Contactform = () => {
 
           <p className="text-xs text-gray-400">
             By submitting this form, you agree to our privacy policy and consent
-            to be contacted by ValueWise Advisory LLP.
+            to be contacted by Valuewise Investment Managers LLP.
           </p>
         </form>
     </div>

@@ -6,39 +6,39 @@ import {
   TrendUp,
   Gauge,
   UsersThree,
-  Scales,
+  Calculator,
 } from "phosphor-react";
 
 const pillars = [
   {
     icon: GlobeHemisphereWest,
-    title: "Opportunity Size",
+    title: "Size of Opportunity",
     description:
-      "Large and expanding markets that can support sustained long-term growth.",
+      "A large and expanding opportunity size is paramount for sustained growth",
   },
   {
     icon: TrendUp,
-    title: "Growth Potential",
+    title: "Growth",
     description:
-      "Businesses with the ability to deliver consistent growth in revenue and earnings over time.",
+      "Identify businesses which have the capabilities to deliver superior top-line and bottom-line growth",
   },
   {
     icon: Gauge,
-    title: "Growth Quality",
+    title: "Quality of Growth",
     description:
-      "Businesses that convert growth into durable value through strong capital efficiency and profitability.",
+      "Superior capital efficiency is the backbone to support higher sustained growth and value creation",
   },
   {
     icon: UsersThree,
     title: "Management Quality",
     description:
-      "Leadership’s focus on strong governance and disciplined capital allocation.",
+      "Quality of management is determined primarily by their capital allocation and capital distribution policies",
   },
   {
-    icon: Scales,
-    title: "Valuation Discipline",
+    icon: Calculator,
+    title: "Valuation",
     description:
-      "Investing with a focus on intrinsic value and attractive risk-reward opportunities.",
+      "Investment decisions are made based on the understanding of the intrinsic value as well as the relative valuation",
   },
 ];
 
@@ -55,9 +55,9 @@ const FrameworkSection = () => {
         <div className="max-w-[760px]">
 
           <h2 className="heading text-[38px] md:text-[56px] leading-[1.1] text-white">
-            Our Framework for{" "}
+            Framework for{" "}
             <span className="text-[#1EA64B]">
-              Identifying Tomorrow’s Winners
+              Identifying Winning Ideas
             </span>
           </h2>
 
@@ -66,9 +66,7 @@ const FrameworkSection = () => {
         </div>
 
         <p className="mt-6 text-gray-400 text-[18px] leading-relaxed">
-            We evaluate every investment opportunity through five key tenets
-            that guide our search for businesses capable of creating
-            sustainable long-term value.
+           Investment decisions are made based on the following key pillars of Investing.
           </p>
 
         {/* ================= CARDS ================= */}

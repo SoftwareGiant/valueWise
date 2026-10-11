@@ -1,6 +1,39 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { MagnifyingGlass, ShieldCheck, Target } from "phosphor-react";
+
+const approaches = [
+  {
+    icon: MagnifyingGlass,
+    title: "Fundamental Approach",
+    points: [
+      "Bottom-up stock selection driven by in-depth research",
+      "Focus on business quality and margin of safety",
+      "Preference for long-term compounding businesses",
+    ],
+  },
+  {
+    icon: Target,
+    title: "Tactical Approach",
+    points: [
+      "Capture short-term market dislocations",
+      "Flexible allocation across sectors and themes",
+      "Enhance returns with disciplined positioning",
+    ],
+  },
+  /* hidden
+  {
+    icon: ShieldCheck,
+    title: "Derivative and Hedging Approach",
+    points: [
+      "Used selectively for hedging and protection",
+      "Improve portfolio risk-return profile",
+      "Strict adherence to risk management discipline",
+    ],
+  },
+  */
+];
 
 export default function OfferingSection() {
   return (
@@ -36,9 +69,62 @@ export default function OfferingSection() {
         </div>
 
         {/* ================= CARDS ================= */}
-        <div className="grid md:grid-cols-3 gap-6 mt-16">
+        <div className="grid gap-6 md:grid-cols-2 mt-16">
 
-          {/* CARD 1 */}
+          {approaches.map((item, index) => {
+            const Icon = item.icon;
+
+            return (
+              <motion.div
+                key={item.title}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.3 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+                className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden group transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+              >
+
+                {/* glow */}
+                <div
+                  className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full opacity-60 group-hover:opacity-100 transition"
+                  aria-hidden="true"
+                ></div>
+
+                <div className="relative z-10">
+
+                  {/* ICON */}
+                  <div className="w-10 h-10 flex items-center justify-center rounded-lg bg-[#1EA64B]/10 mb-4">
+                    <Icon
+                      size={20}
+                      weight="duotone"
+                      className="text-[#1EA64B]"
+                      aria-hidden="true"
+                    />
+                  </div>
+
+                  <h3 className="text-white font-semibold mb-3">
+                    {item.title}
+                  </h3>
+
+                  <ul className="text-gray-300 text-sm space-y-2">
+                    {item.points.map((point) => (
+                      <li key={point} className="flex gap-2">
+                        <span className="shrink-0">•</span>
+                        <span>{point}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                </div>
+              </motion.div>
+            );
+          })}
+
+        </div>
+
+        {/* ================= CARDS (previous paragraph version, hidden) =================
+
+          CARD 1
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -47,7 +133,7 @@ export default function OfferingSection() {
             className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-6 overflow-hidden group transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
 
-            {/* glow */}
+            glow
             <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full opacity-60 group-hover:opacity-100 transition"></div>
 
             <div className="relative z-10">
@@ -60,7 +146,7 @@ export default function OfferingSection() {
             </div>
           </motion.div>
 
-          {/* CARD 2 */}
+          CARD 2
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -81,7 +167,7 @@ export default function OfferingSection() {
             </div>
           </motion.div>
 
-          {/* CARD 3 */}
+          CARD 3
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -103,7 +189,7 @@ export default function OfferingSection() {
             </div>
           </motion.div>
 
-        </div>
+        ================= */}
 
       </div>
     </section>

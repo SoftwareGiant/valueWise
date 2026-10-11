@@ -30,7 +30,7 @@ export default function LeadershipHero() {
 
           <div className="mt-8 space-y-4 text-gray-400 leading-relaxed">
             <p>
-              Sudhir Kedia is the co-founder of Valuewise Advisory LLP. He is a
+              Sudhir Kedia is the co-founder of Valuewise Investment Managers LLP. He is a
               seasoned investment professional with nearly two decades of rich
               experience in the Indian capital markets, with immense expertise
               in equity research and active fund management. His educational

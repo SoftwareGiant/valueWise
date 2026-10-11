@@ -1,10 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { motion } from "framer-motion";
 
-import { Medal, ShieldCheck, TrendUp, ArrowRight } from "phosphor-react";
+import { Medal, ShieldCheck, TrendUp } from "phosphor-react";
 
 const principles = [
   {
@@ -41,10 +40,12 @@ export default function AboutHero() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* LEFT */}
           <div>
-            <h1 className="heading text-[42px] md:text-[64px] leading-[1.05] text-white">
-              Building Wealth <br />
-              Through{" "}
-              <span className="text-[#1EA64B]">Discipline and Research</span>
+            <h1 className="heading text-balance text-[36px] leading-[1.05] text-white sm:text-[44px] md:text-[52px]">
+              Long-Term Wealth Creation
+              <span className="mt-4 block text-[18px] font-medium leading-[1.35] text-[#1EA64B] md:text-[21px]">
+                Through Bottom Up Equity Research and Focused Portfolio
+                Approach
+              </span>
             </h1>
 
             <div
@@ -54,12 +55,7 @@ export default function AboutHero() {
 
             {/* INTRO */}
             <p className="text-gray-300 text-[16px] leading-relaxed max-w-[620px]">
-              ValueWise Advisory LLP, Investment Manager to Value Wise
-              Investment Trust (SEBI Registered Category III AIF), is a young
-              investment boutique firm with a clear focus on Indian equity
-              markets. The firm has been established with the objective of
-              delivering superior risk-adjusted investment returns through a
-              disciplined, research-driven approach.
+              We are boutique investment managers with a focus on Indian equity markets. Our objective is to deliver superior risk adjusted returns.
             </p>
           </div>
 
@@ -85,9 +81,9 @@ export default function AboutHero() {
           </div>
         </div>
 
-        {/* ================= CONTENT GRID ================= */}
+        {/* ================= CONTENT GRID (hidden) =================
         <div className="mt-20 grid lg:grid-cols-3 gap-6">
-          {/* CARD 1 */}
+          CARD 1
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -95,7 +91,7 @@ export default function AboutHero() {
             transition={{ duration: 0.5, delay: 0 }}
             className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
-            {/* ICON */}
+            ICON
             <div className="w-14 h-14 rounded-2xl bg-[#1EA64B]/10 flex items-center justify-center mb-6">
               <Medal
                 size={28}
@@ -116,7 +112,7 @@ export default function AboutHero() {
 
           </motion.div>
 
-          {/* CARD 2 */}
+          CARD 2
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -124,7 +120,7 @@ export default function AboutHero() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
-            {/* ICON */}
+            ICON
             <div className="w-14 h-14 rounded-2xl bg-[#1EA64B]/10 flex items-center justify-center mb-6">
               <TrendUp
                 size={28}
@@ -147,7 +143,7 @@ export default function AboutHero() {
             </p>
           </motion.div>
 
-          {/* CARD 3 */}
+          CARD 3
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -155,7 +151,7 @@ export default function AboutHero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
-            {/* ICON */}
+            ICON
             <div className="w-14 h-14 rounded-2xl bg-[#1EA64B]/10 flex items-center justify-center mb-6">
               <ShieldCheck
                 size={28}
@@ -176,13 +172,14 @@ export default function AboutHero() {
             </p>
           </motion.div>
         </div>
+        */}
 
-        {/* ================= TRUST BAR ================= */}
+        {/* ================= TRUST BAR (hidden) =================
       <div className="mt-12">
 
   <div className="relative overflow-hidden rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-r from-[#052824] to-[#041A18] p-8 md:p-10">
 
-    {/* 🔥 GLOW */}
+    🔥 GLOW
     <div
       className="absolute -right-10 top-1/2 -translate-y-1/2 w-[260px] h-[260px] bg-[#1EA64B]/10 blur-[120px] rounded-full"
       aria-hidden="true"
@@ -190,7 +187,7 @@ export default function AboutHero() {
 
     <div className="relative z-10">
 
-      {/* ================= HEADING ================= */}
+      ================= HEADING =================
       <div className="max-w-[820px]">
 
       
@@ -210,7 +207,7 @@ export default function AboutHero() {
 
       </div>
 
-      {/* ================= NUMBERED LIST ================= */}
+      ================= NUMBERED LIST =================
       <div className="mt-10 flex flex-col divide-y divide-white/10 md:flex-row md:divide-x md:divide-y-0">
         {principles.map((item, index) => (
           <motion.div
@@ -243,6 +240,7 @@ export default function AboutHero() {
   </div>
 
 </div>
+        */}
       </div>
     </section>
   );

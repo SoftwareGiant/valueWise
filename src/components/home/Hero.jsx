@@ -8,18 +8,18 @@ export default function Hero() {
     <section className="relative flex sm:min-h-screen items-center overflow-hidden  px-6 bg-[#000103] pb-40 pt-32 text-white">
       <div className="relative z-10 mx-auto grid w-full max-w-[1100px] items-center gap-16 lg:grid-cols-2 ">
         <div className="max-w-[580px]">
-          <h1 className="heading text-[52px] leading-[1.05] lg:text-[64px]">
-            Investing in India’s Growth
-            <br />
-            <span className="text-[#1EA64B]">
-              through Research and Discipline
+          <h1 className="heading text-balance text-[38px] leading-[1.05] sm:text-[46px] lg:text-[54px]">
+            Investing in India’s Growth Story.
+            <span className="mt-4 block text-[19px] font-medium leading-[1.35] text-[#1EA64B] lg:text-[22px]">
+              Focus on bottom-up Research and Sector Agnostic Portfolio
+              approach
             </span>
           </h1>
 
          
 
-          <p className="body-text mt-6 text-[16px] leading-relaxed text-gray-300 sm:text-justify">
-            ValueWise Advisory LLP is a boutique investment manager focusing on
+          <p className="body-text mt-5 text-[16px] leading-relaxed text-gray-300 sm:text-justify">
+            Valuewise Investment Managers LLP is a boutique investment manager focusing on
             combining disciplined research, deep market expertise and prudent
             risk management to create long-term wealth.{" "}
           </p>
@@ -53,12 +53,12 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="relative hidden aspect-[5/3] w-full max-w-[560px] sm:flex items-center justify-center overflow-hidden">
+        <div className="relative mx-auto hidden aspect-[5/3] w-full max-w-[440px] sm:flex items-center justify-center overflow-hidden">
           <Image
-            src="/home/hero-bg2.png"
+            src="/home/w.png"
             alt="Abstract investment-themed illustration for ValueWise"
             fill
-            sizes="(max-width: 1280px) 50vw, 560px"
+            sizes="(max-width: 1280px) 40vw, 440px"
             className="relative z-10 object-cover"
             priority
           />

@@ -3,7 +3,13 @@
 import Contactform from "@/components/Contactform";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
-import { MapPin, EnvelopeSimple, Phone, Clock } from "phosphor-react";
+import { MapPin, EnvelopeSimple, Clock } from "phosphor-react";
+
+// Office location. Using the full postal address makes Google resolve the
+// building itself rather than an approximate point on the street.
+// For an exact pin, swap the q= value for "<lat>,<lng>".
+const MAP_EMBED_URL =
+  "https://www.google.com/maps?q=The+Summit+Business+Bay,+Gundavali,+Andheri+East,+Mumbai+400093&z=16&output=embed";
 
 export default function page() {
   return (
@@ -16,7 +22,7 @@ export default function page() {
           <div className="relative z-10 mx-auto max-w-[1100px]">
             <div className="mb-14">
               <h1 className="heading mb-4 text-4xl text-white md:text-5xl">
-                Contact <span className="text-[#1EA64B]">Us</span>
+                Contact <span className="text-[#1EA64B]">us</span>
               </h1>
 
               <p className="text-sm leading-relaxed text-gray-300">
@@ -89,9 +95,9 @@ export default function page() {
                 <div className="mt-12 overflow-hidden rounded-2xl border border-[#1EA64B]/20">
                   <iframe
                     title="ValueWise office location on Google Maps"
-                    src="https://www.google.com/maps?q=19.124548,72.858372&z=15&output=embed"
+                    src={MAP_EMBED_URL}
                     width="100%"
-                    height="350"
+                    height="420"
                     style={{ border: 0 }}
                     allowFullScreen=""
                     loading="lazy"

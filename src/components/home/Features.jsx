@@ -1,20 +1,18 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { MagnifyingGlass, ShieldCheck, Users } from "phosphor-react";
+import { ChartLineUp, Scales, Trophy } from "phosphor-react";
 
 export default function WhyChoose() {
   return (
-    <section className="bg-[#F5F5F5] pt-56  px-6 sm:pt-36 pb-32 sm:pb-36">
+    <section className="bg-[#F5F5F5] px-6 pt-24 pb-24 sm:pt-24 sm:pb-28">
       <div className="max-w-[1100px] sm:mx-auto sm:text-center">
         {/* SMALL TITLE */}
-        <p className="text-[#1EA64B] text-sm tracking-widest font-medium uppercase">
-          Why ValueWise
-        </p>
+        
 
         {/* MAIN HEADING */}
-        <h2 className="text-left sm:text-center  heading mt-3 text-[42px] md:text-[56px] font-semibold text-[#1c1c1c]">
-          Built on Research. Driven by Discipline.
+        <h2 className="heading text-left text-[42px] font-semibold text-[#1c1c1c] sm:text-center md:text-[56px]">
+          Investment Philosophy
         </h2>
 
         {/* underline */}
@@ -24,7 +22,7 @@ export default function WhyChoose() {
         ></div>
 
         {/* CARDS */}
-        <div className="grid md:grid-cols-3 gap-6 mt-12">
+        <div className="grid md:grid-cols-3 gap-6 mt-10">
           {/* CARD 1 */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
@@ -34,7 +32,7 @@ export default function WhyChoose() {
             className="bg-white border rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
-              <MagnifyingGlass
+              <ChartLineUp
                 size={26}
                 weight="duotone"
                 className="text-[#1EA64B]"
@@ -43,13 +41,12 @@ export default function WhyChoose() {
             </div>
 
             <h3 className="heading  text-lg font-semibold text-[#1EA64B]">
-              Research-Driven
+              Return on Capital
             </h3>
 
             <p className="mt-3 text-sm text-gray-600 leading-relaxed">
-              Identifying high-quality opportunities through bottom-up
-              fundamental analysis, disciplined due diligence, and deep market
-              research.
+              We aim to generate sustained compounding returns over the medium
+              to long term
             </p>
             {/* 
             <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1 group">
@@ -66,7 +63,7 @@ export default function WhyChoose() {
             className="bg-white border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
-              <ShieldCheck
+              <Trophy
                 size={26}
                 weight="duotone"
                 className="text-[#1EA64B]"
@@ -75,12 +72,12 @@ export default function WhyChoose() {
             </div>
 
             <h3 className="heading  text-lg font-semibold text-[#1EA64B]">
-              Risk Management
+              Outperformance
             </h3>
 
             <p className="mt-3 text-sm text-gray-600 leading-relaxed">
-              Defined risk guardrails and prudent portfolio construction to
-              preserve capital while optimizing risk-adjusted returns.
+              We strive to outperform the benchmark over the medium to long
+              term, especially during market drawdowns
             </p>
             {/* 
             <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1">
@@ -97,7 +94,7 @@ export default function WhyChoose() {
             className="bg-white border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
-              <Users
+              <Scales
                 size={26}
                 weight="duotone"
                 className="text-[#1EA64B]"
@@ -106,12 +103,12 @@ export default function WhyChoose() {
             </div>
 
             <h3 className="heading text-lg font-semibold text-[#1EA64B]">
-              Experienced Leadership
+              Balancing Risk and Reward
             </h3>
 
             <p className="body-text mt-3 text-sm text-gray-600 leading-relaxed">
-              Led by seasoned investment professionals with experience across
-              leading institutions and multiple market cycles.
+              Investment ideas are evaluated from a risk-reward viewpoint, and
+              the portfolio is managed based on internal risk guardrails
             </p>
 
             {/* <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1">

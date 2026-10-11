@@ -81,12 +81,12 @@ export default function ServicePartners() {
       {/* ================= HEADING ================= */}
       <div className="relative z-10 mx-auto max-w-[760px] px-6 text-center">
         <h2 className="heading text-[38px] md:text-[56px] leading-[1.1] text-white">
-          Our Partners and <span className="text-[#1EA64B]">Associates</span>
+          Our Partners and Associates
         </h2>
 
         <p className="mt-5 text-[15px] leading-relaxed text-gray-400">
           We collaborate with trusted industry experts to maintain strong
-          governance, seamless operations, and institutional excellence.
+          governance, seamless operations, and institutional excellence
         </p>
       </div>
 

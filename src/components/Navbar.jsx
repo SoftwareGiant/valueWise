@@ -15,7 +15,7 @@ export default function Navbar() {
     { name: "Home", href: "/" },
     { name: "About Us", href: "/about" },
     { name: "Our Offering", href: "/offering" },
-    { name: "Newsletter and Fact Sheet", href: "/newsletter" },
+    { name: "Fact Sheet", href: "/newsletter" },
     { name: "Careers", href: "/careers" },
     { name: "Contact Us", href: "/contact" },
   ];
@@ -45,9 +45,9 @@ export default function Navbar() {
   className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1EA64B] rounded-sm"
           >
             <Image
-              src="/mainlogo.png"
-              alt="ValueWise Advisory LLP logo"
-              width={202}
+              src="/logo.png"
+              alt="Valuewise Investment Managers LLP logo"
+              width={234}
               height={40}
               className="h-8 w-auto sm:h-10"
               priority

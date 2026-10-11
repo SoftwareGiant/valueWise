@@ -45,7 +45,7 @@ export default function InvestmentApproach() {
         {/* Heading */}
         <div className="max-w-[780px]">
           <h2 className="heading  text-[38px] md:text-[56px] leading-[1.1] text-[#1EA64B]">
-            INVESTMENT APPROACH
+            INVESTMENT PROCESS
           </h2>
 
           

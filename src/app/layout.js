@@ -16,12 +16,12 @@ const geistPlayfair = Playfair_Display({ subsets: ["latin"], variable: "--font-h
 
 export const metadata = {
   title: {
-    default: "ValueWise Advisory LLP",
+    default: "Valuewise Investment Managers LLP",
     template: "%s | ValueWise",
   },
 
   description:
-    "ValueWise Advisory LLP is a SEBI-registered Category III AIF focused on long-short equity strategies.",
+    "Valuewise Investment Managers LLP is a SEBI-registered Category III AIF focused on long-short equity strategies.",
 
   icons: {
     icon: "/favicon.ico",      
@@ -30,7 +30,7 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "ValueWise Advisory LLP",
+    title: "Valuewise Investment Managers LLP",
     description:
       "Discover disciplined, research-driven investment strategies with ValueWise.",
     images: [
