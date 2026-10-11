@@ -65,7 +65,7 @@ export default function Footer() {
   const socials = socialLinks.filter((item) => item.href);
 
   return (
-    <footer className="relative overflow-hidden border-t border-[#1EA64B]/10 bg-[#041A18] px-6 pt-16 pb-8 text-gray-300">
+    <footer className="relative overflow-hidden border-t border-[#1EA64B]/10 bg-[#FAF6EA] px-6 pt-16 pb-8 text-gray-600">
       {/* 🔥 BACKGROUND GLOW */}
       <div
         className="absolute left-1/2 top-0 -translate-x-1/2 w-[500px] h-[500px] bg-[#1EA64B]/10 blur-[140px] rounded-full"
@@ -83,9 +83,9 @@ export default function Footer() {
               className="inline-block h-fit flex-shrink-0 rounded-sm focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
             >
               <Image
-                src="/mainlogo.png"
+                src="/logo.png"
                 alt="Valuewise Investment Managers LLP logo"
-                width={170}
+                width={264}
                 height={45}
               />
             </Link>
@@ -95,7 +95,7 @@ export default function Footer() {
                 {entity.name}
               </h2>
 
-              <address className="mt-4 space-y-1 text-sm not-italic leading-relaxed text-gray-400">
+              <address className="mt-4 space-y-1 text-sm not-italic leading-relaxed text-gray-600">
                 {entity.address.map((line) => (
                   <p key={line}>{line}</p>
                 ))}
@@ -103,7 +103,7 @@ export default function Footer() {
 
               <div className="mt-4 space-y-2 text-sm">
                 {entity.phone && (
-                  <p className="flex items-center gap-2 text-gray-400">
+                  <p className="flex items-center gap-2 text-gray-600">
                     <Phone
                       size={16}
                       className="flex-shrink-0"
@@ -113,7 +113,7 @@ export default function Footer() {
                       Tel:{" "}
                       <a
                         href={`tel:${entity.phone.replace(/\s/g, "")}`}
-                        className="rounded-sm text-gray-300 underline underline-offset-4 transition hover:text-white focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
+                        className="rounded-sm text-gray-600 underline underline-offset-4 transition hover:text-[#0f1f1c] focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
                       >
                         {entity.phone}
                       </a>
@@ -121,7 +121,7 @@ export default function Footer() {
                   </p>
                 )}
 
-                <p className="flex items-center gap-2 text-gray-400">
+                <p className="flex items-center gap-2 text-gray-600">
                   <EnvelopeSimple
                     size={16}
                     className="flex-shrink-0"
@@ -131,7 +131,7 @@ export default function Footer() {
                     Email:{" "}
                     <a
                       href={`mailto:${entity.email}`}
-                      className="rounded-sm text-gray-300 underline underline-offset-4 transition hover:text-white focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
+                      className="rounded-sm text-gray-600 underline underline-offset-4 transition hover:text-[#0f1f1c] focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
                     >
                       {entity.email}
                     </a>
@@ -143,14 +143,14 @@ export default function Footer() {
 
           {/* ----- QUICK LINKS ----- */}
           <div>
-            <h2 className="mb-5 text-lg font-medium text-white">Quick Links</h2>
+            <h2 className="mb-5 text-lg font-medium text-[#0f1f1c]">Quick Links</h2>
 
             <ul className="space-y-3 text-sm">
               {quickLinks.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="group flex items-center justify-between text-gray-400 transition hover:text-white focus:outline-none focus:ring-2 focus:ring-[#1EA64B] rounded-sm px-1 -mx-1"
+                    className="group flex items-center justify-between text-gray-600 transition hover:text-[#0f1f1c] focus:outline-none focus:ring-2 focus:ring-[#1EA64B] rounded-sm px-1 -mx-1"
                   >
                     <span>{item.name}</span>
 
@@ -165,16 +165,16 @@ export default function Footer() {
         </div>
 
         {/* ================= REGULATORY DETAILS ================= */}
-        <dl className="mt-10 space-y-2 border-t border-white/15 pt-8 text-sm leading-relaxed">
+        <dl className="mt-10 space-y-2 border-t border-black/10 pt-8 text-sm leading-relaxed">
           {details.map((item) => (
             <div
               key={item.label || item.value}
               className="flex flex-wrap gap-x-2 gap-y-1"
             >
               {item.label && (
-                <dt className="font-semibold text-white">{item.label}:</dt>
+                <dt className="font-semibold text-[#0f1f1c]">{item.label}:</dt>
               )}
-              <dd className="text-gray-400">{item.value}</dd>
+              <dd className="text-gray-600">{item.value}</dd>
             </div>
           ))}
         </dl>
@@ -192,7 +192,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`Visit ValueWise on ${item.name}`}
-                  className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#1EA64B]/20 bg-[#1EA64B]/10 text-[#9FE0B4] transition hover:border-[#1EA64B]/40 hover:bg-[#1EA64B]/20 hover:text-white focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
+                  className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#1EA64B]/20 bg-[#1EA64B]/10 text-[#1EA64B] transition hover:border-[#1EA64B]/40 hover:bg-[#1EA64B]/20 hover:text-[#0f1f1c] focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
                 >
                   <Icon size={20} weight="fill" aria-hidden="true" />
                 </a>
@@ -209,7 +209,7 @@ export default function Footer() {
         </div>
 
         {/* ================= BOTTOM ================= */}
-        <div className="mt-6 flex flex-col items-center justify-between gap-5 border-t border-white/10 pt-6 text-xs text-gray-500 md:flex-row">
+        <div className="mt-6 flex flex-col items-center justify-between gap-5 border-t border-black/10 pt-6 text-xs text-gray-500 md:flex-row">
           <p>© 2026 Valuewise Investment Managers LLP. All rights reserved.</p>
 
           {/* LEGAL */}
@@ -221,7 +221,7 @@ export default function Footer() {
               <Link
                 key={item.name}
                 href={item.href}
-                className="transition hover:text-white focus:outline-none focus:ring-2 focus:ring-[#1EA64B] rounded-sm px-1"
+                className="transition hover:text-[#0f1f1c] focus:outline-none focus:ring-2 focus:ring-[#1EA64B] rounded-sm px-1"
               >
                 {item.name}
               </Link>

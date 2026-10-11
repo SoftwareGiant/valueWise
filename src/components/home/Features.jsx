@@ -5,7 +5,7 @@ import { ChartLineUp, Scales, Trophy } from "phosphor-react";
 
 export default function WhyChoose() {
   return (
-    <section className="bg-[#F5F5F5] px-6 pt-24 pb-24 sm:pt-24 sm:pb-28">
+    <section className="bg-white px-6 pt-24 pb-24 sm:pt-24 sm:pb-28">
       <div className="max-w-[1100px] sm:mx-auto sm:text-center">
         {/* SMALL TITLE */}
         
@@ -29,7 +29,7 @@ export default function WhyChoose() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0 }}
-            className="bg-white border rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="bg-[#FAF6EA] border rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
               <ChartLineUp
@@ -60,7 +60,7 @@ export default function WhyChoose() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="bg-white border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="bg-[#FAF6EA] border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
               <Trophy
@@ -91,7 +91,7 @@ export default function WhyChoose() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="bg-white border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="bg-[#FAF6EA] border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
               <Scales

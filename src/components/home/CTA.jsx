@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export default function CTA() {
   return (
-    <section className="relative px-6 py-20">
+    <section className="relative bg-white px-6 py-20">
       <div className="relative z-20">
         <div className="mx-auto max-w-[1100px] ">
           <div className="relative overflow-hidden rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-r from-[#041A18] to-[#052f26] p-10 md:p-14">

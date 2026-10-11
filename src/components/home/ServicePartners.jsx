@@ -54,7 +54,7 @@ function PartnerCard({ partner, hidden }) {
 
       {/* ================= NAME ================= */}
       <div className="mt-6 flex h-[52px] w-full items-center justify-center">
-        <h3 className="text-[18px] font-semibold leading-snug text-white">
+        <h3 className="text-[18px] font-semibold leading-snug text-[#0f1f1c]">
           {partner.name}
         </h3>
       </div>
@@ -64,7 +64,7 @@ function PartnerCard({ partner, hidden }) {
 
       {/* ================= ROLE ================= */}
       <div className="mt-4 flex h-[40px] w-full items-start justify-center">
-        <p className="text-sm leading-relaxed text-gray-400">
+        <p className="text-sm leading-relaxed text-gray-600">
           {partner.role}
         </p>
       </div>
@@ -74,17 +74,17 @@ function PartnerCard({ partner, hidden }) {
 
 export default function ServicePartners() {
   return (
-    <section className="relative overflow-hidden bg-[#041A18] py-24">
+    <section className="relative overflow-hidden bg-[#FAF6EA] py-24">
       {/* 🔥 BACKGROUND GLOW */}
       <div className="absolute left-1/2 top-0 -translate-x-1/2 h-[600px] w-[600px] rounded-full bg-[#1EA64B]/10 blur-[180px]"></div>
 
       {/* ================= HEADING ================= */}
       <div className="relative z-10 mx-auto max-w-[760px] px-6 text-center">
-        <h2 className="heading text-[38px] md:text-[56px] leading-[1.1] text-white">
+        <h2 className="heading text-[38px] md:text-[56px] leading-[1.1] text-[#0f1f1c]">
           Our Partners and Associates
         </h2>
 
-        <p className="mt-5 text-[15px] leading-relaxed text-gray-400">
+        <p className="mt-5 text-[15px] leading-relaxed text-gray-600">
           We collaborate with trusted industry experts to maintain strong
           governance, seamless operations, and institutional excellence
         </p>

@@ -28,7 +28,7 @@ const principles = [
 
 export default function AboutHero() {
   return (
-    <section className="relative overflow-hidden bg-[#041A18] pt-32 pb-24 px-6">
+    <section className="relative overflow-hidden bg-[#FAF6EA] pt-32 pb-24 px-6">
       {/* 🔥 GLOBAL GLOW */}
       <div
         className="absolute left-1/2 top-0 -translate-x-1/2 w-[700px] h-[700px] bg-[#1EA64B]/10 blur-[180px] rounded-full"
@@ -40,7 +40,7 @@ export default function AboutHero() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* LEFT */}
           <div>
-            <h1 className="heading text-balance text-[36px] leading-[1.05] text-white sm:text-[44px] md:text-[52px]">
+            <h1 className="heading text-balance text-[36px] leading-[1.05] text-[#0f1f1c] sm:text-[44px] md:text-[52px]">
               Long-Term Wealth Creation
               <span className="mt-4 block text-[18px] font-medium leading-[1.35] text-[#1EA64B] md:text-[21px]">
                 Through Bottom Up Equity Research and Focused Portfolio
@@ -54,7 +54,7 @@ export default function AboutHero() {
             ></div>
 
             {/* INTRO */}
-            <p className="text-gray-300 text-[16px] leading-relaxed max-w-[620px]">
+            <p className="text-gray-600 text-[16px] leading-relaxed max-w-[620px]">
               We are boutique investment managers with a focus on Indian equity markets. Our objective is to deliver superior risk adjusted returns.
             </p>
           </div>
@@ -89,7 +89,7 @@ export default function AboutHero() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0 }}
-            className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-white to-[#FAF6EA] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
             ICON
             <div className="w-14 h-14 rounded-2xl bg-[#1EA64B]/10 flex items-center justify-center mb-6">
@@ -101,11 +101,11 @@ export default function AboutHero() {
               />
             </div>
 
-            <h2 className="text-white text-xl font-semibold mb-4">
+            <h2 className="text-[#0f1f1c] text-xl font-semibold mb-4">
               Experience That Matters
             </h2>
 
-            <p className="text-gray-400 text-sm leading-relaxed">
+            <p className="text-gray-600 text-sm leading-relaxed">
           We bring deep institutional experience and strong leadership with a proven track record across multiple market cycles. Our focus is rooted in long-term wealth creation through fundamental analysis, prudent risk management, and a strong understanding of India’s evolving economic landscape.
             </p>
 
@@ -118,7 +118,7 @@ export default function AboutHero() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-white to-[#FAF6EA] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
             ICON
             <div className="w-14 h-14 rounded-2xl bg-[#1EA64B]/10 flex items-center justify-center mb-6">
@@ -130,11 +130,11 @@ export default function AboutHero() {
               />
             </div>
 
-            <h2 className="text-white text-xl font-semibold mb-4">
+            <h2 className="text-[#0f1f1c] text-xl font-semibold mb-4">
               India-First Investment Approach
             </h2>
 
-            <p className="text-gray-400 text-sm leading-relaxed">
+            <p className="text-gray-600 text-sm leading-relaxed">
               We invest with a clear India-first approach, driven by our
               conviction in India’s long-term growth potential arising from
               structural reforms, an upwardly mobile and aspiring middle class,
@@ -149,7 +149,7 @@ export default function AboutHero() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-white to-[#FAF6EA] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
             ICON
             <div className="w-14 h-14 rounded-2xl bg-[#1EA64B]/10 flex items-center justify-center mb-6">
@@ -161,11 +161,11 @@ export default function AboutHero() {
               />
             </div>
 
-            <h2 className="text-white text-xl font-semibold mb-4">
+            <h2 className="text-[#0f1f1c] text-xl font-semibold mb-4">
               Risk and Long-Term Compounding
             </h2>
 
-            <p className="text-gray-400 text-sm leading-relaxed">
+            <p className="text-gray-600 text-sm leading-relaxed">
               Our strategies are designed to balance risk and reward, deliver
               consistent compounding, and achieve outperformance over the medium
               to long term while maintaining disciplined portfolio construction.
@@ -177,7 +177,7 @@ export default function AboutHero() {
         {/* ================= TRUST BAR (hidden) =================
       <div className="mt-12">
 
-  <div className="relative overflow-hidden rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-r from-[#052824] to-[#041A18] p-8 md:p-10">
+  <div className="relative overflow-hidden rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-r from-[#FAF6EA] to-[#FAF6EA] p-8 md:p-10">
 
     🔥 GLOW
     <div
@@ -196,19 +196,19 @@ export default function AboutHero() {
          Aspirations and Guiding Principles
         </h2>
 
-        <p className="mt-5 text-gray-300 text-sm md:text-[15px] leading-relaxed">
+        <p className="mt-5 text-gray-600 text-sm md:text-[15px] leading-relaxed">
           We aspire to emerge as a leading and trusted asset manager committed
           to generating sustainable long-term wealth for our investors.
         </p>
 
-        <p className="mt-4 text-gray-400 text-sm md:text-[15px] leading-relaxed">
+        <p className="mt-4 text-gray-600 text-sm md:text-[15px] leading-relaxed">
           We aim to achieve this by adhering to our 3 guiding pillars:
         </p>
 
       </div>
 
       ================= NUMBERED LIST =================
-      <div className="mt-10 flex flex-col divide-y divide-white/10 md:flex-row md:divide-x md:divide-y-0">
+      <div className="mt-10 flex flex-col divide-y divide-black/10 md:flex-row md:divide-x md:divide-y-0">
         {principles.map((item, index) => (
           <motion.div
             key={item.number}
@@ -224,11 +224,11 @@ export default function AboutHero() {
               {item.number}
             </span>
 
-            <h3 className="mt-5 text-lg font-semibold text-white">
+            <h3 className="mt-5 text-lg font-semibold text-[#0f1f1c]">
               {item.title}
             </h3>
 
-            <p className="mt-3 text-sm leading-relaxed text-gray-400">
+            <p className="mt-3 text-sm leading-relaxed text-gray-600">
               {item.description}
             </p>
           </motion.div>

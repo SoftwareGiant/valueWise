@@ -24,7 +24,7 @@ const advisors = [
 export default function StrategicAdvisors() {
   return (
     <div className="mt-20 space-y-8">
-      <h3 className="heading text-3xl text-white">Strategic Advisors</h3>
+      <h3 className="heading text-3xl text-[#0f1f1c]">Strategic Advisors</h3>
 
       {advisors.map((advisor, index) => (
         <AdvisorCard key={advisor.name} {...advisor} index={index} />

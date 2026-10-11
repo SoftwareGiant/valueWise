@@ -89,7 +89,7 @@ export default function GeneralApplication() {
   return (
     <section
       id="general-application"
-      className="relative overflow-hidden bg-[#041A18] px-6 py-20"
+      className="relative overflow-hidden bg-[#FAF6EA] px-6 py-20"
     >
       {/* Glow */}
       <div
@@ -100,18 +100,18 @@ export default function GeneralApplication() {
       <div className="relative z-10 mx-auto max-w-[900px]">
         {/* Heading */}
         <div className="mb-12 text-center">
-          <h2 className="heading text-3xl text-white md:text-4xl">
+          <h2 className="heading text-3xl text-[#0f1f1c] md:text-4xl">
             General <span className="text-[#1EA64B]">Application</span>
           </h2>
 
-          <p className="mt-3 text-sm text-gray-300">
+          <p className="mt-3 text-sm text-gray-600">
             Don’t see the right role? Share your details below, and we'll reach
             out when a suitable opportunity arises.
           </p>
         </div>
 
         {/* Form Card */}
-        <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-8 md:p-10">
+        <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-white to-[#FAF6EA] p-8 md:p-10">
           <form
             onSubmit={handleSubmit}
             className="space-y-6"
@@ -164,7 +164,7 @@ export default function GeneralApplication() {
             <div>
               <label
                 htmlFor="application-resume"
-                className="mb-2 block text-sm text-gray-300"
+                className="mb-2 block text-sm text-gray-600"
               >
                 Attach Resume PDF *
               </label>
@@ -175,7 +175,7 @@ export default function GeneralApplication() {
                 type="file"
                 accept="application/pdf,.pdf"
                 required
-                className="w-full cursor-pointer rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-gray-300 file:mr-4 file:cursor-pointer file:rounded-md file:border-0 file:bg-[#1EA64B]/10 file:px-4 file:py-2 file:text-sm file:font-medium file:text-[#1EA64B] hover:file:bg-[#1EA64B]/20 focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
+                className="w-full cursor-pointer rounded-lg border border-black/10 bg-transparent px-4 py-3 text-sm text-gray-600 file:mr-4 file:cursor-pointer file:rounded-md file:border-0 file:bg-[#1EA64B]/10 file:px-4 file:py-2 file:text-sm file:font-medium file:text-[#1EA64B] hover:file:bg-[#1EA64B]/20 focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
               />
 
               <p className="mt-2 text-xs text-gray-500">PDF only, up to 5MB.</p>
@@ -184,7 +184,7 @@ export default function GeneralApplication() {
             <div>
               <label
                 htmlFor="application-message"
-                className="mb-2 block text-sm text-gray-300"
+                className="mb-2 block text-sm text-gray-600"
               >
                 Cover Letter / Message
               </label>
@@ -194,7 +194,7 @@ export default function GeneralApplication() {
                 name="message"
                 rows={5}
                 placeholder="Tell us about yourself and why you'd like to join ValueWise..."
-                className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
+                className="w-full rounded-lg border border-black/10 bg-transparent px-4 py-3 text-sm text-[#0f1f1c] placeholder-gray-500 focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
               />
             </div>
 
@@ -223,7 +223,7 @@ function Input({
 }) {
   return (
     <div>
-      <label htmlFor={id} className="mb-2 block text-sm text-gray-300">
+      <label htmlFor={id} className="mb-2 block text-sm text-gray-600">
         {label}
       </label>
 
@@ -234,7 +234,7 @@ function Input({
         placeholder={placeholder}
         required={required}
         autoComplete={autoComplete}
-        className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
+        className="w-full rounded-lg border border-black/10 bg-transparent px-4 py-3 text-sm text-[#0f1f1c] placeholder-gray-500 focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
       />
     </div>
   );

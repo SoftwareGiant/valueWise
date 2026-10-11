@@ -33,7 +33,7 @@ const philosophy = [
 
 export default function InvestmentPhilosophy() {
   return (
-    <section className="relative overflow-hidden bg-[#F5F7F6] py-24 px-6">
+    <section className="relative overflow-hidden bg-white py-24 px-6">
 
       {/* 🔥 BACKGROUND GLOW */}
       <div className="absolute left-1/2 top-0 -translate-x-1/2 w-[700px] h-[700px] bg-[#1EA64B]/10 blur-[180px] rounded-full"></div>

@@ -4,10 +4,10 @@ import Link from "next/link";
 
 export default function FundCTA() {
   return (
-    <section className="bg-[#041A18] px-6 py-20">
+    <section className="bg-white px-6 py-20">
       <div className="mx-auto max-w-[1100px]">
 
-        <div className="relative overflow-hidden rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-r from-[#052824] to-[#041A18] p-8 md:p-12">
+        <div className="relative overflow-hidden rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-r from-[#FAF6EA] to-[#FAF6EA] p-8 md:p-12">
 
           {/* Glow */}
           <div
@@ -21,11 +21,11 @@ export default function FundCTA() {
             <div className="max-w-[700px]">
              
 
-              <h2 className="heading text-3xl md:text-4xl text-white">
+              <h2 className="heading text-3xl md:text-4xl text-[#0f1f1c]">
                 Interested to learn more about the fund?
               </h2>
 
-              <p className="mt-5 text-sm leading-relaxed text-gray-400 md:text-[15px]">
+              <p className="mt-5 text-sm leading-relaxed text-gray-600 md:text-[15px]">
              Reach out to us to receive detailed information on fund features, fees, and investment-related information.
               </p>
             </div>

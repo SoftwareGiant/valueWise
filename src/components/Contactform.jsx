@@ -49,8 +49,8 @@ const Contactform = () => {
   };
 
   return (
-    <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] p-8">
-        <h2 className="mb-6 text-xl font-semibold text-white">
+    <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-white to-[#FAF6EA] p-8">
+        <h2 className="mb-6 text-xl font-semibold text-[#0f1f1c]">
          Contact Form
         </h2>
 
@@ -97,7 +97,7 @@ const Contactform = () => {
         <div>
           <label
             htmlFor="contact-subject"
-            className="mb-2 block text-sm text-gray-300"
+            className="mb-2 block text-sm text-gray-600"
           >
             Subject *
           </label>
@@ -107,29 +107,29 @@ const Contactform = () => {
             name="subject"
             required
             defaultValue=""
-            className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
+            className="w-full rounded-lg border border-black/10 bg-transparent px-4 py-3 text-sm text-[#0f1f1c] focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
           >
-            <option value="" className="bg-[#041A18]">
+            <option value="" className="bg-[#FAF6EA]">
               Select a subject
             </option>
 
-            <option value="investment-inquiry" className="bg-[#041A18]">
+            <option value="investment-inquiry" className="bg-[#FAF6EA]">
               Investment Inquiry
             </option>
 
-            <option value="fund-information" className="bg-[#041A18]">
+            <option value="fund-information" className="bg-[#FAF6EA]">
               Fund Information
             </option>
 
-            <option value="partnership-opportunity" className="bg-[#041A18]">
+            <option value="partnership-opportunity" className="bg-[#FAF6EA]">
               Partnership Opportunity
             </option>
 
-            <option value="media-press" className="bg-[#041A18]">
+            <option value="media-press" className="bg-[#FAF6EA]">
               Media and Press
             </option>
 
-            <option value="other" className="bg-[#041A18]">
+            <option value="other" className="bg-[#FAF6EA]">
               Other
             </option>
           </select>
@@ -138,7 +138,7 @@ const Contactform = () => {
         <div>
           <label
             htmlFor="contact-message"
-            className="mb-2 block text-sm text-gray-300"
+            className="mb-2 block text-sm text-gray-600"
           >
             Message *
           </label>
@@ -149,7 +149,7 @@ const Contactform = () => {
             rows={4}
             required
             placeholder="Please provide details about your inquiry..."
-            className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
+            className="w-full rounded-lg border border-black/10 bg-transparent px-4 py-3 text-sm text-[#0f1f1c] placeholder-gray-500 focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
           />
         </div>
 
@@ -161,7 +161,7 @@ const Contactform = () => {
           {loading ? "Sending..." : "Send Message"}
         </button>
 
-          <p className="text-xs text-gray-400">
+          <p className="text-xs text-gray-600">
             By submitting this form, you agree to our privacy policy and consent
             to be contacted by Valuewise Investment Managers LLP.
           </p>
@@ -182,7 +182,7 @@ function Input({
 }) {
   return (
     <div>
-      <label htmlFor={id} className="mb-2 block text-sm text-gray-300">
+      <label htmlFor={id} className="mb-2 block text-sm text-gray-600">
         {label}
       </label>
 
@@ -192,7 +192,7 @@ function Input({
         type={type}
         required={required}
         autoComplete={autoComplete}
-        className="w-full rounded-lg border border-white/10 bg-transparent px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
+        className="w-full rounded-lg border border-black/10 bg-transparent px-4 py-3 text-sm text-[#0f1f1c] placeholder-gray-500 focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
       />
     </div>
   );

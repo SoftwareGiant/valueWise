@@ -31,7 +31,7 @@ const offerings = [
 
 export default function Careershero() {
   return (
-    <section className="bg-[#041A18] pt-28 pb-24 px-6 relative overflow-hidden">
+    <section className="bg-[#FAF6EA] pt-28 pb-24 px-6 relative overflow-hidden">
 
       {/* 🔥 GLOBAL GLOW */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-[#1EA64B]/10 blur-[160px] rounded-full"></div>
@@ -41,7 +41,7 @@ export default function Careershero() {
         {/* ================= HERO ================= */}
         <div className="max-w-[750px] mb-16">
 
-          <h1 className="heading text-[42px] md:text-[64px]  text-white mb-5">
+          <h1 className="heading text-[42px] md:text-[64px]  text-[#0f1f1c] mb-5">
             Join Our <span className="text-[#1EA64B]">Team</span>
           </h1>
 
@@ -49,7 +49,7 @@ export default function Careershero() {
 
         </div>
 
-         <p className="text-gray-300 text-sm leading-relaxed">
+         <p className="text-gray-600 text-sm leading-relaxed">
             Be part of a dynamic team that's shaping the future of investment management in India.
             We're looking for passionate individuals who share our commitment to excellence and long-term value creation.
           </p>
@@ -57,7 +57,7 @@ export default function Careershero() {
         {/* ================= WHY JOIN ================= */}
         <div>
 
-          <h2 className="heading text-2xl md:text-3xl text-white text-center mb-12">
+          <h2 className="heading text-2xl md:text-3xl text-[#0f1f1c] text-center mb-12">
             What We Offer
           </h2>
 
@@ -70,7 +70,7 @@ export default function Careershero() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="relative text-center p-6 rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#041A18] to-[#052f26] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+                className="relative text-center p-6 rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-white to-[#FAF6EA] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
               >
 
                 <div
@@ -90,11 +90,11 @@ export default function Careershero() {
                     </span>
                   </div>
 
-                  <h3 className="text-white font-semibold mb-2">
+                  <h3 className="text-[#0f1f1c] font-semibold mb-2">
                     {item.title}
                   </h3>
 
-                  <p className="text-gray-300 text-sm leading-relaxed">
+                  <p className="text-gray-600 text-sm leading-relaxed">
                     {item.description}
                   </p>
 

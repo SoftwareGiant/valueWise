@@ -57,7 +57,7 @@ export default function FundFeatures() {
   ];
 
   return (
-    <section className="bg-[#F5F7F6] px-6 py-20">
+    <section className="bg-[#FAF6EA] px-6 py-20">
       <div className="mx-auto max-w-[1100px]">
         <div className="mb-10">
           <h2 className="heading text-[38px] md:text-[56px] text-[#1EA64B] leading-[1.1]">
@@ -88,7 +88,7 @@ export default function FundFeatures() {
               </p>
 
               {/* Fund Objective */}
-              <div className="mt-8 rounded-2xl border border-[#E8ECEA] bg-[#F8FAF9] p-5">
+              <div className="mt-8 rounded-2xl border border-[#E8ECEA] bg-white p-5">
                 <h4 className="font-semibold text-[#0f1f1c]">Fund Objective</h4>
 
                 <p className="mt-2 text-sm leading-relaxed text-gray-600">
@@ -102,7 +102,7 @@ export default function FundFeatures() {
               <div className="mt-6 grid grid-cols-2 gap-3">
                 
 
-                <div className="rounded-xl border border-[#E8ECEA] bg-[#F8FAF9] p-4">
+                <div className="rounded-xl border border-[#E8ECEA] bg-white p-4">
                   <p className="text-xs text-gray-500">Benchmark</p>
 
                   <p className="mt-1 text-sm font-semibold text-[#0f1f1c]">
@@ -110,7 +110,7 @@ export default function FundFeatures() {
                   </p>
                 </div>
 
-                <div className="rounded-xl border border-[#E8ECEA] bg-[#F8FAF9] p-4">
+                <div className="rounded-xl border border-[#E8ECEA] bg-white p-4">
                   <p className="text-xs text-gray-500">Inception Date</p>
 
                   <p className="mt-1 text-sm font-semibold text-[#0f1f1c]">
@@ -138,7 +138,7 @@ export default function FundFeatures() {
                       whileInView={{ opacity: 1, y: 0 }}
                       viewport={{ once: true, amount: 0.3 }}
                       transition={{ duration: 0.5, delay: index * 0.1 }}
-                      className="rounded-xl border border-[#E8ECEA] bg-[#F8FAF9] p-4 transition duration-300 hover:-translate-y-1"
+                      className="rounded-xl border border-[#E8ECEA] bg-white p-4 transition duration-300 hover:-translate-y-1"
                     >
 
 
@@ -166,7 +166,7 @@ export default function FundFeatures() {
                       whileInView={{ opacity: 1, y: 0 }}
                       viewport={{ once: true, amount: 0.3 }}
                       transition={{ duration: 0.5, delay: index * 0.1 }}
-                      className="rounded-xl border border-[#E8ECEA] bg-[#F8FAF9] p-4 transition duration-300 hover:-translate-y-1"
+                      className="rounded-xl border border-[#E8ECEA] bg-white p-4 transition duration-300 hover:-translate-y-1"
                     >
                       <p className="text-sm font-medium leading-relaxed text-[#0f1f1c]">
                         {item.value}

@@ -17,7 +17,7 @@ export default function AdvisorCard({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.3 }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
-      className="overflow-hidden rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#052824] to-[#041A18] transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+      className="overflow-hidden rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#FAF6EA] to-[#FAF6EA] transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
     >
 
       <div className="grid md:grid-cols-[240px_1fr]">
@@ -41,7 +41,7 @@ export default function AdvisorCard({
             {title}
           </p>
 
-          <h4 className="mt-2 text-2xl font-semibold text-white">
+          <h4 className="mt-2 text-2xl font-semibold text-[#0f1f1c]">
             {name}
           </h4>
 
@@ -51,7 +51,7 @@ export default function AdvisorCard({
 
           <div className="mt-5 h-[1px] w-16 bg-[#1EA64B]/20" />
 
-          <p className="mt-5 text-sm leading-relaxed text-gray-400">
+          <p className="mt-5 text-sm leading-relaxed text-gray-600">
             {description}
           </p>
 

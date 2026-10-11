@@ -44,7 +44,7 @@ const pillars = [
 
 const FrameworkSection = () => {
   return (
-    <section className="relative overflow-hidden bg-[#041A18] py-24 px-6">
+    <section className="relative overflow-hidden bg-[#FAF6EA] py-24 px-6">
 
       {/* 🔥 BACKGROUND GLOW */}
       <div className="absolute left-1/2 top-0 -translate-x-1/2 w-[700px] h-[700px] bg-[#1EA64B]/10 blur-[180px] rounded-full"></div>
@@ -54,7 +54,7 @@ const FrameworkSection = () => {
         {/* ================= HEADING ================= */}
         <div className="max-w-[760px]">
 
-          <h2 className="heading text-[38px] md:text-[56px] leading-[1.1] text-white">
+          <h2 className="heading text-[38px] md:text-[56px] leading-[1.1] text-[#0f1f1c]">
             Framework for{" "}
             <span className="text-[#1EA64B]">
               Identifying Winning Ideas
@@ -65,7 +65,7 @@ const FrameworkSection = () => {
 
         </div>
 
-        <p className="mt-6 text-gray-400 text-[18px] leading-relaxed">
+        <p className="mt-6 text-gray-600 text-[18px] leading-relaxed">
            Investment decisions are made based on the following key pillars of Investing.
           </p>
 
@@ -83,7 +83,7 @@ const FrameworkSection = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.3 }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className="group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-7 lg:p-5 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+                  className="group relative overflow-hidden rounded-3xl border border-black/10 bg-white/5 p-7 lg:p-5 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
                 >
 
                   {/* glow */}
@@ -103,12 +103,12 @@ const FrameworkSection = () => {
                     </div>
 
                     {/* TITLE */}
-                    <h3 className="text-xl lg:text-base font-semibold text-white mb-4 lg:mb-3">
+                    <h3 className="text-xl lg:text-base font-semibold text-[#0f1f1c] mb-4 lg:mb-3">
                       {pillar.title}
                     </h3>
 
                     {/* DESC */}
-                    <p className="text-sm leading-relaxed text-gray-400">
+                    <p className="text-sm leading-relaxed text-gray-600">
                       {pillar.description}
                     </p>
 

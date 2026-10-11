@@ -32,7 +32,7 @@ const positions = [
 
 export default function OpenPositions() {
   return (
-    <section className="bg-[#F5F7F6] px-6 py-20">
+    <section className="bg-white px-6 py-20">
       <div className="mx-auto max-w-[1100px]">
         <h2 className="heading mb-12 text-3xl text-[#1EA64B] md:text-4xl">
           Open Positions
@@ -46,7 +46,7 @@ export default function OpenPositions() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="rounded-2xl border border-[#1EA64B]/10 bg-white p-8 shadow-[0_10px_40px_rgba(0,0,0,0.05)] transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+              className="rounded-2xl border border-[#1EA64B]/10 bg-[#FAF6EA] p-8 shadow-[0_10px_40px_rgba(0,0,0,0.05)] transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
             >
               <h3 className="mb-3 text-xl font-semibold text-[#0f1f1c]">
                 {position.title}

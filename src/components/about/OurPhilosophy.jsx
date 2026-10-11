@@ -5,7 +5,7 @@ import { TrendUp, Target, ShieldCheck } from "phosphor-react";
 
 export default function OurPhilosophy() {
   return (
-    <section className="relative bg-[#F5F7F6] py-20 px-6">
+    <section className="relative bg-[#FAF6EA] py-20 px-6">
 
       <div className="max-w-[1100px] mx-auto">
 

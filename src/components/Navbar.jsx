@@ -37,7 +37,7 @@ export default function Navbar() {
 
   return (
     <header className="fixed left-0 top-0 z-50 w-full">
-      <div className="border-b border-white/10 bg-[#041A18]/60 backdrop-blur-xl">
+      <div className="border-b border-black/10 bg-white/80 backdrop-blur-xl">
         <div className="mx-auto flex h-[86px] max-w-[1200px] items-center justify-between px-6 lg:px-10">
           <Link
             href="/"
@@ -56,7 +56,7 @@ export default function Navbar() {
 
           <nav
             aria-label="Primary"
-            className="hidden items-center gap-6 text-[15px] font-medium text-gray-300 md:flex"
+            className="hidden items-center gap-6 text-[15px] font-medium text-gray-600 md:flex"
           >
             {navLinks.map((item) => {
               const isActive = pathname === item.href;
@@ -67,7 +67,7 @@ export default function Navbar() {
                   href={item.href}
                   aria-current={isActive ? "page" : undefined}
                   className={`group relative transition focus:outline-none   rounded-sm px-1 ${
-                    isActive ? "text-white" : "hover:text-white"
+                    isActive ? "text-[#0f1f1c]" : "hover:text-[#0f1f1c]"
                   }`}
                 >
                   {item.name}
@@ -85,7 +85,7 @@ export default function Navbar() {
           <div className="hidden md:flex">
             <Link
               href="/contact"
-              className="group relative overflow-hidden rounded-lg bg-[#1EA64B] px-6 py-2.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[#041A18] focus:ring-[#1EA64B]"
+              className="group relative overflow-hidden rounded-lg bg-[#1EA64B] px-6 py-2.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:ring-[#1EA64B]"
             >
               <span
                 aria-hidden="true"
@@ -101,7 +101,7 @@ export default function Navbar() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label="Open navigation menu"
-            className="text-2xl text-white md:hidden focus:outline-none focus:ring-2 focus:ring-[#1EA64B] rounded-md p-1"
+            className="text-2xl text-[#0f1f1c] md:hidden focus:outline-none focus:ring-2 focus:ring-[#1EA64B] rounded-md p-1"
           >
             <List size={28} aria-hidden="true" />
           </button>
@@ -128,12 +128,12 @@ export default function Navbar() {
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ duration: 0.3 }}
-              className="fixed right-0 top-0 z-50 flex h-full w-[80%] max-w-[320px] flex-col bg-[#041A18] p-6"
+              className="fixed right-0 top-0 z-50 flex h-full w-[80%] max-w-[320px] flex-col bg-[#FAF6EA] p-6"
             >
               <div className="mb-10 flex items-center justify-between">
                 <h2
                   id="mobile-menu-title"
-                  className="text-lg font-semibold text-white"
+                  className="text-lg font-semibold text-[#0f1f1c]"
                 >
                   Menu
                 </h2>
@@ -144,13 +144,13 @@ export default function Navbar() {
                   aria-label="Close navigation menu"
                   className="focus:outline-none focus:ring-2 focus:ring-[#1EA64B] rounded-md p-1"
                 >
-                  <X size={26} className="text-white" aria-hidden="true" />
+                  <X size={26} className="text-[#0f1f1c]" aria-hidden="true" />
                 </button>
               </div>
 
               <nav
                 aria-label="Mobile"
-                className="flex flex-col gap-6 text-[16px] text-gray-300"
+                className="flex flex-col gap-6 text-[16px] text-gray-600"
               >
                 {navLinks.map((item) => {
                   const isActive = pathname === item.href;
@@ -161,7 +161,7 @@ export default function Navbar() {
                       href={item.href}
                       aria-current={isActive ? "page" : undefined}
                       className={`transition focus:outline-none focus:ring-2 focus:ring-[#1EA64B] rounded-sm px-1 ${
-                        isActive ? "text-white" : "hover:text-white"
+                        isActive ? "text-[#0f1f1c]" : "hover:text-[#0f1f1c]"
                       }`}
                     >
                       {item.name}
@@ -172,7 +172,7 @@ export default function Navbar() {
 
               <Link
                 href="/contact"
-                className="mt-10 rounded-lg bg-[#1EA64B] py-3 text-center text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[#041A18] focus:ring-[#1EA64B]"
+                className="mt-10 rounded-lg bg-[#1EA64B] py-3 text-center text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:ring-[#1EA64B]"
               >
                 Invest Now
               </Link>

@@ -37,7 +37,7 @@ const steps = [
 
 export default function InvestmentApproach() {
   return (
-    <section className="relative overflow-hidden bg-[#041A18] py-24 px-6">
+    <section className="relative overflow-hidden bg-white py-24 px-6">
       {/* Glow */}
       <div className="absolute left-1/2 top-0 h-[700px] w-[700px] -translate-x-1/2 rounded-full bg-[#1EA64B]/10 blur-[180px]" />
 
@@ -51,7 +51,7 @@ export default function InvestmentApproach() {
           
         </div>
 
-        <p className="mt-6 text-[15px] leading-relaxed text-gray-400">
+        <p className="mt-6 text-[15px] leading-relaxed text-gray-600">
             Our investment process follows a structured framework aimed at
             identifying quality opportunities while maintaining discipline in
             portfolio management.
@@ -72,7 +72,7 @@ export default function InvestmentApproach() {
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                   className="
                   relative h-full min-h-[320px]
-                  bg-gradient-to-b from-[#07332d] to-[#041A18]
+                  bg-gradient-to-b from-white to-[#FAF6EA]
                   border border-[#1EA64B]/20
                   transition-all duration-300
                   hover:-translate-y-2
@@ -101,14 +101,14 @@ export default function InvestmentApproach() {
                     </div>
 
                     {/* Title */}
-                    <h3 className="mt-6 text-xl font-semibold text-white">
+                    <h3 className="mt-6 text-xl font-semibold text-[#0f1f1c]">
                       {step.title}
                     </h3>
 
                     <div className="mt-4 h-[2px] w-12 bg-[#1EA64B]/30" />
 
                     {/* Description */}
-                    <p className="mt-5 text-sm leading-relaxed text-gray-400">
+                    <p className="mt-5 text-sm leading-relaxed text-gray-600">
                       {step.description}
                     </p>
                   </div>
@@ -130,7 +130,7 @@ export default function InvestmentApproach() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="relative rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-r from-[#07332d] to-[#041A18] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/40"
+                className="relative rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-r from-white to-[#FAF6EA] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/40"
               >
                 <div className="flex items-center gap-4">
                   <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-[#1EA64B]/10 border border-[#1EA64B]/20">
@@ -146,11 +146,11 @@ export default function InvestmentApproach() {
                       STEP 0{index + 1}
                     </div>
 
-                    <h3 className="text-white font-semibold">{step.title}</h3>
+                    <h3 className="text-[#0f1f1c] font-semibold">{step.title}</h3>
                   </div>
                 </div>
 
-                <p className="mt-4 text-sm leading-relaxed text-gray-400">
+                <p className="mt-4 text-sm leading-relaxed text-gray-600">
                   {step.description}
                 </p>
               </motion.div>

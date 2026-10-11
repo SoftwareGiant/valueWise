@@ -4,13 +4,13 @@ import Image from "next/image";
 
 export default function LeadershipHero() {
   return (
-    <div className="overflow-hidden rounded-[32px] border border-[#1EA64B]/20 bg-gradient-to-br from-[#052824] to-[#041A18]">
+    <div className="overflow-hidden rounded-[32px] border border-[#1EA64B]/20 bg-gradient-to-br from-[#FAF6EA] to-[#FAF6EA]">
       <div className="flex flex-col-reverse sm:grid  lg:grid-cols-[1fr_360px]">
         {/* CONTENT */}
         <div className="p-8 md:p-10">
           <p className="text-[#1EA64B] text-sm tracking-[2px]">CEO and CIO</p>
 
-          <h3 className="heading mt-2 text-3xl text-white">Sudhir Kedia</h3>
+          <h3 className="heading mt-2 text-3xl text-[#0f1f1c]">Sudhir Kedia</h3>
 
           {/* <div className="mt-5 flex flex-wrap gap-3">
 
@@ -28,7 +28,7 @@ export default function LeadershipHero() {
 
           </div> */}
 
-          <div className="mt-8 space-y-4 text-gray-400 leading-relaxed">
+          <div className="mt-8 space-y-4 text-gray-600 leading-relaxed">
             <p>
               Sudhir Kedia is the co-founder of Valuewise Investment Managers LLP. He is a
               seasoned investment professional with nearly two decades of rich

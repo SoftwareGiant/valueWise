@@ -32,7 +32,7 @@ const fundInfo = [
 
 export default function OfferingPreview() {
   return (
-    <section className="relative overflow-hidden bg-[#F5F7F6] py-24 px-6">
+    <section className="relative overflow-hidden bg-white py-24 px-6">
 
       {/* 🔥 GLOW */}
       <div className="absolute right-0 top-0 h-[400px] w-[400px] rounded-full bg-[#1EA64B]/10 blur-[140px]"></div>
@@ -87,7 +87,7 @@ export default function OfferingPreview() {
             {/* glow */}
             <div className="absolute -inset-4 rounded-[36px] bg-[#1EA64B]/10 blur-3xl"></div>
 
-            <div className="relative overflow-hidden rounded-[32px] border border-[#1EA64B]/10 bg-white p-8 shadow-[0_20px_60px_rgba(0,0,0,0.06)]">
+            <div className="relative overflow-hidden rounded-[32px] border border-[#1EA64B]/10 bg-[#FAF6EA] p-8 shadow-[0_20px_60px_rgba(0,0,0,0.06)]">
 
               {/* top gradient */}
               <div className="absolute top-0 left-0 h-1 w-full bg-gradient-to-r from-[#1EA64B] to-emerald-300"></div>
@@ -104,7 +104,7 @@ export default function OfferingPreview() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 0.5, delay: index * 0.1 }}
-        className="flex items-center gap-4 rounded-2xl border border-[#1EA64B]/10 bg-[#F8FBF9] p-5 transition duration-300 hover:-translate-y-1"
+        className="flex items-center gap-4 rounded-2xl border border-[#1EA64B]/10 bg-[#FAF6EA] p-5 transition duration-300 hover:-translate-y-1"
       >
 
         {/* ICON */}

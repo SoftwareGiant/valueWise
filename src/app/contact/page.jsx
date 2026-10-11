@@ -16,16 +16,16 @@ export default function page() {
     <div>
       <Navbar />
       <main id="main-content">
-        <section className="relative overflow-hidden bg-[#041A18] px-6 pb-24 pt-28">
+        <section className="relative overflow-hidden bg-[#FAF6EA] px-6 pb-24 pt-28">
           <div className="absolute left-1/2 top-0 h-[600px] w-[600px] -translate-x-1/2 rounded-full bg-[#1EA64B]/10 blur-[160px]"></div>
 
           <div className="relative z-10 mx-auto max-w-[1100px]">
             <div className="mb-14">
-              <h1 className="heading mb-4 text-4xl text-white md:text-5xl">
+              <h1 className="heading mb-4 text-4xl text-[#0f1f1c] md:text-5xl">
                 Contact <span className="text-[#1EA64B]">us</span>
               </h1>
 
-              <p className="text-sm leading-relaxed text-gray-300">
+              <p className="text-sm leading-relaxed text-gray-600">
                 We'd love to hear from you. Get in touch with our team for any
                 inquiries about our investment strategies, fund information, or
                 partnership opportunities.
@@ -34,7 +34,7 @@ export default function page() {
 
             <div className="grid gap-10 md:grid-cols-2">
               <div className="space-y-8">
-                <h2 className="text-xl font-semibold text-white">
+                <h2 className="text-xl font-semibold text-[#0f1f1c]">
                   Get In Touch
                 </h2>
 
@@ -84,8 +84,8 @@ export default function page() {
                   }
                 />
 
-                <div className="rounded-xl border border-[#1EA64B]/20 bg-[#1EA64B]/10 p-5 text-sm text-gray-300">
-                  <p className="mb-2 text-white font-medium">
+                <div className="rounded-xl border border-[#1EA64B]/20 bg-[#1EA64B]/10 p-5 text-sm text-gray-600">
+                  <p className="mb-2 text-[#0f1f1c] font-medium">
                     Investment Inquiries
                   </p>
                   For detailed information about our fund, investment process,
@@ -125,7 +125,7 @@ function ContactItem({ icon, content }) {
         {icon}
       </div>
 
-      <p className="text-sm leading-relaxed text-gray-300">{content}</p>
+      <p className="text-sm leading-relaxed text-gray-600">{content}</p>
     </div>
   );
 }
