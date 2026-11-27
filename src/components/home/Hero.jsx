@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { ArrowRight } from "phosphor-react";
 
 export default function Hero() {
   return (
@@ -9,9 +10,9 @@ export default function Hero() {
       <div className="relative z-10 mx-auto grid w-full max-w-[1100px] items-center gap-16 lg:grid-cols-2 ">
         <div className="max-w-[580px]">
           <h1 className="heading text-balance text-[38px] leading-[1.05] sm:text-[46px] lg:text-[54px]">
-            Investing in India’s Growth Story.
+            Investing in India’s Growth Story
             <span className="mt-4 block text-[19px] font-medium leading-[1.35] text-[#1EA64B] lg:text-[22px]">
-              Focus on bottom-up Research and Sector Agnostic Portfolio
+              Focus on bottom-up research and sector agnostic portfolio
               approach
             </span>
           </h1>
@@ -21,45 +22,43 @@ export default function Hero() {
           <p className="body-text mt-5 text-[16px] leading-relaxed text-gray-600 sm:text-justify">
             Valuewise Investment Managers LLP is a boutique investment manager focusing on
             combining disciplined research, deep market expertise and prudent
-            risk management to create long-term wealth.{" "}
+            risk management to create long-term wealth{" "}
           </p>
 
-           <div className="mt-6">
-            <div className="inline-flex max-w-full items-center rounded-lg border border-[#1EA64B]/40 bg-[#1EA64B]/10 px-4 py-2">
-              <p className="text-sm leading-relaxed text-[#15803D]">
-                Investment Manager to Value Wise Investment Trust, a
-                <span className="font-medium text-[#0f1f1c]">
-                  {" "}
-                  SEBI-registered Category III AIF
-                </span>
-              </p>
-            </div>
-          </div>
+    
 
           <div className="mt-8 flex flex-wrap gap-4">
             <Link
               href="/offering"
-              className="rounded-xl bg-[#1EA64B] px-6 py-3 font-medium focus:outline-none focus:ring-2 focus:ring-[#1EA64B] focus:ring-offset-2 focus:ring-offset-white"
+              className="btn-primary inline-flex items-center gap-2 rounded-xl px-6 py-3 font-medium"
             >
               Explore our approach
+              <ArrowRight
+                size={18}
+                weight="bold"
+                aria-hidden="true"
+                className="btn-arrow"
+              />
             </Link>
 
             <Link
               href="/contact"
-              className="rounded-xl border border-[#0f1f1c]/30 px-6 py-3 focus:outline-none focus:ring-2 focus:ring-[#1EA64B] focus:ring-offset-2 focus:ring-offset-white"
+              className="btn-secondary rounded-xl px-6 py-3 font-medium"
             >
               Get in Touch
             </Link>
           </div>
         </div>
 
-        <div className="relative mx-auto hidden aspect-[5/3] w-full max-w-[440px] sm:flex items-center justify-center overflow-hidden">
+        <div className="mx-auto hidden w-full max-w-[483px] sm:flex items-center justify-center">
           <Image
             src="/home/w.png"
             alt="Abstract investment-themed illustration for ValueWise"
-            fill
-            sizes="(max-width: 1280px) 40vw, 440px"
-            className="relative z-10 object-cover"
+            width={483}
+            height={278}
+            sizes="(max-width: 1280px) 40vw, 483px"
+            className="h-auto w-full object-contain"
+            unoptimized
             priority
           />
         </div>

@@ -17,7 +17,6 @@ export default function page() {
       <Navbar />
       <main id="main-content">
         <section className="relative overflow-hidden bg-[#FAF6EA] px-6 pb-24 pt-28">
-          <div className="absolute left-1/2 top-0 h-[600px] w-[600px] -translate-x-1/2 rounded-full bg-[#1EA64B]/10 blur-[160px]"></div>
 
           <div className="relative z-10 mx-auto max-w-[1100px]">
             <div className="mb-14">
@@ -28,7 +27,7 @@ export default function page() {
               <p className="text-sm leading-relaxed text-gray-600">
                 We'd love to hear from you. Get in touch with our team for any
                 inquiries about our investment strategies, fund information, or
-                partnership opportunities.
+                partnership opportunities
               </p>
             </div>
 
@@ -84,12 +83,12 @@ export default function page() {
                   }
                 />
 
-                <div className="rounded-xl border border-[#1EA64B]/20 bg-[#1EA64B]/10 p-5 text-sm text-gray-600">
+                <div className="rounded-xl border border-[#1EA64B]/20 box-beige p-5 text-sm text-gray-600">
                   <p className="mb-2 text-[#0f1f1c] font-medium">
                     Investment Inquiries
                   </p>
                   For detailed information about our fund, investment process,
-                  or to schedule a meeting, please use the contact form.
+                  or to schedule a meeting, please use the contact form
                 </div>
 
                 <div className="mt-12 overflow-hidden rounded-2xl border border-[#1EA64B]/20">

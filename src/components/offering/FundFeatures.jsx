@@ -65,7 +65,7 @@ export default function FundFeatures() {
           </h2>
         </div>
 
-        <div className="overflow-hidden rounded-3xl border border-[#1EA64B]/15 bg-white shadow-[0_15px_40px_rgba(0,0,0,0.06)]">
+        <div className="overflow-hidden rounded-3xl border border-[#1EA64B]/15 box-beige shadow-[0_15px_40px_rgba(0,0,0,0.06)]">
           <div className="grid lg:grid-cols-2">
             {/* LEFT */}
             <div className="border-b lg:border-b-0 lg:border-r border-[#E8ECEA] p-8">
@@ -84,17 +84,17 @@ export default function FundFeatures() {
                 A SEBI registered Category III Alternative Investment Fund
                 Scheme aiming to generate superior risk-adjusted returns over
                 the medium to long term by identifying alpha generating
-                businesses.
+                businesses
               </p>
 
               {/* Fund Objective */}
-              <div className="mt-8 rounded-2xl border border-[#E8ECEA] bg-white p-5">
+              <div className="mt-8 rounded-2xl border border-[#E8ECEA] box-beige p-5">
                 <h4 className="font-semibold text-[#0f1f1c]">Fund Objective</h4>
 
                 <p className="mt-2 text-sm leading-relaxed text-gray-600">
                   Generate long-term capital appreciation through a disciplined,
                   research-driven investment approach focused on identifying
-                  high-quality businesses.
+                  high-quality businesses
                 </p>
               </div>
 
@@ -102,7 +102,7 @@ export default function FundFeatures() {
               <div className="mt-6 grid grid-cols-2 gap-3">
                 
 
-                <div className="rounded-xl border border-[#E8ECEA] bg-white p-4">
+                <div className="rounded-xl border border-[#E8ECEA] box-beige p-4">
                   <p className="text-xs text-gray-500">Benchmark</p>
 
                   <p className="mt-1 text-sm font-semibold text-[#0f1f1c]">
@@ -110,7 +110,7 @@ export default function FundFeatures() {
                   </p>
                 </div>
 
-                <div className="rounded-xl border border-[#E8ECEA] bg-white p-4">
+                <div className="rounded-xl border border-[#E8ECEA] box-beige p-4">
                   <p className="text-xs text-gray-500">Inception Date</p>
 
                   <p className="mt-1 text-sm font-semibold text-[#0f1f1c]">
@@ -138,7 +138,7 @@ export default function FundFeatures() {
                       whileInView={{ opacity: 1, y: 0 }}
                       viewport={{ once: true, amount: 0.3 }}
                       transition={{ duration: 0.5, delay: index * 0.1 }}
-                      className="rounded-xl border border-[#E8ECEA] bg-white p-4 transition duration-300 hover:-translate-y-1"
+                      className="rounded-xl border border-[#E8ECEA] box-beige p-4 transition duration-300 hover:-translate-y-1"
                     >
 
 
@@ -166,7 +166,7 @@ export default function FundFeatures() {
                       whileInView={{ opacity: 1, y: 0 }}
                       viewport={{ once: true, amount: 0.3 }}
                       transition={{ duration: 0.5, delay: index * 0.1 }}
-                      className="rounded-xl border border-[#E8ECEA] bg-white p-4 transition duration-300 hover:-translate-y-1"
+                      className="rounded-xl border border-[#E8ECEA] box-beige p-4 transition duration-300 hover:-translate-y-1"
                     >
                       <p className="text-sm font-medium leading-relaxed text-[#0f1f1c]">
                         {item.value}
@@ -180,7 +180,7 @@ export default function FundFeatures() {
         </div>
 
         <p className="mt-5 text-sm text-gray-500">
-          Please refer to the Private Placement Memorandum (PPM) for further details.
+          Please refer to the Private Placement Memorandum (PPM) for further details
         </p>
       </div>
     </section>

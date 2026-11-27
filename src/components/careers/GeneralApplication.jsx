@@ -91,11 +91,6 @@ export default function GeneralApplication() {
       id="general-application"
       className="relative overflow-hidden bg-[#FAF6EA] px-6 py-20"
     >
-      {/* Glow */}
-      <div
-        className="absolute left-1/2 top-0 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-[#1EA64B]/10 blur-[140px]"
-        aria-hidden="true"
-      />
 
       <div className="relative z-10 mx-auto max-w-[900px]">
         {/* Heading */}
@@ -106,12 +101,12 @@ export default function GeneralApplication() {
 
           <p className="mt-3 text-sm text-gray-600">
             Don’t see the right role? Share your details below, and we'll reach
-            out when a suitable opportunity arises.
+            out when a suitable opportunity arises
           </p>
         </div>
 
         {/* Form Card */}
-        <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-white to-[#FAF6EA] p-8 md:p-10">
+        <div className="rounded-2xl border border-[#1EA64B]/20 box-beige p-8 md:p-10">
           <form
             onSubmit={handleSubmit}
             className="space-y-6"
@@ -178,7 +173,7 @@ export default function GeneralApplication() {
                 className="w-full cursor-pointer rounded-lg border border-black/10 bg-transparent px-4 py-3 text-sm text-gray-600 file:mr-4 file:cursor-pointer file:rounded-md file:border-0 file:bg-[#1EA64B]/10 file:px-4 file:py-2 file:text-sm file:font-medium file:text-[#1EA64B] hover:file:bg-[#1EA64B]/20 focus:border-[#1EA64B] focus:outline-none focus:ring-1 focus:ring-[#1EA64B]"
               />
 
-              <p className="mt-2 text-xs text-gray-500">PDF only, up to 5MB.</p>
+              <p className="mt-2 text-xs text-gray-500">PDF only, up to 5MB</p>
             </div>
 
             <div>
@@ -201,7 +196,7 @@ export default function GeneralApplication() {
             <button
               type="submit"
               disabled={loading}
-              className="mt-4 w-full cursor-pointer rounded-lg bg-[#1EA64B] py-3 text-sm font-medium transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60"
+              className="btn-primary mt-4 w-full cursor-pointer rounded-lg py-3 text-sm font-medium disabled:cursor-not-allowed disabled:opacity-60"
             >
               {loading ? "Submitting..." : "Submit Application"}
             </button>

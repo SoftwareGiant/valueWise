@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function LeadershipHero() {
   return (
-    <div className="overflow-hidden rounded-[32px] border border-[#1EA64B]/20 bg-gradient-to-br from-[#FAF6EA] to-[#FAF6EA]">
+    <div className="overflow-hidden rounded-[32px] border border-[#1EA64B]/20 box-beige">
       <div className="flex flex-col-reverse sm:grid  lg:grid-cols-[1fr_360px]">
         {/* CONTENT */}
         <div className="p-8 md:p-10">
@@ -35,14 +35,14 @@ export default function LeadershipHero() {
               experience in the Indian capital markets, with immense expertise
               in equity research and active fund management. His educational
               qualification includes Chartered Accountant (CA), Cost and
-              Management Accounting (CMA), and an MBA.{" "}
+              Management Accounting (CMA), and an MBA{" "}
             </p>
 
             <p>
               Mr. Kedia has worked in esteemed Mutual Funds and PMS houses
               during his career. He was associated with ASK Investment Managers,
               Mirae Mutual Fund, Principal Mutual Fund, and Sundaram Mutual
-              Fund, which was his last assignment.
+              Fund, which was his last assignment
             </p>
 
             <p>
@@ -51,13 +51,13 @@ export default function LeadershipHero() {
               across the cap curve. At Sundaram Mutual Fund, he has managed
               various schemes such as Large Cap Fund, Focused Fund, and Flexi
               Cap Fund, ELSS Tax Saver Fund, and Equity Savings Fund. He has
-              managed over $1 billion in Assets Under Management (AUM).
+              managed over $1 billion in Assets Under Management (AUM)
             </p>
 
             <p>
               At Sundaram Mutual Fund, he managed Large Cap Fund, Focused Fund,
               Flexi Cap Fund, ELSS Tax Saver Fund, and Equity Savings Fund with
-              over $1 billion in Assets Under Management.
+              over $1 billion in Assets Under Management
             </p>
           </div>
         </div>

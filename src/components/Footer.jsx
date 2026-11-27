@@ -66,11 +66,6 @@ export default function Footer() {
 
   return (
     <footer className="relative overflow-hidden border-t border-[#1EA64B]/10 bg-[#FAF6EA] px-6 pt-16 pb-8 text-gray-600">
-      {/* 🔥 BACKGROUND GLOW */}
-      <div
-        className="absolute left-1/2 top-0 -translate-x-1/2 w-[500px] h-[500px] bg-[#1EA64B]/10 blur-[140px] rounded-full"
-        aria-hidden="true"
-      ></div>
 
       <div className="relative z-10 mx-auto max-w-[1200px]">
         {/* ================= TOP: IDENTITY + QUICK LINKS ================= */}
@@ -205,12 +200,12 @@ export default function Footer() {
         <div className="mt-8 text-xs leading-relaxed text-gray-500">
           Investments in securities markets are subject to market risks. Please
           read all related documents carefully before investing. Past
-          performance may not be indicative of future results.
+          performance may not be indicative of future results
         </div>
 
         {/* ================= BOTTOM ================= */}
         <div className="mt-6 flex flex-col items-center justify-between gap-5 border-t border-black/10 pt-6 text-xs text-gray-500 md:flex-row">
-          <p>© 2026 Valuewise Investment Managers LLP. All rights reserved.</p>
+          <p>© 2026 Valuewise Investment Managers LLP. All rights reserved</p>
 
           {/* LEGAL */}
           <nav

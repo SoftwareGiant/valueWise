@@ -85,13 +85,9 @@ export default function Navbar() {
           <div className="hidden md:flex">
             <Link
               href="/contact"
-              className="group relative overflow-hidden rounded-lg bg-[#1EA64B] px-6 py-2.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:ring-[#1EA64B]"
+              className="btn-primary inline-flex items-center gap-2 rounded-lg px-6 py-2.5 text-sm font-medium"
             >
-              <span
-                aria-hidden="true"
-                className="absolute inset-0 bg-[#1EA64B] opacity-40 blur-md transition group-hover:opacity-70"
-              ></span>
-              <span className="relative z-10">Invest Now</span>
+              Invest Now
             </Link>
           </div>
 
@@ -172,7 +168,7 @@ export default function Navbar() {
 
               <Link
                 href="/contact"
-                className="mt-10 rounded-lg bg-[#1EA64B] py-3 text-center text-sm font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:ring-[#1EA64B]"
+                className="btn-primary mt-10 inline-flex items-center justify-center gap-2 rounded-lg py-3 text-sm font-medium"
               >
                 Invest Now
               </Link>

@@ -8,18 +8,14 @@ export default function WhyChoose() {
     <section className="bg-white px-6 pt-24 pb-24 sm:pt-24 sm:pb-28">
       <div className="max-w-[1100px] sm:mx-auto sm:text-center">
         {/* SMALL TITLE */}
-        
 
         {/* MAIN HEADING */}
-        <h2 className="heading text-left text-[42px] font-semibold text-[#1c1c1c] sm:text-center md:text-[56px]">
-          Investment Philosophy
+        <h2 className="heading text-left text-[38px] leading-[1.1] text-[#0f1f1c] sm:text-center md:text-[56px]">
+          Investment <span className="text-[#1EA64B]">Philosophy</span>
         </h2>
 
         {/* underline */}
-        <div
-          className="w-12 h-[3px] bg-[#1EA64B] sm:mx-auto mt-4 rounded"
-          aria-hidden="true"
-        ></div>
+        <div className="w-12 h-[3px] bg-[#1EA64B] sm:mx-auto mt-4 rounded" aria-hidden="true"></div>
 
         {/* CARDS */}
         <div className="grid md:grid-cols-3 gap-6 mt-10">
@@ -29,25 +25,15 @@ export default function WhyChoose() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0 }}
-            className="bg-[#FAF6EA] border rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="box-white border rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
-              <ChartLineUp
-                size={26}
-                weight="duotone"
-                className="text-[#1EA64B]"
-                aria-hidden="true"
-              />
+              <ChartLineUp size={26} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />
             </div>
 
-            <h3 className="heading  text-lg font-semibold text-[#1EA64B]">
-              Return on Capital
-            </h3>
+            <h3 className="heading  text-lg font-semibold text-[#1EA64B]">Return on Capital</h3>
 
-            <p className="mt-3 text-sm text-gray-600 leading-relaxed">
-              We aim to generate sustained compounding returns over the medium
-              to long term
-            </p>
+            <p className="mt-3 text-sm text-gray-600 leading-relaxed">We aim to generate sustained compounding returns over the medium to long term</p>
             {/* 
             <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1 group">
               Learn More →
@@ -60,25 +46,15 @@ export default function WhyChoose() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="bg-[#FAF6EA] border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="box-white border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
-              <Trophy
-                size={26}
-                weight="duotone"
-                className="text-[#1EA64B]"
-                aria-hidden="true"
-              />
+              <Trophy size={26} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />
             </div>
 
-            <h3 className="heading  text-lg font-semibold text-[#1EA64B]">
-              Outperformance
-            </h3>
+            <h3 className="heading  text-lg font-semibold text-[#1EA64B]">Outperformance</h3>
 
-            <p className="mt-3 text-sm text-gray-600 leading-relaxed">
-              We strive to outperform the benchmark over the medium to long
-              term, especially during market drawdowns
-            </p>
+            <p className="mt-3 text-sm text-gray-600 leading-relaxed">We strive to outperform the benchmark over the medium to long term, especially during market drawdowns</p>
             {/* 
             <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1">
               Learn More →
@@ -91,25 +67,15 @@ export default function WhyChoose() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="bg-[#FAF6EA] border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="box-white border  rounded-2xl p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
-              <Scales
-                size={26}
-                weight="duotone"
-                className="text-[#1EA64B]"
-                aria-hidden="true"
-              />
+              <Scales size={26} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />
             </div>
 
-            <h3 className="heading text-lg font-semibold text-[#1EA64B]">
-              Balancing Risk and Reward
-            </h3>
+            <h3 className="heading text-lg font-semibold text-[#1EA64B]">Balancing Risk and Reward</h3>
 
-            <p className="body-text mt-3 text-sm text-gray-600 leading-relaxed">
-              Investment ideas are evaluated from a risk-reward viewpoint, and
-              the portfolio is managed based on internal risk guardrails
-            </p>
+            <p className="body-text mt-3 text-sm text-gray-600 leading-relaxed">Investment ideas are evaluated from a risk-reward viewpoint, supported by internal risk guardrails</p>
 
             {/* <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1">
               Learn More →

@@ -13,21 +13,21 @@ const philosophy = [
     number: "01",
     title: "Long-Term Wealth Creation",
     description:
-      "We focus on owning businesses capable of generating durable value and sustained wealth creation across market cycles.",
+      "We focus on owning businesses capable of generating durable value and sustained wealth creation across market cycles",
   },
   {
     icon: Target,
     number: "02",
     title: "Relative Outperformance",
     description:
-      "We strive to outperform the benchmark over medium to long term, especially during market drawdowns and generate superior outcomes through differentiated ideas and disciplined execution.",
+      "We strive to outperform the benchmark over medium to long term, especially during market drawdowns and generate superior outcomes through differentiated ideas and disciplined execution",
   },
   {
     icon: ShieldCheck,
     number: "03",
     title: "Disciplined Risk Management",
     description:
-      "We evaluate all investment opportunities through a balanced risk-reward lens supported by internal risk guardrails.",
+      "We evaluate all investment opportunities through a balanced risk-reward lens supported by internal risk guardrails",
   },
 ];
 
@@ -56,7 +56,7 @@ export default function InvestmentPhilosophy() {
         <p className="mt-6 text-gray-600 text-[15px] leading-relaxed max-w-none">
           Our philosophy is built around disciplined investing, long-term
           thinking, and consistent risk management aimed at delivering
-          sustainable wealth creation for investors.
+          sustainable wealth creation for investors
         </p>
 
         {/* ================= CARDS ================= */}

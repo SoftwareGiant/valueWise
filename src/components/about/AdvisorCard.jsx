@@ -17,7 +17,7 @@ export default function AdvisorCard({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.3 }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
-      className="overflow-hidden rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-br from-[#FAF6EA] to-[#FAF6EA] transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+      className="overflow-hidden rounded-3xl border border-[#1EA64B]/20 box-beige transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
     >
 
       <div className="grid md:grid-cols-[240px_1fr]">

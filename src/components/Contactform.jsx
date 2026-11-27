@@ -49,7 +49,7 @@ const Contactform = () => {
   };
 
   return (
-    <div className="rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-white to-[#FAF6EA] p-8">
+    <div className="rounded-2xl border border-[#1EA64B]/20 box-beige p-8">
         <h2 className="mb-6 text-xl font-semibold text-[#0f1f1c]">
          Contact Form
         </h2>
@@ -156,14 +156,14 @@ const Contactform = () => {
         <button
           type="submit"
           disabled={loading}
-          className="w-full cursor-pointer rounded-lg bg-[#1EA64B] py-3 text-sm font-medium transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60"
+          className="btn-primary w-full cursor-pointer rounded-lg py-3 text-sm font-medium disabled:cursor-not-allowed disabled:opacity-60"
         >
           {loading ? "Sending..." : "Send Message"}
         </button>
 
           <p className="text-xs text-gray-600">
             By submitting this form, you agree to our privacy policy and consent
-            to be contacted by Valuewise Investment Managers LLP.
+            to be contacted by Valuewise Investment Managers LLP
           </p>
         </form>
     </div>

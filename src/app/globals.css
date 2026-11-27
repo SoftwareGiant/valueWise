@@ -22,6 +22,63 @@ body {
   font-family: var(--font-body);
 }
 
+/* Section backgrounds alternate solid beige (#FAF6EA) and solid white.
+   Boxes take a gradient matching the section they sit on. */
+@utility box-beige {
+  background-image: linear-gradient(135deg, #fffdf6 0%, #f3ead2 100%);
+}
+
+@utility box-white {
+  background-image: linear-gradient(135deg, #ffffff 0%, #eef2ef 100%);
+}
+
+/* Buttons: white text on green; on hover the green darkens, the button
+   lifts and an optional .btn-arrow icon slides right. */
+@utility btn-primary {
+  background-color: #1ea64b;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(30, 166, 75, 0.25);
+  transition: background-color 300ms, box-shadow 300ms, transform 300ms;
+
+  &:hover:not(:disabled) {
+    background-color: #15803d;
+    box-shadow: 0 12px 28px rgba(30, 166, 75, 0.4);
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #1ea64b;
+    outline-offset: 3px;
+  }
+
+  & .btn-arrow {
+    transition: transform 300ms;
+  }
+
+  &:hover:not(:disabled) .btn-arrow {
+    transform: translateX(4px);
+  }
+}
+
+@utility btn-secondary {
+  border: 1px solid rgba(15, 31, 28, 0.3);
+  color: #0f1f1c;
+  transition: background-color 300ms, border-color 300ms, color 300ms,
+    transform 300ms;
+
+  &:hover {
+    border-color: #1ea64b;
+    background-color: rgba(30, 166, 75, 0.1);
+    color: #15803d;
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #1ea64b;
+    outline-offset: 3px;
+  }
+}
+
 @keyframes partners-marquee {
   from {
     transform: translateX(0);

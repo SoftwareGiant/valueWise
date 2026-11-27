@@ -13,33 +13,31 @@ const steps = [
     icon: MagnifyingGlass,
     title: "Research",
     description:
-      "Comprehensive fundamental research to identify businesses with durable competitive advantages.",
+      "Comprehensive fundamental research to identify businesses with durable competitive advantages",
   },
   {
     icon: Funnel,
     title: "Selection",
     description:
-      "Evaluating management quality, growth potential, capital efficiency, and valuation.",
+      "Evaluating management quality, growth potential, capital efficiency, and valuation",
   },
   {
     icon: Stack,
     title: "Portfolio Construction",
     description:
-      "Focused portfolio of high-conviction opportunities across market capitalizations and sectors with a small tail for tactical bets.",
+      "Focused portfolio of high-conviction opportunities across market capitalizations and sectors with a small tail for tactical bets",
   },
   {
     icon: ShieldCheck,
     title: "Risk Management",
     description:
-      "Portfolio construction governed by disciplined internal risk guardrails and active monitoring.",
+      "Portfolio construction governed by disciplined internal risk guardrails and active monitoring",
   },
 ];
 
 export default function InvestmentApproach() {
   return (
     <section className="relative overflow-hidden bg-white py-24 px-6">
-      {/* Glow */}
-      <div className="absolute left-1/2 top-0 h-[700px] w-[700px] -translate-x-1/2 rounded-full bg-[#1EA64B]/10 blur-[180px]" />
 
       <div className="relative z-10 mx-auto max-w-[1100px]">
         {/* Heading */}
@@ -54,7 +52,7 @@ export default function InvestmentApproach() {
         <p className="mt-6 text-[15px] leading-relaxed text-gray-600">
             Our investment process follows a structured framework aimed at
             identifying quality opportunities while maintaining discipline in
-            portfolio management.
+            portfolio management
           </p>
 
         {/* Desktop Flow */}
@@ -72,7 +70,7 @@ export default function InvestmentApproach() {
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                   className="
                   relative h-full min-h-[320px]
-                  bg-gradient-to-b from-white to-[#FAF6EA]
+                  box-white
                   border border-[#1EA64B]/20
                   transition-all duration-300
                   hover:-translate-y-2
@@ -85,8 +83,6 @@ export default function InvestmentApproach() {
                         : "polygon(0 0, 100% 0, 100% 100%, 0 100%, 8% 50%)",
                   }}
                 >
-                  {/* Glow */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-[#1EA64B]/5 to-transparent opacity-0 transition group-hover:opacity-100" />
 
                   <div className="relative z-10 p-8 text-center flex flex-col items-center h-full">
                     {/* Number */}
@@ -130,7 +126,7 @@ export default function InvestmentApproach() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="relative rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-r from-white to-[#FAF6EA] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/40"
+                className="relative rounded-3xl border border-[#1EA64B]/20 box-white p-6 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/40"
               >
                 <div className="flex items-center gap-4">
                   <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-[#1EA64B]/10 border border-[#1EA64B]/20">

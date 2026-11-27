@@ -1,19 +1,15 @@
 "use client";
 
 import Link from "next/link";
+import { ArrowRight } from "phosphor-react";
 
 export default function FundCTA() {
   return (
     <section className="bg-white px-6 py-20">
       <div className="mx-auto max-w-[1100px]">
 
-        <div className="relative overflow-hidden rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-r from-[#FAF6EA] to-[#FAF6EA] p-8 md:p-12">
+        <div className="relative overflow-hidden rounded-3xl border border-[#1EA64B]/20 box-white p-8 md:p-12">
 
-          {/* Glow */}
-          <div
-            className="absolute -right-16 top-1/2 h-[280px] w-[280px] -translate-y-1/2 rounded-full bg-[#1EA64B]/10 blur-[120px]"
-            aria-hidden="true"
-          />
 
           <div className="relative z-10 flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
 
@@ -26,7 +22,7 @@ export default function FundCTA() {
               </h2>
 
               <p className="mt-5 text-sm leading-relaxed text-gray-600 md:text-[15px]">
-             Reach out to us to receive detailed information on fund features, fees, and investment-related information.
+             Reach out to us to receive detailed information on fund features, fees, and investment-related information
               </p>
             </div>
 
@@ -35,9 +31,10 @@ export default function FundCTA() {
 
               <Link
                 href="/contact"
-                className="rounded-xl bg-[#1EA64B] px-7 py-3.5 text-sm font-medium text-white transition hover:opacity-90"
+                className="btn-primary inline-flex items-center gap-2 rounded-xl px-7 py-3.5 text-sm font-medium"
               >
-                Contact Us →
+                Contact Us
+                <ArrowRight size={16} weight="bold" aria-hidden="true" className="btn-arrow" />
               </Link>
 
               

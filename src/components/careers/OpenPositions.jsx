@@ -2,13 +2,14 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { ArrowRight } from "phosphor-react";
 
 const positions = [
   {
     title: "Equity Research Analyst",
     tags: ["Full-time", "Mumbai / Hybrid", "2-5 years experience"],
     description:
-      "We're seeking a talented equity research analyst to join our investment team. The ideal candidate will have strong analytical skills, experience in fundamental analysis, and a passion for discovering undervalued opportunities in Indian equity markets.",
+      "We're seeking a talented equity research analyst to join our investment team. The ideal candidate will have strong analytical skills, experience in fundamental analysis, and a passion for discovering undervalued opportunities in Indian equity markets",
     responsibilities: [
       "Conduct in-depth fundamental research on companies across sectors",
       "Build financial models and perform valuation analysis",
@@ -20,7 +21,7 @@ const positions = [
     title: "Dealer / Portfolio Operations",
     tags: ["Full-time", "Mumbai", "3-6 years experience"],
     description:
-      "Looking for an experienced dealer to manage trade execution, portfolio operations, and regulatory compliance. Must have strong understanding of equity markets, derivatives, and fund operations.",
+      "Looking for an experienced dealer to manage trade execution, portfolio operations, and regulatory compliance. Must have strong understanding of equity markets, derivatives, and fund operations",
     responsibilities: [
       "Execute equity and derivative trades efficiently",
       "Manage portfolio accounting and reconciliation",
@@ -46,7 +47,7 @@ export default function OpenPositions() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="rounded-2xl border border-[#1EA64B]/10 bg-[#FAF6EA] p-8 shadow-[0_10px_40px_rgba(0,0,0,0.05)] transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+              className="rounded-2xl border border-[#1EA64B]/10 box-white p-8 shadow-[0_10px_40px_rgba(0,0,0,0.05)] transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
             >
               <h3 className="mb-3 text-xl font-semibold text-[#0f1f1c]">
                 {position.title}
@@ -81,9 +82,10 @@ export default function OpenPositions() {
 
               <Link
                 href="#general-application"
-                className="inline-flex rounded-lg bg-[#1EA64B] px-5 py-2.5 text-sm font-medium text-white transition hover:opacity-90"
+                className="btn-primary inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-medium"
               >
                 Apply Now
+                <ArrowRight size={16} weight="bold" aria-hidden="true" className="btn-arrow" />
               </Link>
             </motion.article>
           ))}

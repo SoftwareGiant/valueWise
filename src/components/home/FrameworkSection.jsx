@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import {
   GlobeHemisphereWest,
   TrendUp,
-  Gauge,
+  Diamond,
   UsersThree,
   Calculator,
 } from "phosphor-react";
@@ -14,7 +14,8 @@ const pillars = [
     icon: GlobeHemisphereWest,
     title: "Size of Opportunity",
     description:
-      "A large and expanding opportunity size is paramount for sustained growth",
+      "Large and expanding opportunity size is paramount for sustained growth",
+      
   },
   {
     icon: TrendUp,
@@ -23,7 +24,7 @@ const pillars = [
       "Identify businesses which have the capabilities to deliver superior top-line and bottom-line growth",
   },
   {
-    icon: Gauge,
+    icon: Diamond,
     title: "Quality of Growth",
     description:
       "Superior capital efficiency is the backbone to support higher sustained growth and value creation",
@@ -46,13 +47,11 @@ const FrameworkSection = () => {
   return (
     <section className="relative overflow-hidden bg-[#FAF6EA] py-24 px-6">
 
-      {/* 🔥 BACKGROUND GLOW */}
-      <div className="absolute left-1/2 top-0 -translate-x-1/2 w-[700px] h-[700px] bg-[#1EA64B]/10 blur-[180px] rounded-full"></div>
 
       <div className="relative z-10 mx-auto max-w-[1200px]">
 
         {/* ================= HEADING ================= */}
-        <div className="max-w-[760px]">
+        <div className="max-w-[760px] sm:mx-auto sm:text-center">
 
           <h2 className="heading text-[38px] md:text-[56px] leading-[1.1] text-[#0f1f1c]">
             Framework for{" "}
@@ -65,8 +64,8 @@ const FrameworkSection = () => {
 
         </div>
 
-        <p className="mt-6 text-gray-600 text-[18px] leading-relaxed">
-           Investment decisions are made based on the following key pillars of Investing.
+        <p className="mt-6 text-gray-600 text-[18px] leading-relaxed sm:text-center">
+           Investment decisions are made based on the following key pillars of Investing
           </p>
 
         {/* ================= CARDS ================= */}
@@ -83,11 +82,9 @@ const FrameworkSection = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.3 }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className="group relative overflow-hidden rounded-3xl border border-black/10 bg-white/5 p-7 lg:p-5 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+                  className="group relative overflow-hidden rounded-3xl border border-black/10 box-beige p-7 lg:p-5 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
                 >
 
-                  {/* glow */}
-                  <div className="absolute -right-10 -top-10 h-[140px] w-[140px] rounded-full bg-[#1EA64B]/10 blur-[80px] transition group-hover:bg-[#1EA64B]/20"></div>
 
                   <div className="relative z-10">
 

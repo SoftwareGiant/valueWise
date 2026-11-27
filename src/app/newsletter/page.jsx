@@ -20,7 +20,6 @@ export default function page() {
       <Navbar />
       <main id="main-content">
         <section className="relative overflow-hidden bg-[#FAF6EA] px-6 pb-24 pt-28">
-          <div className="absolute left-1/2 top-0 h-[600px] w-[600px] -translate-x-1/2 rounded-full bg-[#1EA64B]/10 blur-[160px]"></div>
 
           <div className="relative z-10 mx-auto max-w-[1100px]">
             <div className="mb-14 max-w-[800px]">
@@ -29,12 +28,12 @@ export default function page() {
               </h1>
               <p className="text-sm leading-relaxed text-gray-600">
                 Access monthly factsheets to stay updated on fund performance,
-                portfolio composition, and key metrics.
+                portfolio composition, and key metrics
               </p>
             </div>
 
             <div className="grid gap-8">
-              <div className="max-w-[600px] rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-white to-[#FAF6EA] p-8">
+              <div className="max-w-[600px] rounded-2xl border border-[#1EA64B]/20 box-beige p-8">
                 <div className="mb-4 flex items-center gap-3">
                   <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#1EA64B]/10">
                     <FileText
@@ -48,8 +47,8 @@ export default function page() {
                   </h2>
                 </div>
 
-                <div className="mb-6 rounded-lg border border-[#1EA64B]/20 bg-[#1EA64B]/10 p-4 text-sm text-gray-600">
-                  Click on any month below to request the factsheet via email.
+                <div className="mb-6 rounded-lg border border-[#1EA64B]/20 box-beige p-4 text-sm text-gray-600">
+                  Click on any month below to request the factsheet via email
                 </div>
 
                 <ul className="space-y-3">

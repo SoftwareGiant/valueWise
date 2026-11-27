@@ -10,30 +10,25 @@ const principles = [
     number: "01",
     title: "Client-First",
     description:
-      "Preservation of client interest is our primary objective. Every investment decision is made with the long-term well-being of our investors at its centre.",
+      "Preservation of client interest is our primary objective. Every investment decision is made with the long-term well-being of our investors at its centre",
   },
   {
     number: "02",
     title: "Integrity",
     description:
-      "We ensure honesty, fairness, and transparency at every step — building trust and accountability across all our relationships.",
+      "We ensure honesty, fairness, and transparency at every step — building trust and accountability across all our relationships",
   },
   {
     number: "03",
     title: "Excellence",
     description:
-      "We pursue the highest standards through continuous improvement, intellectual rigor, and unwavering investment discipline.",
+      "We pursue the highest standards through continuous improvement, intellectual rigor, and unwavering investment discipline",
   },
 ];
 
 export default function AboutHero() {
   return (
     <section className="relative overflow-hidden bg-[#FAF6EA] pt-32 pb-24 px-6">
-      {/* 🔥 GLOBAL GLOW */}
-      <div
-        className="absolute left-1/2 top-0 -translate-x-1/2 w-[700px] h-[700px] bg-[#1EA64B]/10 blur-[180px] rounded-full"
-        aria-hidden="true"
-      ></div>
 
       <div className="relative z-10 max-w-[1100px] mx-auto">
         {/* ================= HERO ================= */}
@@ -55,17 +50,12 @@ export default function AboutHero() {
 
             {/* INTRO */}
             <p className="text-gray-600 text-[16px] leading-relaxed max-w-[620px]">
-              We are boutique investment managers with a focus on Indian equity markets. Our objective is to deliver superior risk adjusted returns.
+              We are boutique investment managers with a focus on Indian equity markets. Our objective is to deliver superior risk adjusted returns
             </p>
           </div>
 
           {/* RIGHT IMAGE */}
           <div className="relative">
-            {/* glow */}
-            <div
-              className="absolute -inset-6 bg-[#1EA64B]/10 blur-3xl rounded-[40px]"
-              aria-hidden="true"
-            ></div>
 
             {/* card */}
 
@@ -180,10 +170,6 @@ export default function AboutHero() {
   <div className="relative overflow-hidden rounded-3xl border border-[#1EA64B]/20 bg-gradient-to-r from-[#FAF6EA] to-[#FAF6EA] p-8 md:p-10">
 
     🔥 GLOW
-    <div
-      className="absolute -right-10 top-1/2 -translate-y-1/2 w-[260px] h-[260px] bg-[#1EA64B]/10 blur-[120px] rounded-full"
-      aria-hidden="true"
-    ></div>
 
     <div className="relative z-10">
 

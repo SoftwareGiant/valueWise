@@ -4,32 +4,44 @@ import Image from "next/image";
 
 const partners = [
   {
-    logo: "/servicepartnerlogo/nuvama.jpeg",
+    logo: "/servicepartnerlogo/nuvama-light.png",
+    width: 150,
+    height: 39,
     name: "Nuvama",
     role: "Fund Accounting and Custody",
   },
   {
     logo: "/servicepartnerlogo/gandhi_associates.png",
+    width: 400,
+    height: 83,
     name: "Gandhi & Associates LLP",
     role: "Auditor and Tax Advisor",
   },
   {
     logo: "/servicepartnerlogo/mitcon.jpeg",
+    width: 314,
+    height: 70,
     name: "Mitcon Credentia",
     role: "Trustee",
   },
   {
-    logo: "/servicepartnerlogo/Indorient.jpeg",
+    logo: "/servicepartnerlogo/indorient-light.png",
+    width: 200,
+    height: 103,
     name: "Indorient Financial Services",
     role: "Merchant Banker",
   },
   {
     logo: "/servicepartnerlogo/navigate.png",
+    width: 648,
+    height: 195,
     name: "Navigate AIF",
     role: "Legal Consultant",
   },
   {
-    logo: "/servicepartnerlogo/kfintech.jpeg",
+    logo: "/servicepartnerlogo/kfintech-light.svg",
+    width: 203,
+    height: 41,
     name: "Kfintech",
     role: "Registrar and Transfer Agent",
   },
@@ -41,14 +53,18 @@ function PartnerCard({ partner, hidden }) {
       aria-hidden={hidden || undefined}
       className="flex w-[240px] shrink-0 flex-col items-center text-center"
     >
-      {/* ================= LOGO (alone, no card background) ================= */}
-      <div className="flex h-28 w-full items-center justify-center rounded-2xl bg-white p-4 shadow-[0_0_30px_rgba(0,0,0,0.15)]">
+      {/* ================= LOGO =================
+          No card: the logo sits straight on the section. The wrapper repeats
+          the section beige so mix-blend-multiply can turn the white
+          background baked into the JPEG logos into beige (the marquee's
+          transform isolates blending from the section itself). */}
+      <div className="flex h-28 w-full items-center justify-center bg-[#FAF6EA] px-4">
         <Image
           src={partner.logo}
           alt={partner.name}
-          width={160}
-          height={80}
-          className="h-full w-full object-contain"
+          width={partner.width}
+          height={partner.height}
+          className="h-auto max-h-16 w-auto max-w-full mix-blend-multiply"
         />
       </div>
 
@@ -75,13 +91,11 @@ function PartnerCard({ partner, hidden }) {
 export default function ServicePartners() {
   return (
     <section className="relative overflow-hidden bg-[#FAF6EA] py-24">
-      {/* 🔥 BACKGROUND GLOW */}
-      <div className="absolute left-1/2 top-0 -translate-x-1/2 h-[600px] w-[600px] rounded-full bg-[#1EA64B]/10 blur-[180px]"></div>
 
       {/* ================= HEADING ================= */}
       <div className="relative z-10 mx-auto max-w-[760px] px-6 text-center">
         <h2 className="heading text-[38px] md:text-[56px] leading-[1.1] text-[#0f1f1c]">
-          Our Partners and Associates
+          Our Partners and <span className="text-[#1EA64B]">Associates</span>
         </h2>
 
         <p className="mt-5 text-[15px] leading-relaxed text-gray-600">

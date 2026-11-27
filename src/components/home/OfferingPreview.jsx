@@ -34,8 +34,6 @@ export default function OfferingPreview() {
   return (
     <section className="relative overflow-hidden bg-white py-24 px-6">
 
-      {/* 🔥 GLOW */}
-      <div className="absolute right-0 top-0 h-[400px] w-[400px] rounded-full bg-[#1EA64B]/10 blur-[140px]"></div>
 
       <div className="relative z-10 mx-auto max-w-[1200px]">
 
@@ -53,7 +51,7 @@ export default function OfferingPreview() {
             </h2>
 
             <p className="mt-6 text-gray-600 text-[15px] leading-relaxed max-w-[640px]">
-              A SEBI registered Category III Alternative Investment Fund.
+              A SEBI registered Category III Alternative Investment Fund
             </p>
 
          
@@ -61,20 +59,12 @@ export default function OfferingPreview() {
             {/* CTA */}
             <div className="mt-10">
 
-              <Link href="/offering">
-
-                <button className="relative overflow-hidden rounded-xl bg-[#1EA64B] px-7 py-3 text-sm font-medium text-white group cursor-pointer">
-
-                  {/* glow */}
-                  <span className="absolute inset-0 bg-[#1EA64B] blur-md opacity-40 transition group-hover:opacity-70"></span>
-
-                  <span className="relative z-10 flex items-center gap-2">
-                    Explore Our Offerings
-                    <ArrowRight size={18} />
-                  </span>
-
-                </button>
-
+              <Link
+                href="/offering"
+                className="btn-primary inline-flex items-center gap-2 rounded-xl px-7 py-3 text-sm font-medium"
+              >
+                Explore Our Offerings
+                <ArrowRight size={18} weight="bold" aria-hidden="true" className="btn-arrow" />
               </Link>
 
             </div>
@@ -84,10 +74,8 @@ export default function OfferingPreview() {
           {/* ================= RIGHT CARD ================= */}
           <div className="relative">
 
-            {/* glow */}
-            <div className="absolute -inset-4 rounded-[36px] bg-[#1EA64B]/10 blur-3xl"></div>
 
-            <div className="relative overflow-hidden rounded-[32px] border border-[#1EA64B]/10 bg-[#FAF6EA] p-8 shadow-[0_20px_60px_rgba(0,0,0,0.06)]">
+            <div className="relative overflow-hidden rounded-[32px] border border-[#1EA64B]/10 box-white p-8 shadow-[0_20px_60px_rgba(0,0,0,0.06)]">
 
               {/* top gradient */}
               <div className="absolute top-0 left-0 h-1 w-full bg-gradient-to-r from-[#1EA64B] to-emerald-300"></div>
@@ -104,7 +92,7 @@ export default function OfferingPreview() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 0.5, delay: index * 0.1 }}
-        className="flex items-center gap-4 rounded-2xl border border-[#1EA64B]/10 bg-[#FAF6EA] p-5 transition duration-300 hover:-translate-y-1"
+        className="flex items-center gap-4 rounded-2xl border border-[#1EA64B]/10 box-white p-5 transition duration-300 hover:-translate-y-1"
       >
 
         {/* ICON */}

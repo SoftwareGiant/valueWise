@@ -29,11 +29,9 @@ export default function OurApproach() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0 }}
-            className="relative rounded-2xl border border-[#1EA64B]/20 bg-[#FAF6EA] p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="relative rounded-2xl border border-[#1EA64B]/20 box-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
 
-            {/* Glow */}
-            <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full" aria-hidden="true"></div>
 
             <div className="relative z-10">
 
@@ -70,10 +68,9 @@ export default function OurApproach() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="relative rounded-2xl border border-[#1EA64B]/20 bg-[#FAF6EA] p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="relative rounded-2xl border border-[#1EA64B]/20 box-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
 
-            <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full" aria-hidden="true"></div>
 
             <div className="relative z-10">
 
@@ -110,10 +107,9 @@ export default function OurApproach() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="relative rounded-2xl border border-[#1EA64B]/20 bg-[#FAF6EA] p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="relative rounded-2xl border border-[#1EA64B]/20 box-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
 
-            <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full" aria-hidden="true"></div>
 
             <div className="relative z-10">
 

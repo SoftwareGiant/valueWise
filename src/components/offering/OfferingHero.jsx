@@ -39,8 +39,6 @@ export default function OfferingSection() {
   return (
     <section className="bg-[#FAF6EA] pt-28 pb-24 px-6 relative overflow-hidden">
 
-      {/* 🔥 GLOBAL GLOW */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-[#1EA64B]/10 blur-[160px] rounded-full"></div>
 
       <div className="relative z-10 max-w-[1100px] mx-auto">
 
@@ -59,7 +57,7 @@ export default function OfferingSection() {
           <div className="space-y-5 text-gray-600 text-[15px] leading-relaxed">
 
             <p>
-          Value Wise Undiscovered Fund is the first scheme of Value Wise Investment Trust, a SEBI-registered Category III AIF. This open-ended scheme follows a long–short strategy focused on identifying high-conviction opportunities in Indian equities while seeking superior risk-adjusted returns through disciplined investing, prudent portfolio construction and selective hedging. </p>
+          Value Wise Undiscovered Fund is the first scheme of Value Wise Investment Trust, a SEBI-registered Category III AIF. This open-ended scheme follows a long–short strategy focused on identifying high-conviction opportunities in Indian equities while seeking superior risk-adjusted returns through disciplined investing, prudent portfolio construction and selective hedging </p>
 
             <p>
          We manage the portfolio through an integrated multi-layer approach:  </p>
@@ -81,14 +79,9 @@ export default function OfferingSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-white to-[#FAF6EA] p-6 overflow-hidden group transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+                className="relative rounded-2xl border border-[#1EA64B]/20 box-beige p-6 overflow-hidden group transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
               >
 
-                {/* glow */}
-                <div
-                  className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full opacity-60 group-hover:opacity-100 transition"
-                  aria-hidden="true"
-                ></div>
 
                 <div className="relative z-10">
 
@@ -130,11 +123,10 @@ export default function OfferingSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0 }}
-            className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-white to-[#FAF6EA] p-6 overflow-hidden group transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="relative rounded-2xl border border-[#1EA64B]/20 box-beige p-6 overflow-hidden group transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
 
             glow
-            <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full opacity-60 group-hover:opacity-100 transition"></div>
 
             <div className="relative z-10">
               <h3 className="text-[#0f1f1c] font-semibold mb-3">
@@ -152,10 +144,9 @@ export default function OfferingSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-white to-[#FAF6EA] p-6 overflow-hidden group transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="relative rounded-2xl border border-[#1EA64B]/20 box-beige p-6 overflow-hidden group transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
 
-            <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full opacity-60 group-hover:opacity-100 transition"></div>
 
             <div className="relative z-10">
               <h3 className="text-[#0f1f1c] font-semibold mb-3">
@@ -173,10 +164,9 @@ export default function OfferingSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="relative rounded-2xl border border-[#1EA64B]/20 bg-gradient-to-br from-white to-[#FAF6EA] p-6 overflow-hidden group transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="relative rounded-2xl border border-[#1EA64B]/20 box-beige p-6 overflow-hidden group transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
 
-            <div className="absolute -top-10 -right-10 w-[200px] h-[200px] bg-[#1EA64B]/20 blur-[100px] rounded-full opacity-60 group-hover:opacity-100 transition"></div>
 
             <div className="relative z-10">
               <h3 className="text-[#0f1f1c] font-semibold mb-3">
