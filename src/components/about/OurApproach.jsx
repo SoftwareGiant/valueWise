@@ -5,7 +5,7 @@ import { MagnifyingGlass, Target, ShieldCheck } from "phosphor-react";
 
 export default function OurApproach() {
   return (
-    <section className="relative bg-white py-20 px-6">
+    <section className="relative bg-[#FAF6EA] py-20 px-6">
 
       <div className="max-w-[1100px] mx-auto">
 
@@ -29,7 +29,7 @@ export default function OurApproach() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0 }}
-            className="relative rounded-2xl border border-[#1EA64B]/20 box-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="relative rounded-2xl border border-[#1EA64B]/20 box-beige p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
 
 
@@ -68,7 +68,7 @@ export default function OurApproach() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="relative rounded-2xl border border-[#1EA64B]/20 box-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="relative rounded-2xl border border-[#1EA64B]/20 box-beige p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
 
 
@@ -107,7 +107,7 @@ export default function OurApproach() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="relative rounded-2xl border border-[#1EA64B]/20 box-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="relative rounded-2xl border border-[#1EA64B]/20 box-beige p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
 
 

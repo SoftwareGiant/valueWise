@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function LeadershipHero() {
   return (
-    <div className="overflow-hidden rounded-[32px] border border-[#1EA64B]/20 box-beige">
+    <div className="overflow-hidden rounded-[32px] border border-[#1EA64B]/20 box-white">
       <div className="flex flex-col-reverse sm:grid  lg:grid-cols-[1fr_360px]">
         {/* CONTENT */}
         <div className="p-8 md:p-10">
@@ -65,11 +65,11 @@ export default function LeadershipHero() {
         {/* IMAGE */}
         <div className="relative min-h-[500px]">
           <Image
-            src="/about/sudhir.jpg"
+            src="/about/sudhir-new.png"
             alt="Sudhir Kedia"
             fill
             sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 500px"
-            className="object-contain xl:object-cover"
+            className="object-cover object-top"
           />
         </div>
       </div>

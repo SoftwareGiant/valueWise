@@ -3,7 +3,7 @@ import StrategicAdvisors from "./StrategicAdvisors.jsx";
 
 export default function LeadershipSection() {
   return (
-    <section className="bg-[#FAF6EA] py-24 px-6 overflow-hidden">
+    <section className="bg-white py-24 px-6 overflow-hidden">
       <div className="max-w-[1200px] mx-auto">
         <div className="mb-16">
          

@@ -4,9 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import {
-  EnvelopeSimple,
   LinkedinLogo,
-  Phone,
   YoutubeLogo,
 } from "phosphor-react";
 
@@ -71,7 +69,7 @@ export default function Footer() {
         {/* ================= TOP: IDENTITY + QUICK LINKS ================= */}
         <div className="grid gap-12 md:grid-cols-[1.5fr_1fr]">
           {/* ----- LOGO + ADDRESS ----- */}
-          <div className="flex flex-col gap-7 sm:flex-row sm:gap-10">
+          <div className="flex flex-col gap-7 sm:flex-row sm:items-center sm:gap-10">
             <Link
               href="/"
               aria-label="Go to the ValueWise home page"
@@ -86,7 +84,7 @@ export default function Footer() {
             </Link>
 
             <div>
-              <h2 className="heading text-[20px] font-semibold leading-snug text-[#1EA64B] md:text-[22px]">
+              <h2 className="heading text-[20px] leading-snug text-[#1EA64B] md:text-[22px]">
                 {entity.name}
               </h2>
 
@@ -98,17 +96,12 @@ export default function Footer() {
 
               <div className="mt-4 space-y-2 text-sm">
                 {entity.phone && (
-                  <p className="flex items-center gap-2 text-gray-600">
-                    <Phone
-                      size={16}
-                      className="flex-shrink-0"
-                      aria-hidden="true"
-                    />
+                  <p className="text-gray-600">
                     <span>
                       Tel:{" "}
                       <a
                         href={`tel:${entity.phone.replace(/\s/g, "")}`}
-                        className="rounded-sm text-gray-600 underline underline-offset-4 transition hover:text-[#0f1f1c] focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
+                        className="rounded-sm text-gray-600 transition hover:text-[#1EA64B] focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
                       >
                         {entity.phone}
                       </a>
@@ -116,17 +109,12 @@ export default function Footer() {
                   </p>
                 )}
 
-                <p className="flex items-center gap-2 text-gray-600">
-                  <EnvelopeSimple
-                    size={16}
-                    className="flex-shrink-0"
-                    aria-hidden="true"
-                  />
+                <p className="text-gray-600">
                   <span className="break-all">
                     Email:{" "}
                     <a
                       href={`mailto:${entity.email}`}
-                      className="rounded-sm text-gray-600 underline underline-offset-4 transition hover:text-[#0f1f1c] focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
+                      className="rounded-sm text-gray-600 transition hover:text-[#1EA64B] focus:outline-none focus:ring-2 focus:ring-[#1EA64B]"
                     >
                       {entity.email}
                     </a>
@@ -137,7 +125,7 @@ export default function Footer() {
           </div>
 
           {/* ----- QUICK LINKS ----- */}
-          <div>
+          <div className="md:pl-12 lg:pl-20">
             <h2 className="mb-5 text-lg font-medium text-[#0f1f1c]">Quick Links</h2>
 
             <ul className="space-y-3 text-sm">

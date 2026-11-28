@@ -38,8 +38,8 @@ export default function AboutHero() {
             <h1 className="heading text-balance text-[36px] leading-[1.05] text-[#0f1f1c] sm:text-[44px] md:text-[52px]">
               Long-Term Wealth Creation
               <span className="mt-4 block text-[18px] font-medium leading-[1.35] text-[#1EA64B] md:text-[21px]">
-                Through Bottom Up Equity Research and Focused Portfolio
-                Approach
+                Through bottom-up equity research and focused portfolio
+                approach
               </span>
             </h1>
 
@@ -56,18 +56,15 @@ export default function AboutHero() {
 
           {/* RIGHT IMAGE */}
           <div className="relative">
-
-            {/* card */}
-
-
-              <Image
-                src="/about/hero.png"
-                alt="Abstract office representation of ValueWise Advisory"
-                width={700}
-                height={500}
-                className="rounded-[24px] object-cover"
-              />
-            
+            <Image
+              src="/about/hero-light.png"
+              alt="Bronze bull figurine, compass on a stack of books, and a magnifying glass over financial charts on a sunlit desk"
+              width={1536}
+              height={1024}
+              sizes="(max-width: 1024px) 100vw, 540px"
+              className="h-auto w-full rounded-[24px] object-cover"
+              priority
+            />
           </div>
         </div>
 

@@ -97,7 +97,7 @@ export default function InvestmentApproach() {
                     </div>
 
                     {/* Title */}
-                    <h3 className="mt-6 text-xl font-semibold text-[#0f1f1c]">
+                    <h3 className="mt-6 flex min-h-[3.5rem] items-center justify-center text-xl font-semibold leading-7 text-[#0f1f1c]">
                       {step.title}
                     </h3>
 
