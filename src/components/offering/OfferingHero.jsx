@@ -1,11 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { MagnifyingGlass, ShieldCheck, Target } from "phosphor-react";
 
 const approaches = [
   {
-    icon: MagnifyingGlass,
     title: "Fundamental Approach",
     points: [
       "Bottom-up stock selection driven by in-depth research",
@@ -14,7 +12,6 @@ const approaches = [
     ],
   },
   {
-    icon: Target,
     title: "Tactical Approach",
     points: [
       "Capture short-term market dislocations",
@@ -24,7 +21,6 @@ const approaches = [
   },
   /* hidden
   {
-    icon: ShieldCheck,
     title: "Derivative and Hedging Approach",
     points: [
       "Used selectively for hedging and protection",
@@ -70,8 +66,6 @@ export default function OfferingSection() {
         <div className="grid gap-6 md:grid-cols-2 mt-16">
 
           {approaches.map((item, index) => {
-            const Icon = item.icon;
-
             return (
               <motion.div
                 key={item.title}
@@ -84,16 +78,6 @@ export default function OfferingSection() {
 
 
                 <div className="relative z-10">
-
-                  {/* ICON */}
-                  <div className="w-10 h-10 flex items-center justify-center rounded-lg bg-[#1EA64B]/10 mb-4">
-                    <Icon
-                      size={20}
-                      weight="duotone"
-                      className="text-[#1EA64B]"
-                      aria-hidden="true"
-                    />
-                  </div>
 
                   <h3 className="text-[#0f1f1c] font-semibold mb-3">
                     {item.title}

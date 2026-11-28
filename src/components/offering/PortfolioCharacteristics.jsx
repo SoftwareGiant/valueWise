@@ -1,35 +1,29 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ChartLineUp, Stack, Target, ListChecks, WaveSine } from "phosphor-react";
 
 const characteristics = [
   {
-    icon: ChartLineUp,
     title: "Flexible Market Cap Exposure",
     description:
       "A flexi-cap portfolio with a strong bias towards mid, small and emerging businesses across sectors where long-term growth potential is significantly under-recognized",
   },
   {
-    icon: Stack,
     title: "Equity Instruments",
     description:
       "Investments are primarily made in listed equities, with selective exposure to unlisted and pre-IPO opportunities where risk-reward is favourable",
   },
   {
-    icon: Target,
     title: "High Conviction Structure",
     description:
       "The portfolio follows a concentrated “comet” approach — higher allocation to best ideas complemented by a diversified tail — enabling meaningful alpha generation",
   },
   {
-    icon: ListChecks,
     title: "Focused Portfolio Size",
     description:
       "Maintains a disciplined portfolio of approximately 30 (±5) carefully selected companies to ensure adequate monitoring and conviction-led allocation",
   },
   {
-    icon: WaveSine,
     title: "Volatility Profile",
     description:
       "Due to higher exposure towards emerging businesses and concentrated positioning, the portfolio may experience relatively higher interim volatility while targeting superior long-term returns",
@@ -52,8 +46,6 @@ export default function PortfolioCharacteristics() {
         {/* CARDS */}
         <div className="grid gap-5 md:grid-cols-2">
           {characteristics.map((item, index) => {
-            const Icon = item.icon;
-
             return (
               <motion.div
                 key={item.title}
@@ -66,8 +58,10 @@ export default function PortfolioCharacteristics() {
                 }`}
               >
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#1EA64B]/10 transition duration-300 group-hover:bg-[#1EA64B]/20">
-                    <Icon size={20} className="text-[#1EA64B]" />
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#1EA64B]/10 transition duration-300 group-hover:bg-[#1EA64B]/20">
+                    <span className="text-sm font-semibold leading-none text-[#1EA64B]">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
                   </div>
 
                   <h3 className="text-lg font-semibold text-[#0f1f1c]">

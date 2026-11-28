@@ -24,7 +24,7 @@ export default function page() {
           <div className="relative z-10 mx-auto max-w-[1100px]">
             <div className="mb-14 max-w-[800px]">
               <h1 className="heading mb-4 text-4xl text-[#0f1f1c] md:text-5xl">
-                <span className="text-[#1EA64B]">Factsheet</span>
+                Factsheet
               </h1>
               <p className="text-sm leading-relaxed text-gray-600">
                 Access monthly factsheets to stay updated on fund performance,

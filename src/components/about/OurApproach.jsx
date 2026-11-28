@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { MagnifyingGlass, Target, ShieldCheck } from "phosphor-react";
+import { ShieldCheck } from "phosphor-react";
 
 export default function OurApproach() {
   return (
@@ -34,10 +34,6 @@ export default function OurApproach() {
 
 
             <div className="relative z-10">
-
-              <div className="w-10 h-10 flex items-center justify-center rounded-lg bg-[#1EA64B]/10 mb-4">
-                <MagnifyingGlass size={20} className="text-[#1EA64B]" aria-hidden="true" />
-              </div>
 
               <h3 className="text-[#0f1f1c] font-semibold mb-3">
                 Fundamental Approach
@@ -73,10 +69,6 @@ export default function OurApproach() {
 
 
             <div className="relative z-10">
-
-              <div className="w-10 h-10 flex items-center justify-center rounded-lg bg-[#1EA64B]/10 mb-4">
-                <Target size={20} className="text-[#1EA64B]" aria-hidden="true" />
-              </div>
 
               <h3 className="text-[#0f1f1c] font-semibold mb-3">
                 Tactical Approach

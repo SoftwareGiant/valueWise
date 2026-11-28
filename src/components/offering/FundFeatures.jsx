@@ -8,7 +8,6 @@ import {
   CurrencyCircleDollar,
   Lock,
   Door,
-  FileText,
 } from "phosphor-react";
 
 export default function FundFeatures() {
@@ -16,12 +15,12 @@ export default function FundFeatures() {
     {
       icon: Stack,
       title: "Fund Category",
-      value: "Category III Alternative Investment Fund",
+      value: "Category III AIF",
     },
     {
       icon: TrendUp,
       title: "Strategy",
-      value: "Long-Short Equity Strategy",
+      value: "Long – Short Equity Strategy",
     },
     {
       icon: ShieldCheck,
@@ -31,7 +30,7 @@ export default function FundFeatures() {
     {
       icon: CurrencyCircleDollar,
       title: "Minimum Investment",
-      value: "₹1 Crore",
+      value: "Minimum Investment of ₹1 Crore (as per SEBI AIF Regulations)",
     },
   ];
 
@@ -39,20 +38,12 @@ export default function FundFeatures() {
     {
       icon: Lock,
       title: "Lock-in Period",
-      value: "1 Year from date of allotment",
+      value: "Lock-in of 1 Year from date of allotment",
     },
     {
       icon: Door,
       title: "Exit Load",
-      value: "Applicable before lock-in completion",
-    },
-    {
-      icon: FileText,
-      title: "Exit Fee",
-      value: "As specified in PPM",
-    },
-    {
-      value: "Monthly post-tax NAV reporting",
+      value: "Exit Load is applicable if redeemed before completion 2nd & 3rd year",
     },
   ];
 
@@ -81,10 +72,10 @@ export default function FundFeatures() {
 
               {/* Description */}
               <p className="mt-4 text-sm leading-relaxed text-gray-600">
-                A SEBI registered Category III Alternative Investment Fund
-                Scheme aiming to generate superior risk-adjusted returns over
-                the medium to long term by identifying alpha generating
-                businesses
+                A Category III AIF Scheme, SEBI-registered, focused on
+                generating superior risk-adjusted returns, over medium to long
+                term, through investments in businesses which can deliver
+                sustained growth and available at a reasonable price
               </p>
 
               {/* Fund Objective */}
@@ -92,9 +83,10 @@ export default function FundFeatures() {
                 <h4 className="font-semibold text-[#0f1f1c]">Fund Objective</h4>
 
                 <p className="mt-2 text-sm leading-relaxed text-gray-600">
-                  Generate long-term capital appreciation through a disciplined,
-                  research-driven investment approach focused on identifying
-                  high-quality businesses
+                  To achieve long-term capital appreciation through a
+                  disciplined, research-driven investment approach focused on
+                  identifying high-quality businesses with sustainable growth
+                  potential
                 </p>
               </div>
 

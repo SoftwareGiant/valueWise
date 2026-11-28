@@ -37,9 +37,9 @@ export default function Careershero() {
       <div className="relative z-10 max-w-[1100px] mx-auto">
 
         {/* ================= HERO ================= */}
-        <div className="max-w-[750px] mb-16">
+        <div className="max-w-[750px] mb-4">
 
-          <h1 className="heading text-[42px] md:text-[64px]  text-[#0f1f1c] mb-5">
+          <h1 className="heading text-[42px] md:text-[64px] text-[#0f1f1c]">
             Join Our <span className="text-[#1EA64B]">Team</span>
           </h1>
 
@@ -53,7 +53,7 @@ export default function Careershero() {
           </p>
 
         {/* ================= WHY JOIN ================= */}
-        <div>
+        <div className="mt-6">
 
           <h2 className="heading text-2xl md:text-3xl text-[#0f1f1c] text-center mb-12">
             What We Offer

@@ -9,7 +9,7 @@ const advisors = [
     title: "Strategic Advisor",
     experience: "40+ Years in Financial Services",
     description:
-      "Sunil Subramaniam is a respected asset management veterans. As Managing Director of Sundaram Mutual Fund, he spearheaded the firm's growth from an AUM of ₹2,256 crore to over ₹80,000 crore. He has served as a member of SEBI's Mutual Fund Advisory Board and has held senior leadership roles at SBI, United India Insurance, American Express, and Bank of America. He has been recognised as one of Asia's Most Promising Business Leaders by the Economic Times for five consecutive years",
+      "Sunil Subramaniam is a respected asset management veteran. As Managing Director of Sundaram Mutual Fund, he spearheaded the firm's growth from an AUM of ₹2,256 crore to over ₹80,000 crore. He has served as a member of SEBI's Mutual Fund Advisory Board and has held senior leadership roles at SBI, United India Insurance, American Express, and Bank of America. He has been recognised as one of Asia's Most Promising Business Leaders by the Economic Times for five consecutive years",
   },
   {
     image: "/about/mamta.jpg",

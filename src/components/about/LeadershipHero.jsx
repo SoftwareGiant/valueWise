@@ -8,7 +8,7 @@ export default function LeadershipHero() {
       <div className="flex flex-col-reverse sm:grid  lg:grid-cols-[1fr_360px]">
         {/* CONTENT */}
         <div className="p-8 md:p-10">
-          <p className="text-[#1EA64B] text-sm tracking-[2px]">CEO and CIO</p>
+          <p className="text-[#1EA64B] text-sm font-bold tracking-[2px]">CEO and CIO</p>
 
           <h3 className="heading mt-2 text-3xl text-[#0f1f1c]">Sudhir Kedia</h3>
 
@@ -52,12 +52,6 @@ export default function LeadershipHero() {
               various schemes such as Large Cap Fund, Focused Fund, and Flexi
               Cap Fund, ELSS Tax Saver Fund, and Equity Savings Fund. He has
               managed over $1 billion in Assets Under Management (AUM)
-            </p>
-
-            <p>
-              At Sundaram Mutual Fund, he managed Large Cap Fund, Focused Fund,
-              Flexi Cap Fund, ELSS Tax Saver Fund, and Equity Savings Fund with
-              over $1 billion in Assets Under Management
             </p>
           </div>
         </div>
