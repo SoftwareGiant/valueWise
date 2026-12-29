@@ -16,6 +16,8 @@ body {
 
 .heading {
   font-family: var(--font-heading);
+  /* Playfair joins "ff"/"fi" into one glyph, which reads as a different font */
+  font-variant-ligatures: no-common-ligatures;
 }
 
 .body-text {
@@ -89,5 +91,5 @@ body {
 }
 
 .animate-partners-marquee {
-  animation: partners-marquee 12s linear infinite;
+  animation: partners-marquee 14s linear infinite;
 }

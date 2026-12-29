@@ -27,54 +27,42 @@ const characteristics = [
     title: "Volatility Profile",
     description:
       "Due to higher exposure towards emerging businesses and concentrated positioning, the portfolio may experience relatively higher interim volatility while targeting superior long-term returns",
-    wide: true,
   },
 ];
 
 export default function PortfolioCharacteristics() {
   return (
-    <section className="relative bg-white py-20 px-6 overflow-hidden">
+    <section className="relative bg-white py-24 px-6 overflow-hidden">
 
 
-      <div className="relative z-10 max-w-[1100px] mx-auto">
+      <div className="relative z-10 max-w-[1200px] mx-auto">
 
         {/* HEADING */}
         <h2 className="heading text-[38px] md:text-[56px] text-[#1EA64B] leading-[1.1] mb-12">
            Portfolio Characteristics
           </h2>
 
-        {/* CARDS */}
-        <div className="grid gap-5 md:grid-cols-2">
-          {characteristics.map((item, index) => {
-            return (
-              <motion.div
-                key={item.title}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.3 }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                className={`group rounded-2xl border border-[#1EA64B]/15 box-white p-6 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30 ${
-                  item.wide ? "md:col-span-2" : ""
-                }`}
-              >
-                <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#1EA64B]/10 transition duration-300 group-hover:bg-[#1EA64B]/20">
-                    <span className="text-sm font-semibold leading-none text-[#1EA64B]">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                  </div>
+        {/* VERTICAL BULLET LIST: stacked full-width cards, same style as the
+            Investment Philosophy cards on the home page */}
+        <div className="space-y-6">
+          {characteristics.map((item, index) => (
+            <motion.div
+              key={item.title}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.5, delay: index * 0.05 }}
+              className="box-white border border-white rounded-2xl p-6 sm:p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            >
+              <h3 className="heading text-xl font-semibold leading-snug text-[#1EA64B] md:text-[22px]">
+                {item.title}
+              </h3>
 
-                  <h3 className="text-lg font-semibold text-[#0f1f1c]">
-                    {item.title}
-                  </h3>
-                </div>
-
-                <p className="mt-4 text-sm leading-relaxed text-gray-600">
-                  {item.description}
-                </p>
-              </motion.div>
-            );
-          })}
+              <ul className="mt-3 list-disc pl-5 text-[17px] leading-relaxed text-gray-600 marker:text-[#1EA64B]">
+                <li className="pl-1">{item.description}</li>
+              </ul>
+            </motion.div>
+          ))}
         </div>
 
       </div>

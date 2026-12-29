@@ -8,27 +8,27 @@ export default function LeadershipHero() {
       <div className="flex flex-col-reverse sm:grid  lg:grid-cols-[1fr_360px]">
         {/* CONTENT */}
         <div className="p-8 md:p-10">
-          <p className="text-[#1EA64B] text-sm font-bold tracking-[2px]">CEO and CIO</p>
+          <p className="text-[#1EA64B] text-base font-bold tracking-[2px]">CEO and CIO</p>
 
-          <h3 className="heading mt-2 text-3xl text-[#0f1f1c]">Sudhir Kedia</h3>
+          <h3 className="heading mt-2 text-[32px] md:text-[36px] text-[#0f1f1c]">Sudhir Kedia</h3>
 
           {/* <div className="mt-5 flex flex-wrap gap-3">
 
-            <span className="rounded-full bg-[#1EA64B]/10 px-4 py-2 text-sm text-[#1EA64B]">
+            <span className="rounded-full bg-[#1EA64B]/10 px-4 py-2 text-base text-[#1EA64B]">
               20+ Years Experience
             </span>
 
-            <span className="rounded-full bg-[#1EA64B]/10 px-4 py-2 text-sm text-[#1EA64B]">
+            <span className="rounded-full bg-[#1EA64B]/10 px-4 py-2 text-base text-[#1EA64B]">
               $1B+ AUM Managed
             </span>
 
-            <span className="rounded-full bg-[#1EA64B]/10 px-4 py-2 text-sm text-[#1EA64B]">
+            <span className="rounded-full bg-[#1EA64B]/10 px-4 py-2 text-base text-[#1EA64B]">
               CA • CMA • MBA
             </span>
 
           </div> */}
 
-          <div className="mt-8 space-y-4 text-gray-600 leading-relaxed">
+          <div className="mt-8 space-y-4 text-[17px] text-gray-600 leading-relaxed">
             <p>
               Sudhir Kedia is the co-founder of Valuewise Investment Managers LLP. He is a
               seasoned investment professional with nearly two decades of rich

@@ -1,5 +1,7 @@
 import { Geist, Geist_Mono, Inter, Playfair_Display } from "next/font/google";
+import localFont from "next/font/local";
 import { Toaster } from "react-hot-toast";
+import AccessibilityWidget from "@/components/accessibility/AccessibilityWidget";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -13,6 +15,15 @@ const geistMono = Geist_Mono({
 });
 const geistInter = Inter({ subsets: ["latin"], variable: "--font-body" });
 const geistPlayfair = Playfair_Display({ subsets: ["latin"], variable: "--font-heading" });
+// Only downloaded when a visitor turns on "Dyslexic Font".
+const openDyslexic = localFont({
+  src: [
+    { path: "./fonts/opendyslexic-latin-400-normal.woff2", weight: "400" },
+    { path: "./fonts/opendyslexic-latin-700-normal.woff2", weight: "700" },
+  ],
+  variable: "--font-dyslexic",
+  preload: false,
+});
 
 export const metadata = {
   title: {
@@ -47,7 +58,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} ${geistInter.variable} ${geistPlayfair.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${geistInter.variable} ${geistPlayfair.variable} ${openDyslexic.variable} h-full antialiased`}
     > 
       <body className="min-h-full flex flex-col">
         <a
@@ -57,6 +68,7 @@ export default function RootLayout({ children }) {
           Skip to main content
         </a>
         {children}
+        <AccessibilityWidget />
         <Toaster
           position="top-center"
           toastOptions={{

@@ -2,9 +2,12 @@
 
 import Image from "next/image";
 
+// displayWidth is tuned per file so the artwork, not the file with its blank
+// padding, looks about as large as the KFintech logo.
 const partners = [
   {
     logo: "/servicepartnerlogo/nuvama-light.png",
+    displayWidth: 196,
     width: 150,
     height: 39,
     name: "Nuvama",
@@ -12,6 +15,7 @@ const partners = [
   },
   {
     logo: "/servicepartnerlogo/gandhi_associates.png",
+    displayWidth: 232,
     width: 400,
     height: 83,
     name: "Gandhi & Associates LLP",
@@ -19,6 +23,7 @@ const partners = [
   },
   {
     logo: "/servicepartnerlogo/mitcon.jpeg",
+    displayWidth: 236,
     width: 314,
     height: 70,
     name: "Mitcon Credentia",
@@ -26,6 +31,7 @@ const partners = [
   },
   {
     logo: "/servicepartnerlogo/indorient-light.png",
+    displayWidth: 156,
     width: 200,
     height: 103,
     name: "Indorient Financial Services",
@@ -33,6 +39,7 @@ const partners = [
   },
   {
     logo: "/servicepartnerlogo/navigate.png",
+    displayWidth: 246,
     width: 648,
     height: 195,
     name: "Navigate AIF",
@@ -40,6 +47,7 @@ const partners = [
   },
   {
     logo: "/servicepartnerlogo/kfintech-light.svg",
+    displayWidth: 203,
     width: 203,
     height: 41,
     name: "Kfintech",
@@ -51,7 +59,7 @@ function PartnerCard({ partner, hidden }) {
   return (
     <div
       aria-hidden={hidden || undefined}
-      className="flex w-[240px] shrink-0 flex-col items-center text-center"
+      className="flex w-[280px] shrink-0 flex-col items-center text-center"
     >
       {/* ================= LOGO =================
           No card: the logo sits straight on the section. The wrapper repeats
@@ -64,13 +72,14 @@ function PartnerCard({ partner, hidden }) {
           alt={partner.name}
           width={partner.width}
           height={partner.height}
-          className="h-auto max-h-16 w-auto max-w-full mix-blend-multiply"
+          style={{ width: partner.displayWidth }}
+          className="h-auto max-w-full mix-blend-multiply"
         />
       </div>
 
       {/* ================= NAME ================= */}
-      <div className="mt-6 flex h-[52px] w-full items-center justify-center">
-        <h3 className="text-[18px] font-semibold leading-snug text-[#0f1f1c]">
+      <div className="mt-6 flex min-h-[52px] w-full items-center justify-center">
+        <h3 className="text-[20px] font-semibold leading-snug text-[#0f1f1c]">
           {partner.name}
         </h3>
       </div>
@@ -79,8 +88,8 @@ function PartnerCard({ partner, hidden }) {
       <div className="mt-4 h-[1px] w-16 bg-[#1EA64B]/20"></div>
 
       {/* ================= ROLE ================= */}
-      <div className="mt-4 flex h-[40px] w-full items-start justify-center">
-        <p className="text-sm leading-relaxed text-gray-600">
+      <div className="mt-4 flex min-h-[40px] w-full items-start justify-center">
+        <p className="text-base leading-relaxed text-gray-600">
           {partner.role}
         </p>
       </div>
@@ -98,9 +107,9 @@ export default function ServicePartners() {
           Our Partners and <span className="text-[#1EA64B]">Associates</span>
         </h2>
 
-        <p className="mt-5 text-[15px] leading-relaxed text-gray-600">
+        <p className="mt-5 text-[17px] leading-relaxed lg:text-[18px] text-gray-600">
           We collaborate with trusted industry experts to maintain strong
-          governance, seamless operations, and institutional excellence
+          governance, seamless operations, and institutional excellence.
         </p>
       </div>
 

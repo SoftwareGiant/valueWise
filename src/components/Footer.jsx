@@ -84,7 +84,7 @@ export default function Footer() {
             </Link>
 
             <div>
-              <h2 className="heading text-[20px] leading-snug text-[#1EA64B] md:text-[22px]">
+              <h2 className="heading text-[20px] font-bold leading-snug text-[#1EA64B] md:text-[22px]">
                 {entity.name}
               </h2>
 

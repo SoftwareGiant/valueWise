@@ -33,27 +33,27 @@ const approaches = [
 
 export default function OfferingSection() {
   return (
-    <section className="bg-[#FAF6EA] pt-28 pb-24 px-6 relative overflow-hidden">
+    <section className="relative flex sm:min-h-screen items-center overflow-hidden bg-[#FAF6EA] pt-32 pb-24 px-6">
 
 
-      <div className="relative z-10 max-w-[1100px] mx-auto">
+      <div className="relative z-10 w-full max-w-[1200px] mx-auto">
 
         {/* ================= HERO ================= */}
         <div >
 
-          <h1 className="heading text-4xl md:text-5xl text-[#0f1f1c] mb-6 leading-tight">
+          <h1 className="heading text-balance text-[40px] leading-[1.05] sm:text-[50px] lg:text-[clamp(50px,4.7vw,62px)] text-[#0f1f1c] mb-7">
             Value Wise{" "}
             <span className="text-[#1EA64B]">
               Undiscovered Fund
             </span>
           </h1>
 
-          <div className="w-12 h-[3px] bg-[#1EA64B] mb-6"></div>
+          <div className="w-16 h-[3px] bg-[#1EA64B] mb-7"></div>
 
-          <div className="space-y-5 text-gray-600 text-[15px] leading-relaxed">
+          <div className="space-y-5 text-gray-600 text-[17px] leading-relaxed lg:text-[18px]">
 
             <p>
-          Value Wise Undiscovered Fund is the first scheme of Value Wise Investment Trust, a SEBI-registered Category III AIF. This open-ended scheme follows a long–short strategy focused on identifying high-conviction opportunities in Indian equities while seeking superior risk-adjusted returns through disciplined investing, prudent portfolio construction and selective hedging </p>
+          Value Wise Undiscovered Fund is the first scheme of Value Wise Investment Trust, a SEBI-registered Category III AIF. This open-ended scheme follows a long–short strategy focused on identifying high-conviction opportunities in Indian equities while seeking superior risk-adjusted returns through disciplined investing, prudent portfolio construction, and selective hedging.</p>
 
             <p>
          We manage the portfolio through an integrated multi-layer approach:  </p>
@@ -63,7 +63,7 @@ export default function OfferingSection() {
         </div>
 
         {/* ================= CARDS ================= */}
-        <div className="grid gap-6 md:grid-cols-2 mt-16">
+        <div className="grid gap-6 md:grid-cols-2 mt-10">
 
           {approaches.map((item, index) => {
             return (
@@ -79,11 +79,11 @@ export default function OfferingSection() {
 
                 <div className="relative z-10">
 
-                  <h3 className="text-[#0f1f1c] font-semibold mb-3">
+                  <h3 className="text-xl text-[#0f1f1c] font-semibold mb-3">
                     {item.title}
                   </h3>
 
-                  <ul className="text-gray-600 text-sm space-y-2">
+                  <ul className="text-gray-600 text-base space-y-2">
                     {item.points.map((point) => (
                       <li key={point} className="flex gap-2">
                         <span className="shrink-0">•</span>

@@ -33,9 +33,9 @@ const positions = [
 
 export default function OpenPositions() {
   return (
-    <section className="bg-white px-6 py-20">
-      <div className="mx-auto max-w-[1100px]">
-        <h2 className="heading mb-12 text-3xl text-[#1EA64B] md:text-4xl">
+    <section className="bg-white px-6 py-24">
+      <div className="mx-auto max-w-[1200px]">
+        <h2 className="heading mb-12 text-[38px] leading-[1.1] md:text-[56px] text-[#1EA64B]">
           Open Positions
         </h2>
 
@@ -49,11 +49,11 @@ export default function OpenPositions() {
               transition={{ duration: 0.5, delay: index * 0.1 }}
               className="rounded-2xl border border-[#1EA64B]/10 box-white p-8 shadow-[0_10px_40px_rgba(0,0,0,0.05)] transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
             >
-              <h3 className="mb-3 text-xl font-semibold text-[#0f1f1c]">
+              <h3 className="mb-3 text-2xl font-semibold text-[#0f1f1c]">
                 {position.title}
               </h3>
 
-              <ul className="mb-4 flex flex-wrap gap-3 text-xs">
+              <ul className="mb-4 flex flex-wrap gap-3 text-sm">
                 {position.tags.map((tag) => (
                   <li
                     key={tag}
@@ -68,13 +68,13 @@ export default function OpenPositions() {
                 ))}
               </ul>
 
-              <p className="mb-5 text-sm text-gray-600">{position.description}</p>
+              <p className="mb-5 text-base leading-relaxed text-gray-600">{position.description}</p>
 
-              <h4 className="mb-2 text-sm font-semibold text-[#0f1f1c]">
+              <h4 className="mb-2 text-[18px] font-semibold text-[#0f1f1c]">
                 Key Responsibilities
               </h4>
 
-              <ul className="mb-6 list-disc space-y-2 pl-5 text-sm text-gray-600">
+              <ul className="mb-6 list-disc space-y-2 pl-5 text-base text-gray-600">
                 {position.responsibilities.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
@@ -82,7 +82,7 @@ export default function OpenPositions() {
 
               <Link
                 href="#general-application"
-                className="btn-primary inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-medium"
+                className="btn-primary inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-base font-medium"
               >
                 Apply Now
                 <ArrowRight size={16} weight="bold" aria-hidden="true" className="btn-arrow" />

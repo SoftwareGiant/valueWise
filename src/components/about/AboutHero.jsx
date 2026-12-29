@@ -28,29 +28,31 @@ const principles = [
 
 export default function AboutHero() {
   return (
-    <section className="relative overflow-hidden bg-[#FAF6EA] pt-32 pb-24 px-6">
+    <section className="relative flex sm:min-h-screen items-center overflow-hidden bg-[#FAF6EA] pt-32 pb-24 px-6">
 
-      <div className="relative z-10 max-w-[1100px] mx-auto">
+      <div className="relative z-10 w-full max-w-[1200px] mx-auto">
         {/* ================= HERO ================= */}
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* LEFT */}
           <div>
-            <h1 className="heading text-balance text-[36px] leading-[1.05] text-[#0f1f1c] sm:text-[44px] md:text-[52px]">
+            <h1 className="heading text-balance text-[40px] leading-[1.05] sm:text-[50px] lg:text-[clamp(50px,4.7vw,62px)] text-[#0f1f1c]">
               Long-Term Wealth Creation
-              <span className="mt-4 block text-[18px] font-medium leading-[1.35] text-[#1EA64B] md:text-[21px]">
-                Through bottom-up equity research and focused portfolio
+              <span className="mt-6 block text-[21px] font-medium leading-[1.35] text-[#1EA64B] sm:text-[24px] lg:text-[25px]">
+                Through <span className="whitespace-nowrap">bottom-up</span> equity research and focused portfolio
                 approach
               </span>
             </h1>
 
             <div
-              className="w-16 h-[3px] bg-[#1EA64B] mt-6 mb-8"
+              className="w-16 h-[3px] bg-[#1EA64B] mt-7 mb-7"
               aria-hidden="true"
             ></div>
 
             {/* INTRO */}
-            <p className="text-gray-600 text-[16px] leading-relaxed max-w-[620px]">
-              We are boutique investment managers with a focus on Indian equity markets. Our objective is to deliver superior risk adjusted returns
+            <p className="text-gray-600 text-pretty text-[17px] leading-relaxed lg:text-[18px] max-w-[580px]">
+              We are a boutique investment management firm with a focus on Indian
+              equity markets. Our objective is to deliver superior risk adjusted
+              returns.
             </p>
           </div>
 
@@ -61,7 +63,7 @@ export default function AboutHero() {
               alt="Bronze bull figurine, compass on a stack of books, and a magnifying glass over financial charts on a sunlit desk"
               width={1536}
               height={1024}
-              sizes="(max-width: 1024px) 100vw, 540px"
+              sizes="(max-width: 1024px) 100vw, 576px"
               className="h-auto w-full rounded-[24px] object-cover"
               priority
             />

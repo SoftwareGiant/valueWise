@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import {
   GlobeHemisphereWest,
   TrendUp,
-  Diamond,
+  Medal,
   UsersThree,
   Calculator,
 } from "phosphor-react";
@@ -21,10 +21,10 @@ const pillars = [
     icon: TrendUp,
     title: "Growth",
     description:
-      "Identify businesses which have the capabilities to deliver superior top-line and bottom-line growth",
+      "Identify businesses which have the capabilities to deliver strong top-line and bottom-line growth",
   },
   {
-    icon: Diamond,
+    icon: Medal,
     title: "Quality of Growth",
     description:
       "Superior capital efficiency is the backbone to support higher sustained growth and value creation",
@@ -51,9 +51,9 @@ const FrameworkSection = () => {
       <div className="relative z-10 mx-auto max-w-[1200px]">
 
         {/* ================= HEADING ================= */}
-        <div className="max-w-[760px] sm:mx-auto sm:text-center">
+        <div className="sm:text-center">
 
-          <h2 className="heading text-[38px] md:text-[56px] leading-[1.1] text-[#0f1f1c]">
+          <h2 className="heading text-balance text-[38px] md:text-[56px] lg:whitespace-nowrap lg:text-[clamp(52px,5vw,56px)] leading-[1.1] text-[#0f1f1c]">
             Framework for{" "}
             <span className="text-[#1EA64B]">
               Identifying Winning Ideas
@@ -64,7 +64,7 @@ const FrameworkSection = () => {
 
         </div>
 
-        <p className="mt-6 text-gray-600 text-[18px] leading-relaxed sm:text-center">
+        <p className="mt-6 text-gray-600 text-[17px] leading-relaxed lg:text-[18px] sm:text-center">
            Investment decisions are made based on the following key pillars of Investing
           </p>
 
@@ -82,17 +82,17 @@ const FrameworkSection = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.3 }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className="group relative overflow-hidden rounded-3xl border border-black/10 box-beige p-7 lg:p-5 transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+                  className="box-white border rounded-2xl p-8 lg:p-5 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
                 >
 
 
                   <div className="relative z-10">
 
                     {/* ICON */}
-                    <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#1EA64B]/10 border border-[#1EA64B]/10">
+                    <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
 
                       <Icon
-                        size={28}
+                        size={26}
                         weight="duotone"
                         className="text-[#1EA64B]"
                       />
@@ -100,12 +100,12 @@ const FrameworkSection = () => {
                     </div>
 
                     {/* TITLE */}
-                    <h3 className="text-xl lg:text-base font-semibold text-[#0f1f1c] mb-4 lg:mb-3">
+                    <h3 className="heading text-xl font-semibold text-[#1EA64B]">
                       {pillar.title}
                     </h3>
 
                     {/* DESC */}
-                    <p className="text-sm leading-relaxed text-gray-600">
+                    <p className="mt-3 text-base lg:text-[15px] xl:text-base text-gray-600 leading-relaxed">
                       {pillar.description}
                     </p>
 

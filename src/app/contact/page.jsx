@@ -16,15 +16,15 @@ export default function page() {
     <div>
       <Navbar />
       <main id="main-content">
-        <section className="relative overflow-hidden bg-[#FAF6EA] px-6 pb-24 pt-28">
+        <section className="relative sm:min-h-screen overflow-hidden bg-white px-6 pb-24 pt-32 lg:pt-40">
 
-          <div className="relative z-10 mx-auto max-w-[1100px]">
+          <div className="relative z-10 mx-auto max-w-[1200px]">
             <div className="mb-14">
-              <h1 className="heading mb-4 text-4xl text-[#0f1f1c] md:text-5xl">
+              <h1 className="heading mb-7 text-[40px] leading-[1.05] sm:text-[50px] lg:text-[clamp(50px,4.7vw,62px)] text-[#0f1f1c]">
                 Contact us
               </h1>
 
-              <p className="text-sm leading-relaxed text-gray-600">
+              <p className="text-pretty text-[17px] leading-relaxed lg:text-[18px] text-gray-600">
                 We'd love to hear from you. Get in touch with our team for any
                 inquiries about our investment strategies, fund information, or
                 partnership opportunities
@@ -33,7 +33,7 @@ export default function page() {
 
             <div className="grid gap-10 md:grid-cols-2">
               <div className="space-y-8">
-                <h2 className="text-xl font-semibold text-[#0f1f1c]">
+                <h2 className="text-2xl font-semibold text-[#0f1f1c]">
                   Get In Touch
                 </h2>
 
@@ -83,7 +83,7 @@ export default function page() {
                   }
                 />
 
-                <div className="rounded-xl border border-[#1EA64B]/20 box-beige p-5 text-sm text-gray-600">
+                <div className="rounded-xl border border-white box-white shadow-sm p-5 text-base text-gray-600">
                   <p className="mb-2 text-[#0f1f1c] font-medium">
                     Investment Inquiries
                   </p>
@@ -124,7 +124,7 @@ function ContactItem({ icon, content }) {
         {icon}
       </div>
 
-      <p className="text-sm leading-relaxed text-gray-600">{content}</p>
+      <p className="min-w-0 text-sm leading-relaxed lg:text-base text-gray-600 [overflow-wrap:anywhere]">{content}</p>
     </div>
   );
 }

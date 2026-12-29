@@ -19,21 +19,22 @@ export default function page() {
     <div>
       <Navbar />
       <main id="main-content">
-        <section className="relative overflow-hidden bg-[#FAF6EA] px-6 pb-24 pt-28">
+        <section className="relative sm:min-h-screen overflow-hidden bg-white px-6 pb-24 pt-32 lg:pt-40">
 
-          <div className="relative z-10 mx-auto max-w-[1100px]">
-            <div className="mb-14 max-w-[800px]">
-              <h1 className="heading mb-4 text-4xl text-[#0f1f1c] md:text-5xl">
+          <div className="relative z-10 mx-auto max-w-[1200px]">
+            <div className="mb-14">
+              <h1 className="heading mb-7 text-[40px] leading-[1.05] sm:text-[50px] lg:text-[clamp(50px,4.7vw,62px)] text-[#0f1f1c]">
                 Factsheet
               </h1>
-              <p className="text-sm leading-relaxed text-gray-600">
+              <p className="text-pretty text-[17px] leading-relaxed lg:text-[18px] text-gray-600">
                 Access monthly factsheets to stay updated on fund performance,
-                portfolio composition, and key metrics
+                portfolio composition, and key metrics.
               </p>
             </div>
 
             <div className="grid gap-8">
-              <div className="max-w-[600px] rounded-2xl border border-[#1EA64B]/20 box-beige p-8">
+              {/* right edge lines up with the navbar's Invest Now button */}
+              <div className="rounded-2xl lg:mr-4 min-[78rem]:mr-10 border border-white box-white shadow-sm p-5 sm:p-8">
                 <div className="mb-4 flex items-center gap-3">
                   <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#1EA64B]/10">
                     <FileText
@@ -42,12 +43,12 @@ export default function page() {
                       aria-hidden="true"
                     />
                   </div>
-                  <h2 className="text-lg font-semibold text-[#0f1f1c]">
+                  <h2 className="text-2xl font-semibold text-[#0f1f1c]">
                     Fact Sheet
                   </h2>
                 </div>
 
-                <div className="mb-6 rounded-lg border border-[#1EA64B]/20 box-beige p-4 text-sm text-gray-600">
+                <div className="mb-6 rounded-lg border border-white box-white shadow-sm p-4 text-base text-gray-600">
                   Click on any month below to request the factsheet via email
                 </div>
 
@@ -55,13 +56,13 @@ export default function page() {
                   {months.map((item) => (
                     <li
                       key={item}
-                      className="flex items-center justify-between rounded-lg border border-black/10 px-4 py-3 transition hover:border-[#1EA64B]/30"
+                      className="flex items-center justify-between gap-3 rounded-lg border border-black/10 px-4 py-3 transition hover:border-[#1EA64B]/30"
                     >
-                      <span className="text-sm text-gray-600">{item}</span>
+                      <span className="whitespace-nowrap text-[15px] text-gray-600 sm:text-base">{item}</span>
 
                       <button
                         type="button"
-                        className="text-sm cursor-pointer text-[#1EA64B] hover:underline"
+                        className="whitespace-nowrap text-[15px] sm:text-base cursor-pointer text-[#1EA64B] hover:underline"
                       >
                         Request via Email
                       </button>

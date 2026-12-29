@@ -5,9 +5,9 @@ import { ShieldCheck } from "phosphor-react";
 
 export default function OurApproach() {
   return (
-    <section className="relative bg-[#FAF6EA] py-20 px-6">
+    <section className="relative bg-[#FAF6EA] py-24 px-6">
 
-      <div className="max-w-[1100px] mx-auto">
+      <div className="max-w-[1200px] mx-auto">
 
         {/* 🔥 HEADING */}
 
@@ -16,7 +16,7 @@ export default function OurApproach() {
           Investment Approach
           </h2>
 
-        <p className="text-gray-600 mt-4 mb-10 text-sm leading-relaxed">
+        <p className="text-gray-600 mt-6 mb-10 text-[17px] leading-relaxed lg:text-[18px]">
   Our investment approach combines bottom-up stock selection with a focus on exploiting opportunities arising from temporary market dislocations and inefficiencies. This structured approach enables us to navigate varying market conditions while focusing on long-term wealth creation
         </p>
 
@@ -29,17 +29,17 @@ export default function OurApproach() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0 }}
-            className="relative rounded-2xl border border-[#1EA64B]/20 box-beige p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="relative rounded-2xl border border-[#1EA64B]/20 box-beige p-8 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
 
 
             <div className="relative z-10">
 
-              <h3 className="text-[#0f1f1c] font-semibold mb-3">
+              <h3 className="text-xl text-[#0f1f1c] font-semibold mb-3">
                 Fundamental Approach
               </h3>
 
-              <ul className="text-gray-600 text-sm space-y-2">
+              <ul className="text-gray-600 text-base space-y-2">
                 <li className="flex gap-2">
                   <span className="shrink-0">•</span>
                   <span>Bottom-up stock selection driven by in-depth research</span>
@@ -64,17 +64,17 @@ export default function OurApproach() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="relative rounded-2xl border border-[#1EA64B]/20 box-beige p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+            className="relative rounded-2xl border border-[#1EA64B]/20 box-beige p-8 shadow-[0_10px_40px_rgba(0,0,0,0.05)] overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
           >
 
 
             <div className="relative z-10">
 
-              <h3 className="text-[#0f1f1c] font-semibold mb-3">
+              <h3 className="text-xl text-[#0f1f1c] font-semibold mb-3">
                 Tactical Approach
               </h3>
 
-              <ul className="text-gray-600 text-sm space-y-2">
+              <ul className="text-gray-600 text-base space-y-2">
                 <li className="flex gap-2">
                   <span className="shrink-0">•</span>
                   <span>Capture short-term market dislocations</span>

@@ -6,7 +6,7 @@ import { ChartLineUp, Scales, Trophy } from "phosphor-react";
 export default function WhyChoose() {
   return (
     <section className="bg-white px-6 pt-24 pb-24 sm:pt-24 sm:pb-28">
-      <div className="max-w-[1100px] sm:mx-auto sm:text-center">
+      <div className="max-w-[1200px] sm:mx-auto sm:text-center">
         {/* SMALL TITLE */}
 
         {/* MAIN HEADING */}
@@ -31,11 +31,11 @@ export default function WhyChoose() {
               <ChartLineUp size={26} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />
             </div>
 
-            <h3 className="heading  text-lg font-semibold text-[#1EA64B]">Return on Capital</h3>
+            <h3 className="heading  text-xl font-semibold text-[#1EA64B]">Return on Capital</h3>
 
-            <p className="mt-3 text-sm text-gray-600 leading-relaxed">We aim to generate sustained compounding returns over the medium to long term</p>
+            <p className="mt-3 text-base text-gray-600 leading-relaxed">We aim to generate sustained compounding returns over the medium to long term</p>
             {/* 
-            <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1 group">
+            <button className="mt-6 text-[#1EA64B] text-base font-medium flex items-center gap-1 group">
               Learn More →
             </button> */}
           </motion.div>
@@ -52,11 +52,11 @@ export default function WhyChoose() {
               <Trophy size={26} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />
             </div>
 
-            <h3 className="heading  text-lg font-semibold text-[#1EA64B]">Outperformance</h3>
+            <h3 className="heading  text-xl font-semibold text-[#1EA64B]">Outperformance</h3>
 
-            <p className="mt-3 text-sm text-gray-600 leading-relaxed">We strive to outperform the benchmark over the medium to long term, especially during market drawdowns</p>
+            <p className="mt-3 text-base text-gray-600 leading-relaxed">We strive to outperform the benchmark, especially during market drawdowns</p>
             {/* 
-            <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1">
+            <button className="mt-6 text-[#1EA64B] text-base font-medium flex items-center gap-1">
               Learn More →
             </button> */}
           </motion.div>
@@ -73,11 +73,11 @@ export default function WhyChoose() {
               <Scales size={26} weight="duotone" className="text-[#1EA64B]" aria-hidden="true" />
             </div>
 
-            <h3 className="heading text-lg font-semibold text-[#1EA64B]">Balancing Risk and Reward</h3>
+            <h3 className="heading text-xl font-semibold text-[#1EA64B]">Balancing Risk and Reward</h3>
 
-            <p className="body-text mt-3 text-sm text-gray-600 leading-relaxed">Investment ideas are evaluated from a risk-reward viewpoint, supported by internal risk guardrails</p>
+            <p className="body-text mt-3 text-base text-gray-600 leading-relaxed">Investment ideas are evaluated from a risk-reward viewpoint, supported by internal risk guardrails</p>
 
-            {/* <button className="mt-6 text-[#1EA64B] text-sm font-medium flex items-center gap-1">
+            {/* <button className="mt-6 text-[#1EA64B] text-base font-medium flex items-center gap-1">
               Learn More →
             </button> */}
           </motion.div>

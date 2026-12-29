@@ -37,21 +37,21 @@ export default function AdvisorCard({
         {/* CONTENT */}
         <div className="p-7 md:p-8">
 
-          <p className="text-[#1EA64B] text-sm font-bold tracking-[2px]">
+          <p className="text-[#1EA64B] text-base font-bold tracking-[2px]">
             {title}
           </p>
 
-          <h4 className="heading mt-2 text-3xl text-[#0f1f1c]">
+          <h4 className="heading mt-2 text-[30px] md:text-[34px] text-[#0f1f1c]">
             {name}
           </h4>
 
-          <p className="mt-2 text-sm font-medium italic text-[#1EA64B]">
+          <p className="mt-2 text-base font-medium italic text-[#1EA64B]">
             {experience}
           </p>
 
           <div className="mt-5 h-[1px] w-16 bg-[#1EA64B]/20" />
 
-          <p className="mt-5 leading-relaxed text-gray-600">
+          <p className="mt-5 text-[17px] leading-relaxed text-gray-600">
             {description}
           </p>
 

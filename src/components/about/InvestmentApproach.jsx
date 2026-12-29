@@ -39,7 +39,7 @@ export default function InvestmentApproach() {
   return (
     <section className="relative overflow-hidden bg-white py-24 px-6">
 
-      <div className="relative z-10 mx-auto max-w-[1100px]">
+      <div className="relative z-10 mx-auto max-w-[1200px]">
         {/* Heading */}
         <div className="max-w-[780px]">
           <h2 className="heading  text-[38px] md:text-[56px] leading-[1.1] text-[#1EA64B]">
@@ -49,7 +49,7 @@ export default function InvestmentApproach() {
           
         </div>
 
-        <p className="mt-6 text-[15px] leading-relaxed text-gray-600">
+        <p className="mt-6 text-pretty text-[17px] leading-relaxed lg:text-[18px] text-gray-600">
             Our investment process follows a structured framework aimed at
             identifying quality opportunities while maintaining discipline in
             portfolio management
@@ -61,7 +61,7 @@ export default function InvestmentApproach() {
             const Icon = step.icon;
 
             return (
-              <div key={index} className="group relative flex-1 max-w-[290px]">
+              <div key={index} className="group relative flex-1 max-w-[300px]">
                 {/* Arrow Shape */}
                 <motion.div
                   initial={{ opacity: 0, y: 24 }}
@@ -104,7 +104,7 @@ export default function InvestmentApproach() {
                     <div className="mt-4 h-[2px] w-12 bg-[#1EA64B]/30" />
 
                     {/* Description */}
-                    <p className="mt-5 text-sm leading-relaxed text-gray-600">
+                    <p className="mt-5 text-base leading-relaxed text-gray-600">
                       {step.description}
                     </p>
                   </div>
@@ -138,15 +138,15 @@ export default function InvestmentApproach() {
                   </div>
 
                   <div>
-                    <div className="text-[#1EA64B] text-xs font-medium">
+                    <div className="text-[#1EA64B] text-sm font-medium">
                       STEP 0{index + 1}
                     </div>
 
-                    <h3 className="text-[#0f1f1c] font-semibold">{step.title}</h3>
+                    <h3 className="text-xl text-[#0f1f1c] font-semibold">{step.title}</h3>
                   </div>
                 </div>
 
-                <p className="mt-4 text-sm leading-relaxed text-gray-600">
+                <p className="mt-4 text-base leading-relaxed text-gray-600">
                   {step.description}
                 </p>
               </motion.div>

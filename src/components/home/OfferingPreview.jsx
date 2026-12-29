@@ -43,14 +43,14 @@ export default function OfferingPreview() {
           {/* LEFT */}
           <div>
 
-            <h2 className="heading text-[38px] md:text-[56px] leading-[1.1] text-[#0f1f1c]">
+            <h2 className="heading text-balance text-[38px] md:text-[56px] leading-[1.1] text-[#0f1f1c]">
              Value Wise{" "}
               <span className="text-[#1EA64B]">
                 Undiscovered Fund
               </span>
             </h2>
 
-            <p className="mt-6 text-gray-600 text-[15px] leading-relaxed max-w-[640px]">
+            <p className="mt-6 text-gray-600 text-[17px] leading-relaxed lg:text-[18px] max-w-[640px]">
               A SEBI registered Category III Alternative Investment Fund
             </p>
 
@@ -61,7 +61,7 @@ export default function OfferingPreview() {
 
               <Link
                 href="/offering"
-                className="btn-primary inline-flex items-center gap-2 rounded-xl px-7 py-3 text-sm font-medium"
+                className="btn-primary inline-flex items-center gap-2 rounded-xl px-7 py-3 text-base font-medium"
               >
                 Explore Our Offerings
                 <ArrowRight size={18} weight="bold" aria-hidden="true" className="btn-arrow" />
@@ -77,8 +77,8 @@ export default function OfferingPreview() {
 
             <div className="relative overflow-hidden rounded-[32px] border border-[#1EA64B]/10 box-white p-8 shadow-[0_20px_60px_rgba(0,0,0,0.06)]">
 
-              {/* top gradient */}
-              <div className="absolute top-0 left-0 h-1 w-full bg-gradient-to-r from-[#1EA64B] to-emerald-300"></div>
+              {/* top bar in the logo green */}
+              <div className="absolute top-0 left-0 h-1 w-full bg-[#1EA64B]"></div>
 
              <div className="grid gap-4">
 
@@ -107,7 +107,7 @@ export default function OfferingPreview() {
         </div>
 
         {/* TEXT */}
-        <p className="text-sm  leading-relaxed text-[#0f1f1c]">
+        <p className="text-base  leading-relaxed text-[#0f1f1c]">
           {item.text}
         </p>
 
