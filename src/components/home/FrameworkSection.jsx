@@ -82,7 +82,7 @@ const FrameworkSection = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.3 }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className="box-beige rounded-3xl border border-[#dcca9c] p-7 text-left transition duration-300 hover:-translate-y-1 hover:border-[#c9b27a] lg:p-5"
+                  className="box-beige rounded-3xl border border-transparent bg-origin-border p-7 text-left transition duration-300 hover:-translate-y-1 hover:border-[#dcca9c] lg:p-5"
                 >
 
 
