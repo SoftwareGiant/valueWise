@@ -48,7 +48,7 @@ export default function FundFeatures() {
   ];
 
   return (
-    <section className="bg-[#FAF6EA] px-6 py-24">
+    <section className="bg-white px-6 py-24">
       <div className="mx-auto max-w-[1200px]">
         <div className="mb-10">
           <h2 className="heading text-[38px] md:text-[56px] text-[#1EA64B] leading-[1.1]">

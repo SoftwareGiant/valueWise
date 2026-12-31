@@ -42,7 +42,7 @@ export default function PortfolioCharacteristics() {
            Portfolio Characteristics
           </h2>
 
-        {/* VERTICAL BULLET LIST: stacked full-width cards, same style as the
+        {/* VERTICAL LIST: numbered, stacked full-width cards, same style as the
             Investment Philosophy cards on the home page */}
         <div className="space-y-6">
           {characteristics.map((item, index) => (
@@ -54,13 +54,17 @@ export default function PortfolioCharacteristics() {
               transition={{ duration: 0.5, delay: index * 0.05 }}
               className="box-white border border-white rounded-2xl p-6 sm:p-8 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
             >
-              <h3 className="heading text-xl font-semibold leading-snug text-[#1EA64B] md:text-[22px]">
-                {item.title}
+              <h3 className="heading flex gap-3 text-xl font-semibold leading-snug text-[#1EA64B] md:text-[22px]">
+                <span className="lining-nums tabular-nums">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <span aria-hidden="true" className="font-normal opacity-50">|</span>
+                <span>{item.title}</span>
               </h3>
 
-              <ul className="mt-3 list-disc pl-5 text-[17px] leading-relaxed text-gray-600 marker:text-[#1EA64B]">
-                <li className="pl-1">{item.description}</li>
-              </ul>
+              <p className="mt-3 text-[17px] leading-relaxed text-gray-600">
+                {item.description}
+              </p>
             </motion.div>
           ))}
         </div>

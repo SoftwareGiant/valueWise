@@ -22,10 +22,10 @@ const partners = [
     role: "Auditor and Tax Advisor",
   },
   {
-    logo: "/servicepartnerlogo/mitcon.jpeg",
-    displayWidth: 236,
-    width: 314,
-    height: 70,
+    logo: "/servicepartnerlogo/mitcon-credentia.png",
+    displayWidth: 231,
+    width: 643,
+    height: 151,
     name: "Mitcon Credentia",
     role: "Trustee",
   },
@@ -43,7 +43,7 @@ const partners = [
     width: 648,
     height: 195,
     name: "Navigate AIF",
-    role: "Legal Consultant",
+    role: "Compliance Advisory",
   },
   {
     logo: "/servicepartnerlogo/kfintech-light.svg",

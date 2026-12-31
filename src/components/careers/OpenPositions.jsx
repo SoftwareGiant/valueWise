@@ -17,18 +17,6 @@ const positions = [
       "Support portfolio construction and risk management",
     ],
   },
-  {
-    title: "Dealer / Portfolio Operations",
-    tags: ["Full-time", "Mumbai", "3-6 years experience"],
-    description:
-      "Looking for an experienced dealer to manage trade execution, portfolio operations, and regulatory compliance. Must have strong understanding of equity markets, derivatives, and fund operations",
-    responsibilities: [
-      "Execute equity and derivative trades efficiently",
-      "Manage portfolio accounting and reconciliation",
-      "Ensure compliance with SEBI AIF regulations",
-      "Coordinate with brokers, custodians, and auditors",
-    ],
-  },
 ];
 
 export default function OpenPositions() {

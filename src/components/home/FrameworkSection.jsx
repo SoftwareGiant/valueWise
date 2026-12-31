@@ -82,17 +82,17 @@ const FrameworkSection = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.3 }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className="box-white border rounded-2xl p-8 lg:p-5 text-left shadow-sm hover:shadow-lg transition duration-300 hover:-translate-y-1 hover:border-[#1EA64B]/30"
+                  className="box-beige rounded-3xl border border-[#dcca9c] p-7 text-left transition duration-300 hover:-translate-y-1 hover:border-[#c9b27a] lg:p-5"
                 >
 
 
                   <div className="relative z-10">
 
                     {/* ICON */}
-                    <div className="w-12 h-12 flex items-center justify-center rounded-full bg-[#1EA64B]/10 mb-6">
+                    <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl border border-[#1EA64B]/10 bg-[#1EA64B]/10">
 
                       <Icon
-                        size={26}
+                        size={28}
                         weight="duotone"
                         className="text-[#1EA64B]"
                       />
@@ -100,7 +100,7 @@ const FrameworkSection = () => {
                     </div>
 
                     {/* TITLE */}
-                    <h3 className="heading text-xl font-semibold text-[#1EA64B]">
+                    <h3 className="text-xl font-semibold text-[#0f1f1c] lg:text-[17px] xl:text-lg">
                       {pillar.title}
                     </h3>
 

@@ -47,7 +47,7 @@ const socialLinks = [
 const quickLinks = [
   { name: "About Us", href: "/about" },
   { name: "Our Offering", href: "/offering" },
-  { name: "Newsletter and Fact Sheet", href: "/newsletter" },
+  { name: "Fact Sheet", href: "/newsletter" },
   { name: "Careers", href: "/careers" },
   { name: "Contact Us", href: "/contact" },
 ];
@@ -193,7 +193,7 @@ export default function Footer() {
 
         {/* ================= BOTTOM ================= */}
         <div className="mt-6 flex flex-col items-center justify-between gap-5 border-t border-black/10 pt-6 text-xs text-gray-500 md:flex-row">
-          <p>© 2026 Valuewise Investment Managers LLP. All rights reserved</p>
+          <p>© 2027 Valuewise Investment Managers LLP. All rights reserved</p>
 
           {/* LEGAL */}
           <nav

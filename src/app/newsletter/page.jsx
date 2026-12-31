@@ -35,7 +35,7 @@ export default function page() {
             <div className="grid gap-8">
               {/* right edge lines up with the navbar's Invest Now button */}
               <div className="rounded-2xl lg:mr-4 min-[78rem]:mr-10 border border-white box-white shadow-sm p-5 sm:p-8">
-                <div className="mb-4 flex items-center gap-3">
+                <div className="mb-3 flex items-center gap-3">
                   <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#1EA64B]/10">
                     <FileText
                       size={20}
@@ -48,9 +48,9 @@ export default function page() {
                   </h2>
                 </div>
 
-                <div className="mb-6 rounded-lg border border-white box-white shadow-sm p-4 text-base text-gray-600">
+                <p className="mb-6 text-base leading-relaxed text-gray-600">
                   Click on any month below to request the factsheet via email
-                </div>
+                </p>
 
                 <ul className="space-y-3">
                   {months.map((item) => (
