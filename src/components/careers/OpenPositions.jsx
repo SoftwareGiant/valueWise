@@ -6,15 +6,17 @@ import { ArrowRight } from "phosphor-react";
 
 const positions = [
   {
-    title: "Equity Research Analyst",
-    tags: ["Full-time", "Mumbai / Hybrid", "2-5 years experience"],
+    title: "Compliance Officer",
+    tags: ["Full-time", "Mumbai", "2-5 years experience","LLB, CS, CS Executive Preferred"],
     description:
-      "We're seeking a talented equity research analyst to join our investment team. The ideal candidate will have strong analytical skills, experience in fundamental analysis, and a passion for discovering undervalued opportunities in Indian equity markets",
+      "We're seeking a talented compliance officer  to join our team. The ideal candidate will have strong knowledge of SEBI AIF regulations, experience in compliance functions, and a passion for ensuring regulatory excelence and integrity in our operations.",
     responsibilities: [
-      "Conduct in-depth fundamental research on companies across sectors",
-      "Build financial models and perform valuation analysis",
-      "Track portfolio companies and provide regular updates",
-      "Support portfolio construction and risk management",
+      "Ensure day-to-day compliance with SEBI AIF Regulations and other applicable laws.",
+      "Monitor fund operations and ensure adherence to internal policies and regulatory standards.",
+      "Assist in preparing and filing regulatory reports and disclosures to SEBI.",
+      "Draft, update, and implement internal compliance policies and procedure to ensure adherence by all stakeholders.",
+      "⁠Assist in periodic audits, compliance testing, and internal risk reviews.",
+      "Maintain records and documentation as per regulatory and internal requirements."
     ],
   },
 ];
